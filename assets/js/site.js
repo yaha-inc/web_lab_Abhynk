@@ -113,6 +113,7 @@
         return;
       }
       activerMesure(choix);
+      afficherAgenda();
     };
 
     bandeau.addEventListener("click", function (evenement) {
@@ -299,13 +300,11 @@
   }
 
   /* 5. Rendez-vous et courriel public */
-  if (config.meetingUrl && /^https:\/\//.test(config.meetingUrl)) {
-    doc.querySelectorAll("[data-lien-rdv]").forEach(function (lien) {
-      lien.href = config.meetingUrl;
-      lien.hidden = false;
-    });
-    doc.querySelectorAll("[data-rdv-manquant]").forEach(function (element) { element.hidden = true; });
-  }
+  doc.querySelectorAll("[data-lien-rdv]").forEach(function (lien) {
+    var url = lienRendezVous(lien.getAttribute("data-lien-rdv"));
+    if (url) { lien.href = url; }
+  });
+  afficherAgenda();
   if (config.contactEmail) {
     doc.querySelectorAll("[data-courriel]").forEach(function (element) {
       var lien = doc.createElement("a");
@@ -314,5 +313,36 @@
       element.textContent = "";
       element.appendChild(lien);
     });
+  }
+
+  /* Agenda HubSpot intégré à la page Contact. Il est servi par HubSpot et peut déposer
+     des cookies : il ne se charge qu'avec l'accord du visiteur pour HubSpot. Sinon, le lien
+     ouvre l'agenda dans un nouvel onglet. */
+  function lienRendezVous(cle) {
+    var url = cle === "kreancia" ? config.meetingUrlKreancia : config.meetingUrl;
+    return url && /^https:\/\//.test(url) ? url : "";
+  }
+
+  function afficherAgenda() {
+    var choix = lireChoix();
+    var accord = Boolean(choix && choix.hubspot);
+    var aCharger = false;
+    doc.querySelectorAll("[data-agenda]").forEach(function (bloc) {
+      var lien = lienRendezVous(bloc.getAttribute("data-agenda"));
+      var zone = bloc.querySelector(".agenda");
+      var sansAccord = bloc.querySelector(".agenda__sans-accord");
+      if (!zone || !lien) { return; }
+      if (sansAccord) { sansAccord.hidden = accord; }
+      if (!accord) { return; }
+      aCharger = true;
+      if (zone.querySelector(".meetings-iframe-container")) { return; }
+      var conteneur = doc.createElement("div");
+      conteneur.className = "meetings-iframe-container";
+      conteneur.setAttribute("data-src", lien + (lien.indexOf("?") === -1 ? "?" : "&") + "embed=true");
+      zone.appendChild(conteneur);
+    });
+    if (aCharger) {
+      chargerScript("https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js", "hs-meetings-embed");
+    }
   }
 })();

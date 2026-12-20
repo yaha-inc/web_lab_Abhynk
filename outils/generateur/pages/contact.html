@@ -44,9 +44,8 @@
     <aside class="contact__aside">
       <div class="carte">
         <h2 style="font-size: 1.75rem;">Vous préférez un rendez-vous ?</h2>
-        <p class="texte-doux">Choisissez un créneau dans l’agenda de Yann.</p>
-        <a class="bouton bouton--secondaire" href="#" data-lien-rdv hidden style="align-self: flex-start;">Choisir un créneau</a>
-        <p data-rdv-manquant><span class="a-completer">[À COMPLÉTER : lien de prise de rendez-vous HubSpot, dans config.js]</span></p>
+        <p class="texte-doux">Choisissez un créneau pour un échange en visio avec Yann.</p>
+        <a class="bouton bouton--secondaire" href="#rendez-vous" style="align-self: flex-start;">Choisir un créneau</a>
       </div>
       <div class="carte">
         <p class="provisoire" style="align-self: flex-start; margin-bottom: 0;">Texte provisoire</p>
@@ -64,6 +63,21 @@
         <p>Courriel : <span data-courriel><span class="a-completer">[À COMPLÉTER : courriel public]</span></span></p>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="section" id="rendez-vous" aria-labelledby="titre-rendez-vous">
+  <div class="conteneur" data-agenda="general">
+    <h2 id="titre-rendez-vous">Choisir un créneau avec Yann</h2>
+    <p class="section__intro">Un échange en visio pour décrire votre situation.</p>
+    <div class="agenda"></div>
+    <div class="agenda__sans-accord">
+      <p>L’agenda s’affiche ici si vous acceptez les cookies HubSpot. Vous pouvez aussi l’ouvrir dans un nouvel onglet.</p>
+      <div class="groupe-boutons">
+        <a class="bouton bouton--principal" href="https://www.abhynk.com/meetings/yhallosserie/echange-visio-clone" data-lien-rdv="general" target="_blank" rel="noopener">Ouvrir l’agenda de Yann</a>
+        <button type="button" class="bouton bouton--secondaire" data-gerer-cookies hidden data-avec-js>Gérer les cookies</button>
+      </div>
+    </div>
   </div>
 </section>
 
