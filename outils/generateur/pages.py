@@ -31,7 +31,7 @@ FORMATS = """<div>
       <ul class="liste" style="margin-top: 16px;">
         <li><strong>Conseil.</strong> <span class="texte-doux">Un arbitrage préparé et défendu devant la direction.</span></li>
         <li><strong>Conduite de projet.</strong> <span class="texte-doux">La coordination des métiers et des outils jusqu’à la mise en service.</span></li>
-        <li><strong>Direction commerciale déléguée.</strong> <span class="texte-doux">Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.</span> <span class="a-completer">[À VALIDER : « déléguée » ou « externalisé »]</span></li>
+        <li><strong>Direction commerciale déléguée.</strong> <span class="texte-doux">Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.</span></li>
       </ul>
     </div>"""
 
