@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Simulateur poste client KREANCIA | ABHYNK</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Estimez la trésorerie libérée et le gain annuel avec les solutions de credit management et de recouvrement KREANCIA. Simulation indicative proposée par ABHYNK, partenaire de KREANCIA en Hauts-de-France et Île-de-France.">
+<style>
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-condensed-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-condensed-latin-700-normal.woff2") format("woff2"); }
+/* Layout : outil en deux colonnes, saisie à gauche, résultats collés à droite ; la frise des jours de DSO porte le propos.
+   Les trois couleurs du triangle ABHYNK codent les lignes d'offre : vert Prévenir, orange Recouvrer, bleu Piloter. */
+:root {
+  --bg: #FBFCFC;
+  --surface: #F1F5F6;
+  --field: #FFFFFF;
+  --ink: #1E2D34;
+  --slate: #496673;
+  --muted: #5A707B;
+  --line: #D6E0E4;
+  --green: #00A75D;   --green-ink: #00804A;
+  --orange: #E94E0F;  --orange-ink: #C9410A;
+  --blue: #009BD9;    --blue-ink: #00739F;
+  --cta-bg: #C9410A;  --cta-fg: #FFFFFF; --cta-hover: #B83B08;
+  --c-fin: #00A75D; --c-enc: #E94E0F; --c-tps: #009BD9; --c-res: #B8862B;
+  --warn-bg: #FFF4DB; --warn-ink: #6E4A00; --warn-line: #E2BC5C;
+  --danger: #B42318;
+  --sel: color-mix(in srgb, var(--blue) 10%, transparent);
+  --logo-chip: transparent;
+  --font-display: "Barlow", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Barlow", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-titre: "Barlow Condensed", "Segoe UI", system-ui, sans-serif;
+  --step--1: 0.875rem; --step-0: 1.0625rem; --step-1: 1.25rem; --step-2: 1.6rem; --step-3: clamp(1.9rem, 4.2vw, 2.6rem); --step-4: clamp(2.1rem, 5.2vw, 3.3rem);
+  --radius: 10px;
+  --wrap: 1240px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11191D; --surface: #172328; --field: #0D1417; --ink: #E6EDF0; --slate: #9DB4BF; --muted: #8FA4AE; --line: #2A3B43;
+    --green: #2DC57E; --green-ink: #2DC57E; --orange: #FF6A2E; --orange-ink: #FF7B45; --blue: #3DB7EE; --blue-ink: #3DB7EE;
+    --cta-bg: #FF6A2E; --cta-fg: #11191D; --cta-hover: #FF8551;
+    --c-fin: #1A9E62; --c-enc: #E2561C; --c-tps: #1F97CF; --c-res: #B4852A;
+    --warn-bg: #2B2414; --warn-ink: #F2C76B; --warn-line: #6B5523;
+    --danger: #FF8A80;
+    --logo-chip: #FBFCFC;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11191D; --surface: #172328; --field: #0D1417; --ink: #E6EDF0; --slate: #9DB4BF; --muted: #8FA4AE; --line: #2A3B43;
+  --green: #2DC57E; --green-ink: #2DC57E; --orange: #FF6A2E; --orange-ink: #FF7B45; --blue: #3DB7EE; --blue-ink: #3DB7EE;
+  --cta-bg: #FF6A2E; --cta-fg: #11191D; --cta-hover: #FF8551;
+  --c-fin: #1A9E62; --c-enc: #E2561C; --c-tps: #1F97CF; --c-res: #B4852A;
+  --warn-bg: #2B2414; --warn-ink: #F2C76B; --warn-line: #6B5523;
+  --danger: #FF8A80;
+  --logo-chip: #FBFCFC;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+img { max-width: 100%; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: var(--step-0); line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+h1, h2, h3 { font-family: var(--font-titre); line-height: 1.15; text-wrap: balance; margin: 0; color: var(--ink); }
+h1 { font-size: var(--step-4); font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: var(--step-1); font-weight: 700; }
+h3 { font-size: 1.02rem; font-weight: 600; }
+p { margin: 0; }
+a { color: var(--blue-ink); }
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.num { font-family: var(--font-display); font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-family: var(--font-display); font-size: var(--step--1); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
+
+/* Boutons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font-family: var(--font-display); font-weight: 600; font-size: 1rem; text-decoration: none; text-align: center; line-height: 1.2; cursor: pointer; border: 0; transition: background-color .15s ease, transform .15s ease; }
+.btn-primary { background: var(--cta-bg); color: var(--cta-fg); }
+.btn-primary:hover { background: var(--cta-hover); }
+.btn-ghost { color: var(--ink); background: transparent; border: 1.5px solid var(--line); }
+.btn-ghost:hover { border-color: var(--slate); }
+@media (prefers-reduced-motion: no-preference) { .btn:hover { transform: translateY(-1px); } }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--blue-ink); text-decoration: underline; text-underline-offset: 3px; font: inherit; font-size: 0.95rem; cursor: pointer; text-align: left; min-height: 32px; }
+
+/* En-tête */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 20px; padding-block: 10px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand img { height: 44px; width: auto; background: var(--logo-chip); border-radius: 8px; padding: 2px; }
+.brand span { font-family: var(--font-display); font-size: var(--step--1); font-weight: 600; line-height: 1.25; color: var(--slate); }
+.brand strong { display: block; color: var(--ink); font-weight: 700; letter-spacing: 0.04em; }
+.nav { display: flex; gap: 22px; margin-left: auto; }
+.nav a { color: var(--muted); text-decoration: none; font-family: var(--font-display); font-weight: 500; font-size: 0.95rem; }
+.nav a:hover { color: var(--ink); }
+.top .btn { min-height: 42px; padding: 0 18px; font-size: 0.95rem; }
+@media (max-width: 900px) { .nav { display: none; } .top .btn { margin-left: auto; } }
+@media (max-width: 420px) { .brand span { display: none; } }
+.c-banner { background: color-mix(in srgb, var(--blue) 13%, var(--bg)); border-bottom: 1px solid color-mix(in srgb, var(--blue) 35%, transparent); font-size: 0.95rem; }
+.c-banner .wrap { padding-block: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.c-banner strong { font-family: var(--font-display); font-weight: 600; }
+
+/* Introduction */
+.intro .wrap { padding-block: clamp(28px, 5vw, 52px) 24px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px 56px; align-items: end; }
+.intro-copy { display: grid; gap: 16px; }
+.intro-copy .lede { font-size: 1.15rem; color: var(--muted); max-width: 58ch; }
+.privacy { display: flex; gap: 10px; align-items: center; color: var(--ink); font-size: 0.98rem; }
+.privacy svg { width: 18px; height: 18px; flex: none; color: var(--green-ink); }
+.profile { display: grid; gap: 14px; border-top: 2px solid var(--ink); padding-top: 16px; }
+.profile-label { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+.seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg button { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font-family: var(--font-display); font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+.seg button:hover { border-color: var(--slate); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.select { display: grid; gap: 6px; }
+.select label { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+.select select { min-height: 44px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--field); color: var(--ink); font: inherit; padding: 0 12px; max-width: 100%; }
+@media (max-width: 860px) { .intro .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* Grille principale */
+.sim { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 28px; align-items: start; padding-block: 8px 72px; }
+@media (max-width: 1040px) { .sim { grid-template-columns: minmax(0, 1fr); } }
+.form { display: grid; gap: 14px; min-width: 0; }
+.example-note { font-size: 0.95rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+
+/* Étapes */
+.step { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); min-width: 0; }
+.step > summary { list-style: none; cursor: pointer; padding: 16px 18px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; border-radius: var(--radius); }
+.step > summary::-webkit-details-marker { display: none; }
+.step-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.step-n { font-family: var(--font-display); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
+.step-t { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; }
+.step-recap { grid-column: 1 / 2; color: var(--muted); font-size: 0.95rem; overflow-wrap: anywhere; }
+.chev { grid-row: 1 / span 2; grid-column: 2; width: 12px; height: 12px; border-right: 2px solid var(--slate); border-bottom: 2px solid var(--slate); transform: rotate(45deg); margin: 0 6px 6px 0; transition: transform .15s ease; }
+.step[open] > summary .chev { transform: rotate(-135deg); margin: 6px 6px 0 0; }
+.step-body { padding: 4px 18px 20px; display: grid; gap: 16px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 18px 20px; }
+.span-all { grid-column: 1 / -1; }
+.field { display: grid; gap: 6px; align-content: start; min-width: 0; }
+@supports (grid-template-rows: subgrid) {
+  .fields { grid-auto-rows: auto; row-gap: 0; }
+  .field { grid-row: span 4; grid-template-rows: subgrid; row-gap: 6px; padding-bottom: 18px; }
+  .field > label { align-self: end; }
+  .span-all { padding-bottom: 18px; }
+  .step-body { padding-bottom: 4px; }
+  .step-body > .next { margin-bottom: 16px; }
+  #fields-mod { padding-bottom: 2px; }
+}
+.field > label { font-weight: 600; font-size: 0.98rem; line-height: 1.3; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.badge { font-family: var(--font-display); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--slate); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; line-height: 1.5; }
+.opt { font-weight: 400; font-size: 0.85rem; color: var(--muted); }
+.input { display: flex; align-items: stretch; border: 1.5px solid var(--line); border-radius: 8px; background: var(--field); min-width: 0; }
+.input:focus-within { border-color: var(--blue); box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 22%, transparent); }
+.input input { flex: 1; min-width: 0; width: 100%; border: 0; background: transparent; font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; font-variant-numeric: tabular-nums; color: var(--ink); padding: 11px 12px; outline: none; }
+.input .badge { align-self: center; margin-right: 8px; flex: none; }
+.input .unit { padding: 0 12px; display: flex; align-items: center; color: var(--muted); font-size: 0.92rem; border-left: 1px solid var(--line); white-space: nowrap; }
+.help { font-size: 0.9rem; color: var(--muted); line-height: 1.4; }
+.field.is-invalid .input { border-color: var(--danger); }
+.err { color: var(--danger); font-size: 0.9rem; line-height: 1.35; }
+.computed { font-size: 0.95rem; color: var(--ink); background: var(--surface); border-radius: 8px; padding: 9px 12px; }
+.computed b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.next { display: none; justify-self: start; min-height: 44px; }
+@media (max-width: 700px) { .next { display: inline-flex; } }
+
+/* Module et interrupteur */
+.module-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 16px 18px; }
+.module-head h3 { font-size: 1.08rem; }
+.switch { position: relative; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; min-height: 44px; font-family: var(--font-display); font-weight: 600; font-size: 0.9rem; color: var(--muted); }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch-ui { width: 46px; height: 26px; border-radius: 999px; background: var(--line); position: relative; transition: background-color .15s ease; flex: none; }
+.switch-ui::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--field); box-shadow: 0 1px 2px rgba(0,0,0,.25); transition: transform .15s ease; }
+.switch input:checked + .switch-ui { background: var(--green-ink); }
+.switch input:checked + .switch-ui::after { transform: translateX(20px); }
+.switch input:focus-visible + .switch-ui { outline: 3px solid var(--blue); outline-offset: 3px; }
+#fields-mod { padding: 0 18px 20px; }
+
+/* Hypothèses */
+.table-scroll { overflow-x: auto; min-width: 0; }
+.hyp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 440px; }
+.hyp-table th, .hyp-table td { padding: 8px 6px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.hyp-table thead th { font-family: var(--font-display); font-weight: 600; font-size: 0.85rem; color: var(--slate); }
+.hyp-table .input input { padding: 8px 8px; font-size: 0.98rem; }
+.hyp-table .input .unit { padding: 0 8px; font-size: 0.85rem; }
+.hyp-plafond { max-width: 260px; }
+
+/* Résultats */
+.results { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 82px); max-height: calc(100vh - 98px); overflow: auto; overscroll-behavior: contain; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 22px; min-width: 0; scroll-margin-top: 90px; }
+@media (max-width: 1040px) { .results { position: static; max-height: none; overflow: visible; } }
+@media (max-width: 480px) { .results { padding: 18px 14px; border-radius: 12px; } }
+.res-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.scen { display: inline-flex; border: 1.5px solid var(--line); border-radius: 999px; padding: 3px; background: var(--bg); }
+.scen button { min-height: 36px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-family: var(--font-display); font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+.scen button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.headline { font-family: var(--font-display); font-weight: 600; font-size: 1.22rem; line-height: 1.35; text-wrap: pretty; }
+.block { display: grid; gap: 12px; border-top: 1px solid var(--line); padding-top: 18px; min-width: 0; }
+.block-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tag { font-family: var(--font-display); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; }
+.big { font-family: var(--font-titre); font-weight: 700; font-size: clamp(2rem, 3.6vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.big-treso { color: var(--green-ink); }
+.sub { color: var(--muted); font-size: 0.97rem; }
+.sub b { color: var(--ink); font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sw { width: 12px; height: 12px; border-radius: 3px; flex: none; background: var(--c); display: inline-block; }
+
+/* Frise des jours */
+.dso { display: grid; gap: 8px; padding-top: 22px; }
+.dso-bar { position: relative; height: 14px; display: flex; gap: 2px; }
+.dso-bar .acc { background: color-mix(in srgb, var(--slate) 35%, var(--surface)); border-radius: 0; height: 100%; }
+.dso-bar .ret { background: color-mix(in srgb, var(--orange) 70%, var(--surface)); border-radius: 0 4px 4px 0; height: 100%; }
+.dso-bar .acc:last-child { border-radius: 0 4px 4px 0; }
+.dso-mark { position: absolute; top: -6px; bottom: -6px; width: 3px; margin-left: -1.5px; background: var(--green-ink); border-radius: 2px; box-shadow: 0 0 0 2px var(--surface); }
+.dso-mark span { position: absolute; bottom: calc(100% + 2px); left: 50%; transform: translateX(-50%); font-family: var(--font-display); font-weight: 600; font-size: 0.8rem; color: var(--green-ink); white-space: nowrap; }
+.dso-scale { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.dso-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.85rem; color: var(--muted); }
+.dso-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dso-legend i { width: 12px; height: 8px; border-radius: 2px; display: inline-block; }
+
+/* Décomposition */
+.breakdown { list-style: none; margin: 0; padding: 0; display: grid; }
+.breakdown li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.breakdown li:last-child { border-bottom: 0; }
+.breakdown .sw { align-self: center; }
+.bk-l { display: grid; gap: 1px; }
+.bk-l small { color: var(--muted); font-size: 0.86rem; }
+.breakdown b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.equiv { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; font-size: 0.97rem; }
+.equiv b { font-family: var(--font-display); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Graphique empilé */
+.stack { display: grid; gap: 10px; position: relative; }
+.stack-row { display: grid; grid-template-columns: 76px minmax(0, 1fr) 64px; gap: 10px; align-items: center; }
+.stack-row.is-sel .stack-l { color: var(--ink); }
+.stack-l { font-family: var(--font-display); font-weight: 600; font-size: 0.85rem; color: var(--muted); }
+.stack-track { height: 20px; position: relative; }
+.stack-bar { height: 100%; display: flex; gap: 2px; border-radius: 0 4px 4px 0; overflow: hidden; }
+.stack-bar i { display: block; height: 100%; flex: none; min-width: 0; }
+.stack-v { font-family: var(--font-display); font-weight: 600; font-size: 0.85rem; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); white-space: nowrap; }
+.stack-empty { color: var(--muted); font-size: 0.95rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.85rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.tip { position: absolute; z-index: 3; pointer-events: none; background: var(--ink); color: var(--bg); font-size: 0.85rem; padding: 6px 10px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, calc(-100% - 8px)); }
+.tip b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Tableaux de résultats */
+.scen-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 380px; }
+.scen-table th, .scen-table td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scen-table th:first-child, .scen-table td:first-child { text-align: left; white-space: normal; }
+.scen-table thead th { font-family: var(--font-display); font-weight: 600; font-size: 0.82rem; color: var(--slate); }
+.scen-table .is-sel { background: var(--sel); }
+.scen-table tr.total td { font-weight: 600; color: var(--ink); }
+.scen-table td { color: var(--ink); }
+
+/* Alertes */
+.warns { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 6px; color: var(--warn-ink); }
+.warns-t { font-family: var(--font-display); font-weight: 600; font-size: 0.9rem; }
+.warns ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 0.95rem; }
+.warns .linkbtn { color: var(--warn-ink); font-size: 0.9rem; min-height: 0; margin-left: 4px; }
+
+/* Conseils */
+.tips { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.tips li { display: grid; gap: 4px; padding-left: 14px; border-left: 3px solid var(--c); }
+.tips .line { font-family: var(--font-display); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); }
+.tips p { font-size: 0.97rem; }
+.tips .linkbtn { font-size: 0.92rem; min-height: 0; }
+
+/* Détail du calcul */
+.calc { border-top: 1px solid var(--line); padding-top: 14px; }
+.calc > summary, .mini > summary { cursor: pointer; font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; min-height: 32px; display: flex; align-items: center; }
+.calc dl { margin: 12px 0 0; display: grid; gap: 10px; }
+.calc dt { font-weight: 600; font-size: 0.92rem; }
+.calc dd { margin: 0; font-size: 0.92rem; color: var(--muted); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.calc dd b { color: var(--ink); font-weight: 600; }
+.calc .note { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+
+/* Appel à l'action */
+.cta { display: grid; gap: 12px; border-top: 2px solid var(--ink); padding-top: 18px; }
+.cta h3 { font-size: 1.1rem; }
+.cta .btn { width: 100%; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.95rem; cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--cta-bg); flex: none; }
+.mini-actions { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.copy-status { font-size: 0.9rem; color: var(--green-ink); min-height: 1.2em; }
+#copy-fallback { width: 100%; min-height: 160px; font: 0.88rem/1.45 var(--font-body); color: var(--ink); background: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.disclaimer { font-size: 0.86rem; color: var(--muted); line-height: 1.45; }
+.price-note { font-size: 0.92rem; color: var(--ink); }
+
+
+/* Barre mobile */
+.mbar { display: none; }
+@media (max-width: 1040px) {
+  .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--ink); color: var(--bg); padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); transition: transform .2s ease; }
+  .mbar.is-hidden { transform: translateY(110%); }
+  .mbar small { display: block; font-size: 0.78rem; opacity: .75; font-family: var(--font-display); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .mbar b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; font-size: 0.98rem; }
+  .mbar .btn { min-height: 40px; padding: 0 16px; font-size: 0.9rem; flex: none; }
+  body { padding-bottom: 76px; }
+}
+
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+footer .wrap { display: grid; gap: 10px; padding-block: 28px 40px; }
+footer p { max-width: 95ch; }
+
+@media print {
+  .top, .c-banner, .mbar, .scen, .next, .cta, .linkbtn, .switch, .tip { display: none !important; }
+  .sim { grid-template-columns: minmax(0, 1fr); }
+  .results { position: static; max-height: none; overflow: visible; border: 0; padding: 0; background: none; }
+  body { padding-bottom: 0; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/kreancia/" aria-label="ABHYNK, retour à la page KREANCIA">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGcAAABwCAMAAAA0TJ7oAAAAwFBMVEVebHT1XAICm94gf39jc4gAqlcAoOljcoHrUQkOp2NbdYkA//9xcHTvTwQAAP8AqFkAlNX///+/PwDuTwQAf/8A/wAAqloAlNUA/39wgJEhi7gJf79fdHu2Xjdicn//PwB/AABwqKgTkaOqqqp/fwBZdYVVqlU/P78AnqRmmTNchzyFdm6qVar/AP///wAAAABldYTwUAUAltcAqll4fH5kc4JjcoFkcoNjcoEAsV7/AABjcoFVVapVqqoAldYAqVirUdO1AAAAQHRSTlMYE/4DFxENcvr9/QH9iAGijgEEewIBSF4C//kEqP5QBAIEFQMCnAMErwVx/wMBAQD8/v7+B02TM7D+Ac4DA9LPFP3IggAABflJREFUeNq1mol6mzgQgIdAjGMcuqTxblL3yNF07xVOxBED6fu/1UoaicMWh4QzXz+DbeDXrxkGggvEOJy9c+ns78x2AgsO+bj7SK7em3O3d3a7nbPfvzPnilwyjqmQMWfPdZbGQmCenUuGWZoKgVV2WCzNhMBCR2AMhQw535WOqRDYFJuFEJgXm5UQWBSbjRBYFZsMAyGwKbZG6Nt7cL4f6JgIgVWxmWcILIvNVAjsik3F5AzBjOyg0H8n5jgH2TEruckcR6szOUOTOd80OrvpF1aYUWwmXQ5mZAfjclKGYF52UMg5HadXhwtdnYozoDOx5MCqs5kLwaximy4Ec7PDm8KEkoPZ2UEh5xScQZ1pGZrAcYIxHSYU3s3mXI3qcCFnLoeSh+VyBLNcPkR0JqckT3+PcXbrJ/LPPM4PAvFqRGj5ZRV7hM7ilORzvFqP6azilLhzOMB04hEhrhOPCMEEnXhMaM02YUKP9hwqdIaFUIcJhdSaA0JnUGiJOnH8xOQtOT+kzpCQ0hnOEEzIzoiQ1OEZquw4UOv0CzU6g0IwTWdAqNYZLDmYUGwS9GU5osOEAmrBgZYOF9JyWjpcCMw5N5vzi0785RyH/3zWxPPzInSNOefkw+tLK14/aDbiB2/i7BeyNeW4m/OXbrz+6vzZkYH9bx0Mi0XgGnKYzsUB5ye56Q5l8XbAYUILM45LDnW4EKM3sSVHOlzo2ohzrHMkdKzTLwT9xfbyMiy00On0ZQgMdISQ29bRYHqEYHp2DoS2ep0eITDR6WRIr9MnBEY6LaFFn46+5MBIp8lQ2KfTI6TlnG/6dGqhbb+OVgjMdJRQGGzfejE6ITDKTi00qKMrOTDU4UKbmyBYvA1gNEJgqiOEHoZ1NBkCUx0uFDwM6uiEwKjYaqERnWMhMNbhQiM6GiEwzY6IP8Z0jkoOzHVYfBrFHAqBjc7Fahx0kCGw0VmtV6ZCYFpsQidemwqBjU4cGwt1OTfTssPucKcJuT2cqTrmQmCnE5tmCOx0jIXAothiCyGw1DEVArvsTBYi10ccofM6HBftvxJXZyPREoJ2Z/s5Gheroon1p7fRWJBAk5/Tx/XAfQh13b5nXJvOu3CIEFBKdf2AYvQcv/1V/2ZGz3co9Tyvmj1j7CAe1flkGQD7RzJeS9B9hMJ28ZQE8CN4IxSXpOwoef0IS3I2IZXFSjUcSvz6s4okfD0h1VROFDUcF4/UcLKTccKWTxQpnYZzT11aDnC8sqxwLLQqq1K8UqymqMWhBGjNwU+7HIXQc772PXqSC8XxCBQpsxKcKPD4vnmbUyZpnia4p+Rk0WMU3UfoAwkLIBE73zO+SvlrRsBPU58NSHEAcn5MKjgV6iQtTlIIu0I4SI4crOTEcv4p4eMrSHob3+YJTgrPLnJojg8aQcya0Elpi6Oi4Oek8gF+ZnlfMT8pbg24s9/MvJhikJwcRxuBeGwotsk8DSdOxZD9+CASfAbIFsq1w/EJclKlB3xWKM5B1ub4QH350PNfLUcMNWeTgUvkFAn4OLoWl8891MWWkfa8+TwTKVZWpeckOApPvk3xkIQULS6PzxwC6twpMmjXgVc+0lISXclR1x08MAW+4gf8q8LDfBTkd4/mBxzpU3VntukHtRnV1RtpZ9qX74ogVAXdOiqvSnayerGG45WUltD1gaAMw20g6+0eKwFfFIfoOPxrONA5zk/Ce4em77jyxMHThOo5iY9C7PzB7KQs8m69eareQn0flWsIdbWcXE6W8sV2Bvrzp+rt11CoOSA9HLkn7z+4vHfvXW0/ABr2cVT3Teu+eexDUSiDHHUq1hE9nKZMVDkONZf9jTWvY44aUoacW8nJeaMj2O/4fN2K4ySizeLFGVuwpxqv6Nf8liUisjvz2xi1WcCuT+KcLDg+EJsAEe37K1/hCz4CsWsCZPBCQkZ+fZUn2IT7HRAXQ/k7DK6yT/hwK6D1D2HsYlmqNyFbZxtkeZoWONP1VRXUCq0X/HAswPKuCepy8Yd+lrP7f3Y6TkooeUcOa1ds0oocpmHI/1pU/Kd1ZCObAAAAAElFTkSuQmCC" alt="ABHYNK" width="41" height="44">
+      <span><strong>KREANCIA</strong>Partenaire Hauts-de-France &amp; Île-de-France</span>
+    </a>
+    <nav class="nav" aria-label="Navigation">
+      <a href="/kreancia/#solutions">Solutions</a>
+      <a href="/kreancia/#rendez-vous">Audit offert</a>
+      <a href="#resultats">Ma simulation</a>
+    </nav>
+    <a class="btn btn-primary" href="/kreancia/#rendez-vous">Diagnostic gratuit</a>
+  </div>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="titre">
+    <div class="wrap">
+      <div class="intro-copy">
+        <p class="eyebrow">Simulateur poste client</p>
+        <h1 id="titre">Combien de cash dort dans votre poste client ?</h1>
+        <p class="lede">Entrez vos chiffres : le simulateur estime la trésorerie libérée et le gain annuel avec les solutions KREANCIA. 3 minutes, sans inscription.</p>
+        <p class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>Vos chiffres restent dans votre navigateur : rien n’est envoyé ni enregistré.</p>
+      </div>
+      <div class="profile">
+        <p class="profile-label" id="profil-label">Votre profil</p>
+        <div class="seg" role="group" aria-labelledby="profil-label" id="profils">
+          <button type="button" data-profil="pme" aria-pressed="true">TPE-PME</button>
+          <button type="button" data-profil="eti" aria-pressed="false">ETI</button>
+          <button type="button" data-profil="masse" aria-pressed="false">Portefeuille de masse</button>
+        </div>
+        <div class="select">
+          <label for="secteur">Secteur</label>
+          <select id="secteur">
+            <option value="sante">Santé et protection sociale</option>
+            <option value="distribution">Distribution B2B et négoce</option>
+            <option value="location">Location de matériel</option>
+            <option value="services">Services récurrents</option>
+            <option value="autre" selected>Autre</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap sim">
+    <form class="form" id="form" novalidate autocomplete="off" aria-label="Vos chiffres">
+      <p class="example-note" id="example-note"><span>Les champs marqués <span class="badge">Exemple</span> contiennent des valeurs d’illustration. Remplacez-les par vos chiffres.</span><button type="button" class="linkbtn" id="reload-example">Remettre toutes les valeurs d’exemple</button></p>
+
+      <details class="step" id="step-1" open>
+        <summary><span class="step-title"><span class="step-n">Étape 1</span><span class="step-t">Votre entreprise</span></span><span class="chev" aria-hidden="true"></span><span class="step-recap" id="recap-1"></span></summary>
+        <div class="step-body"><div class="fields" id="fields-1"></div><button type="button" class="btn btn-ghost next" data-next="2">Continuer</button></div>
+      </details>
+
+      <details class="step" id="step-2" open>
+        <summary><span class="step-title"><span class="step-n">Étape 2</span><span class="step-t">Votre poste client</span></span><span class="chev" aria-hidden="true"></span><span class="step-recap" id="recap-2"></span></summary>
+        <div class="step-body"><div class="fields" id="fields-2"></div><button type="button" class="btn btn-ghost next" data-next="3">Continuer</button></div>
+      </details>
+
+      <details class="step" id="step-3" open>
+        <summary><span class="step-title"><span class="step-n">Étape 3</span><span class="step-t">Vos impayés</span></span><span class="chev" aria-hidden="true"></span><span class="step-recap" id="recap-3"></span></summary>
+        <div class="step-body"><div class="fields" id="fields-3"></div><button type="button" class="btn btn-ghost next" data-next="4">Continuer</button></div>
+      </details>
+
+      <details class="step" id="step-4" open>
+        <summary><span class="step-title"><span class="step-n">Étape 4</span><span class="step-t">Vos équipes</span></span><span class="chev" aria-hidden="true"></span><span class="step-recap" id="recap-4"></span></summary>
+        <div class="step-body"><div class="fields" id="fields-4"></div></div>
+      </details>
+
+      <section class="step" id="module" aria-labelledby="mod-t">
+        <div class="module-head">
+          <div><h3 id="mod-t">Ventes de matériel</h3><p class="help">Option : estimez l’apport d’une clause de réserve de propriété inscrite au greffe (Protekteo).</p></div>
+          <label class="switch"><input type="checkbox" id="protekteoActif" role="switch"><span class="switch-ui" aria-hidden="true"></span><span id="switch-txt">Désactivé</span><span class="sr"> : module Ventes de matériel</span></label>
+        </div>
+        <div class="fields" id="fields-mod" hidden></div>
+      </section>
+
+      <details class="step" id="hyp">
+        <summary><span class="step-title"><span class="step-n">Hypothèses</span><span class="step-t">Ajuster les hypothèses KREANCIA</span></span><span class="chev" aria-hidden="true"></span><span class="step-recap" id="recap-hyp"></span></summary>
+        <div class="step-body">
+          <p class="help">Les trois scénarios encadrent les résultats annoncés par KREANCIA : −20&nbsp;% de DSO, −50&nbsp;% d’encours avec la relance téléphonique. Ils sont à confirmer lors du diagnostic.</p>
+          <div class="table-scroll"><table class="hyp-table" id="hyp-table"></table></div>
+          <div class="field hyp-plafond"><label for="plafondTaux">Plafond du taux de recouvrement cible</label><div class="input"><input id="plafondTaux" type="text" inputmode="decimal" autocomplete="off"><span class="unit" aria-hidden="true">%</span></div></div>
+          <button type="button" class="linkbtn" id="hyp-reset">Revenir aux hypothèses par défaut</button>
+        </div>
+      </details>
+    </form>
+
+    <aside class="results" id="resultats" aria-labelledby="res-t" tabindex="-1">
+      <div class="res-top">
+        <h2 id="res-t">Votre simulation</h2>
+        <div class="scen" role="group" aria-label="Scénario affiché" id="scen">
+          <button type="button" data-sc="prudent" aria-pressed="false">Prudent</button>
+          <button type="button" data-sc="central" aria-pressed="true">Central</button>
+          <button type="button" data-sc="ambitieux" aria-pressed="false">Ambitieux</button>
+        </div>
+      </div>
+      <p class="headline" id="headline" aria-live="polite"></p>
+      <div class="warns" id="warns" hidden><p class="warns-t">À vérifier</p><ul id="warns-list"></ul></div>
+
+      <section class="block" aria-labelledby="t-treso">
+        <div class="block-head"><span class="sw" style="--c: var(--c-fin)"></span><h3 id="t-treso">Trésorerie libérée</h3><span class="tag">une fois</span></div>
+        <p class="big big-treso" id="r-treso">—</p>
+        <p class="sub" id="r-treso-sub"></p>
+        <div class="dso" id="dso-viz" aria-hidden="true" hidden>
+          <div class="dso-bar"><span class="acc" id="dso-acc"></span><span class="ret" id="dso-ret"></span><span class="dso-mark" id="dso-mark"><span id="dso-mark-t"></span></span></div>
+          <div class="dso-scale"><span>Facture</span><span id="dso-end"></span></div>
+          <div class="dso-legend"><span><i style="background: color-mix(in srgb, var(--slate) 35%, var(--surface))"></i><span id="lg-acc"></span></span><span><i style="background: color-mix(in srgb, var(--orange) 70%, var(--surface))"></i><span id="lg-ret"></span></span><span><i style="background: var(--green-ink); width: 3px"></i><span id="lg-cible"></span></span></div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="t-gain">
+        <div class="block-head"><h3 id="t-gain">Gain annuel</h3><span class="tag">chaque année</span></div>
+        <p class="big" id="r-gain">—</p>
+        <ul class="breakdown">
+          <li id="row-enc"><span class="sw" style="--c: var(--c-enc)"></span><span class="bk-l">Encaissements supplémentaires<small id="r-enc-sub"></small></span><b id="r-enc">—</b></li>
+          <li id="row-fin"><span class="sw" style="--c: var(--c-fin)"></span><span class="bk-l">Frais financiers évités<small id="r-fin-sub"></small></span><b id="r-fin">—</b></li>
+          <li id="row-tps"><span class="sw" style="--c: var(--c-tps)"></span><span class="bk-l">Temps de relance libéré<small id="r-tps-sub"></small></span><b id="r-tps">—</b></li>
+          <li id="row-res" hidden><span class="sw" style="--c: var(--c-res)"></span><span class="bk-l">Réserve de propriété<small id="r-res-sub"></small></span><b id="r-res">—</b></li>
+        </ul>
+        <p class="equiv" id="r-equiv" hidden></p>
+      </section>
+
+      <section class="block" aria-labelledby="t-scen">
+        <h3 id="t-scen">Gain annuel selon le scénario</h3>
+        <div class="stack" id="stack" aria-hidden="true"></div>
+        <div class="legend" aria-hidden="true"><span><span class="sw" style="--c: var(--c-fin)"></span>Frais financiers</span><span><span class="sw" style="--c: var(--c-enc)"></span>Encaissements</span><span><span class="sw" style="--c: var(--c-tps)"></span>Temps</span><span id="lg-res" hidden><span class="sw" style="--c: var(--c-res)"></span>Réserve de propriété</span></div>
+        <div class="table-scroll"><table class="scen-table" id="scen-table"><caption class="sr">Résultats détaillés des trois scénarios</caption></table></div>
+      </section>
+
+      <section class="block" aria-labelledby="t-tips" id="tips-block">
+        <h3 id="t-tips">Ce que KREANCIA mettrait en place</h3>
+        <ul class="tips" id="tips"></ul>
+      </section>
+      <details class="calc" id="calc-box">
+        <summary>Comment c’est calculé</summary>
+        <dl id="calc"></dl>
+      </details>
+
+      <section class="cta" aria-labelledby="t-cta">
+        <h3 id="t-cta">Vérifier ces chiffres sur vos vrais encours</h3>
+        <p class="price-note">Le diagnostic gratuit de 30 minutes confirme les hypothèses. KREANCIA établit la proposition chiffrée après le diagnostic.</p>
+        <a class="btn btn-primary" id="cta-diag" href="/contact/?enjeu=kreancia">Recevoir un diagnostic gratuit de mon poste client</a>
+        <label class="check"><input type="checkbox" id="joindre"><span>Joindre ma simulation à ma demande</span></label>
+        <a class="btn btn-ghost" href="https://meetings-eu1.hubspot.com/yhallosserie/kreancia-par-abhynkl" target="_blank" rel="noopener">Choisir un créneau</a>
+        <div class="mini-actions"><button type="button" class="linkbtn" id="copy-summary">Copier le résumé</button><button type="button" class="linkbtn" id="copy-link">Copier le lien de cette simulation</button></div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+        <textarea id="copy-fallback" readonly hidden aria-label="Texte à copier"></textarea>
+      </section>
+      <p class="disclaimer">Simulation indicative fondée sur vos données et sur des hypothèses à confirmer lors du diagnostic. Les résultats annoncés par KREANCIA varient selon les portefeuilles.</p>
+    </aside>
+  </div>
+</main>
+
+<div class="mbar" id="mbar">
+  <div><small id="mbar-l">Scénario central</small><b id="mbar-t">—</b></div>
+  <a class="btn btn-primary" href="#resultats">Voir le détail</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>ABHYNK, partenaire indépendant de KREANCIA en Hauts-de-France et Île-de-France. KREANCIA, SASU au capital de 108&nbsp;000&nbsp;€, RCS Strasbourg 984&nbsp;436&nbsp;238, 1A rue de Bouxwiller, 67000 Strasbourg.</p>
+    <p>Simulation indicative : les résultats annoncés par KREANCIA ou observés chez ses clients varient selon les portefeuilles. Aucun chiffre saisi ne quitte votre navigateur.</p>
+    <p>© 2026 ABHYNK, Lille.</p>
+  </div>
+</footer>
+
+<script id="engine">
+/* Moteur de calcul : fonctions pures, sans accès au DOM. Simulateur.runTests() vérifie les cas d'acceptation. */
+var Simulateur = (function () {
+  'use strict';
+  var CONFIG = {
+    scenarios: {
+      prudent:   { label: 'Prudent',   reductionDso: 0.08, gainPoints: 0.03, partTempsLibere: 0.40 },
+      central:   { label: 'Central',   reductionDso: 0.14, gainPoints: 0.05, partTempsLibere: 0.60 },
+      ambitieux: { label: 'Ambitieux', reductionDso: 0.20, gainPoints: 0.08, partTempsLibere: 0.75 }
+    },
+    ordre: ['prudent', 'central', 'ambitieux'],
+    plafondTaux: 0.90,
+    heuresEtp: 1607
+  };
+
+  function n(x) { return typeof x === 'number' && isFinite(x) ? x : null; }
+  function somme(arr) { var s = 0; for (var i = 0; i < arr.length; i++) s += arr[i]; return s; }
+
+  /* Lecture d'un nombre saisi à la française : « 1 500 000 », « 1,5 », « 12 % », « 1,5 M€ », « 150 k ». */
+  function parseFr(s) {
+    if (s === null || s === undefined) return null;
+    var t = String(s).trim().toLowerCase();
+    if (!t) return null;
+    t = t.replace(/[\s  ]/g, '').replace(/€|%|euros?/g, '');
+    if (!t) return null;
+    var mult = 1;
+    if (/md$/.test(t)) { mult = 1e9; t = t.slice(0, -2); }
+    else if (/m$/.test(t)) { mult = 1e6; t = t.slice(0, -1); }
+    else if (/k$/.test(t)) { mult = 1e3; t = t.slice(0, -1); }
+    var virgules = (t.match(/,/g) || []).length;
+    if (virgules && t.indexOf('.') !== -1) t = t.replace(/\./g, '').replace(',', '.');
+    else if (virgules > 1) t = t.replace(/,/g, '');
+    else if (virgules === 1) t = t.replace(',', '.');
+    else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+    if (!/^-?(\d+\.?\d*|\.\d+)$/.test(t)) return NaN;
+    return Math.round(parseFloat(t) * mult * 1e6) / 1e6;
+  }
+
+  /* inp : montants en euros, durées en jours, taux en décimal (0,05 = 5 %). sc : un scénario de CONFIG.scenarios. */
+  function calculer(inp, sc, opts) {
+    opts = opts || {};
+    var plafond = n(opts.plafondTaux) !== null ? opts.plafondTaux : CONFIG.plafondTaux;
+    var r = {
+      tresorerieLiberee: null, fraisFinanciersEvites: null, encaissementsSupplementaires: null,
+      heuresLiberees: null, valeurTemps: null, etp: null, protekteo: null,
+      gainAnnuel: null, caEquivalent: null, tauxCible: null, montantMoyen: null
+    };
+    var ca = n(inp.ca), dso = n(inp.dso), delai = n(inp.delaiContractuel);
+    if (ca > 0 && dso > 0 && delai !== null) {
+      r.caJour = ca / 365;
+      r.retard = Math.max(0, dso - delai);
+      r.deltaDso = Math.min(dso * sc.reductionDso, r.retard);
+      r.dsoCible = dso - r.deltaDso;
+      r.tresorerieLiberee = r.caJour * r.deltaDso;
+      var tf = n(inp.tauxFinancement);
+      if (tf !== null) r.fraisFinanciersEvites = r.tresorerieLiberee * tf;
+    }
+    var imp = n(inp.impayesAnnuels), ta = n(inp.tauxActuel), nb = n(inp.nbDossiers);
+    if (imp > 0 && nb > 0) r.montantMoyen = imp / nb;
+    if (imp > 0 && ta !== null) {
+      r.tauxCible = Math.max(ta, Math.min(ta + sc.gainPoints, plafond));
+      r.encaissementsSupplementaires = imp * (r.tauxCible - ta);
+    }
+    var h = n(inp.heuresMois), ch = n(inp.coutHoraire);
+    if (h !== null && h >= 0) {
+      r.heuresLiberees = h * 12 * sc.partTempsLibere;
+      r.etp = r.heuresLiberees / CONFIG.heuresEtp;
+      if (ch !== null) r.valeurTemps = r.heuresLiberees * ch;
+    }
+    if (inp.protekteoActif) {
+      var cm = n(inp.caMateriel), td = n(inp.tauxDefaillance), pr = n(inp.partRevendicable);
+      if (cm > 0 && dso > 0 && td !== null && pr !== null) {
+        r.encoursExpose = cm / 365 * dso;
+        r.protekteo = r.encoursExpose * td * pr;
+      }
+    }
+    var gains = [r.fraisFinanciersEvites, r.encaissementsSupplementaires, r.valeurTemps, r.protekteo].filter(function (x) { return x !== null; });
+    if (gains.length) r.gainAnnuel = somme(gains);
+    /* Le temps libéré est une valeur d'opportunité : il n'entre pas dans le chiffre d'affaires équivalent. */
+    var cash = [r.encaissementsSupplementaires, r.fraisFinanciersEvites, r.protekteo].filter(function (x) { return x !== null; });
+    var mn = n(inp.margeNette);
+    if (cash.length && mn > 0) r.caEquivalent = somme(cash) / mn;
+    return r;
+  }
+
+  function runTests() {
+    var sc = { reductionDso: 0.20, gainPoints: 0.01, partTempsLibere: 0.60 };
+    var t = [];
+    function eq(nom, obtenu, attendu, tol) {
+      t.push({ test: nom, attendu: attendu, obtenu: obtenu, ok: obtenu !== null && obtenu !== undefined && Math.abs(obtenu - attendu) <= (tol === undefined ? 1 : tol) });
+    }
+    var r1 = calculer({ ca: 1e7, delaiContractuel: 45, dso: 70, tauxFinancement: 0.05 }, sc);
+    eq('1. jours gagnés', r1.deltaDso, 14, 1e-9);
+    eq('1. trésorerie libérée', r1.tresorerieLiberee, 383562);
+    var r2 = calculer({ ca: 1e7, delaiContractuel: 60, dso: 70 }, sc);
+    eq('2. jours gagnés (plafonnés au retard)', r2.deltaDso, 10, 1e-9);
+    eq('2. trésorerie libérée', r2.tresorerieLiberee, 273973);
+    eq('3. frais financiers évités', r1.fraisFinanciersEvites, 19178);
+    eq('4. +1 point sur 1,5 M€', calculer({ impayesAnnuels: 1.5e6, tauxActuel: 0.35 }, sc).encaissementsSupplementaires, 15000);
+    eq('5. +1 point sur 10 M€', calculer({ impayesAnnuels: 1e7, tauxActuel: 0.35 }, sc).encaissementsSupplementaires, 100000);
+    eq('6. CA équivalent', calculer({ impayesAnnuels: 1.5e6, tauxActuel: 0.35, margeNette: 0.05 }, sc).caEquivalent, 300000);
+    var r7 = calculer({ heuresMois: 20, coutHoraire: 35 }, sc);
+    eq('7. heures libérées', r7.heuresLiberees, 144, 1e-9);
+    eq('7. valeur du temps', r7.valeurTemps, 5040);
+    eq('7. ETP', Math.round(r7.etp * 100) / 100, 0.09, 1e-9);
+    eq('8. réserve de propriété', calculer({ protekteoActif: true, caMateriel: 3650000, dso: 60, tauxDefaillance: 0.015, partRevendicable: 0.30 }, sc).protekteo, 2700);
+
+
+    eq('11. « 1 500 000 »', parseFr('1 500 000'), 1500000, 0);
+    eq('11. « 1500000 »', parseFr('1500000'), 1500000, 0);
+    eq('11. « 1,5 »', parseFr('1,5'), 1.5, 0);
+    eq('11. « 12 % »', parseFr('12 %'), 12, 0);
+    eq('11. « 1,5 M€ »', parseFr('1,5 M€'), 1500000, 0);
+    t.push({ test: '11. champ vide', attendu: null, obtenu: parseFr(''), ok: parseFr('') === null });
+    var vide = calculer({}, sc);
+    t.push({ test: '11. aucun résultat sans saisie', attendu: null, obtenu: vide.gainAnnuel, ok: vide.gainAnnuel === null && vide.tresorerieLiberee === null });
+    if (typeof console !== 'undefined' && console.table) console.table(t);
+    return { ok: t.every(function (x) { return x.ok; }), tests: t };
+  }
+
+  return { CONFIG: CONFIG, parseFr: parseFr, calculer: calculer, runTests: runTests };
+})();
+if (typeof module !== 'undefined') module.exports = Simulateur;
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var EDITION = 'public';
+  var S = Simulateur, CONF = S.CONFIG;
+  var URL_PUBLIC = 'https://www.abhynk.com/kreancia/simulateur-conseiller.html';
+  var URL_DIAG = '/contact/?enjeu=kreancia';
+  document.documentElement.lang = 'fr';
+
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var NBSP = ' ';
+  var NF0 = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 0 });
+  var NF1 = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
+  var NF2 = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
+  function eur(v) { return NF0.format(Math.round(v)) + NBSP + '€'; }
+  function eurR(v) { return eur(Math.abs(v) >= 10000 ? Math.round(v / 1000) * 1000 : v); }
+  function kEur(v) {
+    var a = Math.abs(v);
+    if (a >= 1e6) return NF1.format(v / 1e6) + NBSP + 'M€';
+    if (a >= 1e4) return NF0.format(Math.round(v / 1000)) + NBSP + 'k€';
+    if (a >= 1000) return NF1.format(v / 1000) + NBSP + 'k€';
+    return NF0.format(Math.round(v)) + NBSP + '€';
+  }
+  function pct(v) { return NF1.format(v * 100) + NBSP + '%'; }
+  function pts(v) { return NF1.format(v * 100) + NBSP + (Math.abs(v * 100) >= 2 ? 'points' : 'point'); }
+  function j0(v) { return NF0.format(Math.round(v)) + NBSP + 'j'; }
+  function j1(v) { return NF1.format(v) + NBSP + 'j'; }
+  function h0(v) { return NF0.format(Math.round(v)) + NBSP + 'h'; }
+
+  /* Champs saisis. Les taux sont saisis en pourcentage et convertis pour le moteur. */
+  var FIELDS = [
+    { id: 'ca', step: 1, label: 'Chiffre d’affaires annuel HT', unit: '€', sr: 'en euros', min: 1000, max: 1e11, ex: '5 000 000' },
+    { id: 'margeNette', step: 1, label: 'Marge nette', unit: '%', sr: 'en pourcentage', min: 0, max: 60, ex: '5', help: 'Résultat net rapporté au chiffre d’affaires.' },
+    { id: 'tauxFinancement', step: 1, label: 'Coût de votre financement court terme', unit: '%', sr: 'en pourcentage', min: 0, max: 30, ex: '5', help: 'Découvert, Dailly, affacturage.' },
+    { id: 'delaiContractuel', step: 2, label: 'Délai de paiement accordé', unit: 'jours', sr: 'en jours', min: 0, max: 120, ex: '45', help: 'Moyenne des délais inscrits sur vos factures.' },
+    { id: 'dso', step: 2, label: 'DSO actuel', unit: 'jours', sr: 'en jours', min: 1, max: 365, ex: '65', help: 'Délai moyen réel entre la facture et le paiement.' },
+    { id: 'encoursClients', step: 2, label: 'Encours clients total', unit: '€', sr: 'en euros', min: 0, max: 1e11, ex: '900 000', help: 'Factures clients non réglées à date. Le DSO est calculé à partir de ce montant.', toggled: true },
+    { id: 'encoursEchu', step: 2, label: 'Encours échu', unit: '€', sr: 'en euros', min: 0, max: 1e11, ex: '250 000', help: 'Part de l’encours dont l’échéance est dépassée.', optional: true },
+    { id: 'impayesAnnuels', step: 3, label: 'Impayés confiés ou à confier chaque année', unit: '€', sr: 'en euros', min: 0, max: 1e11, ex: '150 000', help: 'Factures que vos relances n’ont pas suffi à encaisser.' },
+    { id: 'nbDossiers', step: 3, label: 'Nombre de dossiers par an', unit: 'dossiers', sr: '', min: 1, max: 1e7, ex: '120', int: true },
+    { id: 'tauxActuel', step: 3, label: 'Taux de recouvrement actuel', unit: '%', sr: 'en pourcentage', min: 0, max: 100, ex: '30', help: 'Avec vos relances internes ou votre prestataire actuel.' },
+    { id: 'partB2C', step: 3, label: 'Part de particuliers', unit: '%', sr: 'en pourcentage', min: 0, max: 100, ex: '0' },
+    { id: 'partExport', step: 3, label: 'Part des impayés à l’étranger', unit: '%', sr: 'en pourcentage', min: 0, max: 100, ex: '10', optional: true },
+    { id: 'heuresMois', step: 4, label: 'Heures consacrées aux relances', unit: 'h / mois', sr: 'en heures par mois', min: 0, max: 5000, ex: '15', help: 'Appels, courriers, emails, suivi des promesses de paiement.' },
+    { id: 'coutHoraire', step: 4, label: 'Coût horaire chargé', unit: '€ / h', sr: 'en euros par heure', min: 0, max: 500, ex: '35', help: 'Salaire chargé rapporté aux heures travaillées.' },
+    { id: 'caMateriel', step: 'mod', label: 'Ventes annuelles de biens identifiables', unit: '€', sr: 'en euros', min: 0, max: 1e11, ex: '1 000 000', help: 'Matériel, équipements, stocks : ce qui peut être repris si le client entre en procédure collective.' },
+    { id: 'tauxDefaillance', step: 'mod', label: 'Clients en procédure collective chaque année', unit: '%', sr: 'en pourcentage', min: 0, max: 50, ex: '1,5', help: 'Hypothèse à ajuster selon votre secteur.' },
+    { id: 'partRevendicable', step: 'mod', label: 'Part des biens encore récupérables', unit: '%', sr: 'en pourcentage', min: 0, max: 100, ex: '30', help: 'Biens retrouvés et identifiables au moment de la revendication.' }
+  ];
+  var FMAP = {}; FIELDS.forEach(function (f) { FMAP[f.id] = f; });
+  var PCT = ['margeNette', 'tauxFinancement', 'tauxActuel', 'partB2C', 'partExport', 'tauxDefaillance', 'partRevendicable'];
+
+  /* Valeurs d'exemple, toutes illustratives. */
+  var COMMUN = { encoursClients: '', encoursEchu: '', partExport: '', tauxDefaillance: 1.5, partRevendicable: 30 };
+  var PRESETS = {
+    pme:   { ca: 5000000,  margeNette: 5, tauxFinancement: 5, delaiContractuel: 45, dso: 65, impayesAnnuels: 150000,  nbDossiers: 120,  tauxActuel: 30, partB2C: 0,  heuresMois: 15, coutHoraire: 35, caMateriel: 1000000 },
+    eti:   { ca: 80000000, margeNette: 4, tauxFinancement: 5, delaiContractuel: 60, dso: 75, impayesAnnuels: 1500000, nbDossiers: 900,  tauxActuel: 40, partB2C: 0,  heuresMois: 60, coutHoraire: 35, caMateriel: 10000000 },
+    masse: { ca: 50000000, margeNette: 2, tauxFinancement: 5, delaiContractuel: 30, dso: 40, impayesAnnuels: 1000000, nbDossiers: 5000, tauxActuel: 35, partB2C: 80, heuresMois: 80, coutHoraire: 35, caMateriel: 5000000 }
+  };
+  var LINES = { prevenir: { nom: 'Prévenir', c: 'var(--green-ink)' }, recouvrer: { nom: 'Recouvrer', c: 'var(--orange)' }, piloter: { nom: 'Piloter', c: 'var(--blue)' } };
+
+  var state = { profil: 'pme', sc: 'central', example: {}, hyp: JSON.parse(JSON.stringify(CONF.scenarios)), plafond: CONF.plafondTaux, encoursOuvert: false };
+  var last = null;
+
+  /* ---------- Construction du formulaire ---------- */
+  function fieldHTML(f) {
+    var desc = [f.help ? 'h-' + f.id : '', 'e-' + f.id].filter(Boolean).join(' ');
+    return '<div class="field' + (f.toggled ? ' span-all' : '') + '" id="f-' + f.id + '"' + (f.toggled ? ' hidden' : '') + '>' +
+      '<label for="' + f.id + '"><span>' + f.label + (f.sr ? '<span class="sr">, ' + f.sr + '</span>' : '') + '</span>' +
+      (f.optional ? '<span class="opt">facultatif</span>' : '') + '</label>' +
+      '<div class="input"><input id="' + f.id + '" name="' + f.id + '" type="text" inputmode="' + (f.int ? 'numeric' : 'decimal') + '" autocomplete="off" aria-describedby="' + desc + ' x-' + f.id + '"><span class="badge" id="x-' + f.id + '" data-badge hidden>Exemple</span><span class="unit" aria-hidden="true">' + f.unit + '</span></div>' +
+      (f.help ? '<p class="help" id="h-' + f.id + '">' + f.help + '</p>' : '') +
+      '<p class="err" id="e-' + f.id + '" hidden></p></div>';
+  }
+  ['1', '2', '3', '4', 'mod'].forEach(function (s) {
+    var box = document.getElementById('fields-' + s);
+    var html = '';
+    FIELDS.forEach(function (f) {
+      if (String(f.step) !== s) return;
+      html += fieldHTML(f);
+      if (f.id === 'dso') html += '<div class="span-all" style="display:grid;gap:8px"><button type="button" class="linkbtn" id="toggle-encours" aria-expanded="false" aria-controls="f-encoursClients">Je ne connais pas mon DSO : le calculer à partir de mon encours</button><p class="computed" id="dso-calc" hidden></p></div>';
+    });
+    if (s === '3') html += '<p class="computed span-all" id="mm-calc" hidden></p>';
+    box.innerHTML = html;
+  });
+
+  function buildHypTable() {
+    var rows = [
+      { k: 'reductionDso', label: 'Réduction du DSO', unit: '%', max: 50 },
+      { k: 'gainPoints', label: 'Gain de taux de recouvrement', unit: 'points', max: 50 },
+      { k: 'partTempsLibere', label: 'Temps de relance libéré', unit: '%', max: 100 }
+    ];
+    var h = '<thead><tr><th scope="col">Hypothèse</th>' + CONF.ordre.map(function (s) { return '<th scope="col">' + CONF.scenarios[s].label + '</th>'; }).join('') + '</tr></thead><tbody>';
+    rows.forEach(function (r) {
+      h += '<tr><th scope="row">' + r.label + '</th>' + CONF.ordre.map(function (s) {
+        var id = 'hyp-' + s + '-' + r.k;
+        return '<td><div class="input"><input id="' + id + '" data-sc="' + s + '" data-k="' + r.k + '" data-max="' + r.max + '" type="text" inputmode="decimal" autocomplete="off" aria-label="' + r.label + ', scénario ' + CONF.scenarios[s].label.toLowerCase() + ', en ' + (r.unit === '%' ? 'pourcentage' : 'points') + '"><span class="unit" aria-hidden="true">' + (r.unit === '%' ? '%' : 'pts') + '</span></div></td>';
+      }).join('') + '</tr>';
+    });
+    $('#hyp-table').innerHTML = h + '</tbody>';
+  }
+  buildHypTable();
+
+  function fmtInput(v, id) {
+    if (v === null || v === '' || v === undefined) return '';
+    return (id && FMAP[id] && FMAP[id].int) ? NF0.format(v) : NF2.format(v);
+  }
+  function fillHyp() {
+    CONF.ordre.forEach(function (s) {
+      ['reductionDso', 'gainPoints', 'partTempsLibere'].forEach(function (k) {
+        document.getElementById('hyp-' + s + '-' + k).value = NF2.format(Math.round(state.hyp[s][k] * 10000) / 100);
+      });
+    });
+    $('#plafondTaux').value = NF2.format(state.plafond * 100);
+  }
+
+  /* ---------- Valeurs d'exemple ---------- */
+  function applyPreset(force) {
+    var p = Object.assign({}, COMMUN, PRESETS[state.profil]);
+    FIELDS.forEach(function (f) {
+      if (!(f.id in p)) return;
+      var el = document.getElementById(f.id);
+      if (force || state.example[f.id] !== false) {
+        el.value = fmtInput(p[f.id], f.id);
+        state.example[f.id] = p[f.id] !== '';
+      }
+    });
+    renderBadges();
+  }
+  function renderBadges() {
+    var any = false;
+    FIELDS.forEach(function (f) {
+      var b = $('#f-' + f.id + ' [data-badge]');
+      var on = state.example[f.id] === true && document.getElementById(f.id).value !== '';
+      b.hidden = !on;
+      if (on && !document.getElementById('f-' + f.id).hidden && !(f.step === 'mod' && !$('#protekteoActif').checked)) any = true;
+    });
+    $('#example-note').hidden = !any;
+  }
+
+  /* ---------- Lecture des champs ---------- */
+  function readField(f) {
+    var el = document.getElementById(f.id);
+    var v = S.parseFr(el.value), err = null;
+    if (v !== null && isNaN(v)) { err = 'Entrez un nombre, par exemple ' + f.ex + '.'; v = null; }
+    else if (v !== null && (v < f.min || v > f.max)) { err = 'Entrez une valeur entre ' + NF2.format(f.min) + ' et ' + NF2.format(f.max) + '.'; v = null; }
+    return { v: v, err: err };
+  }
+  function gather() {
+    var vals = {};
+    FIELDS.forEach(function (f) {
+      var hiddenField = (f.toggled && !state.encoursOuvert);
+      var r = hiddenField ? { v: null, err: null } : readField(f);
+      vals[f.id] = r.v;
+      var e = document.getElementById('e-' + f.id);
+      e.hidden = !r.err; e.textContent = r.err || '';
+      document.getElementById('f-' + f.id).classList.toggle('is-invalid', !!r.err);
+      document.getElementById(f.id).setAttribute('aria-invalid', r.err ? 'true' : 'false');
+    });
+    var inp = {};
+    Object.keys(vals).forEach(function (k) { inp[k] = vals[k] === null ? null : (PCT.indexOf(k) !== -1 ? vals[k] / 100 : vals[k]); });
+    inp.dsoSaisi = vals.dso;
+    inp.dsoCalcule = (state.encoursOuvert && vals.encoursClients > 0 && vals.ca > 0) ? vals.encoursClients / vals.ca * 365 : null;
+    inp.dso = inp.dsoSaisi !== null ? inp.dsoSaisi : inp.dsoCalcule;
+    inp.protekteoActif = $('#protekteoActif').checked;
+    return inp;
+  }
+
+  function readHyp() {
+    $$('#hyp-table input').forEach(function (el) {
+      var v = S.parseFr(el.value), max = Number(el.dataset.max);
+      var ok = v !== null && !isNaN(v) && v >= 0 && v <= max;
+      el.closest('.input').style.borderColor = ok ? '' : 'var(--danger)';
+      if (ok) state.hyp[el.dataset.sc][el.dataset.k] = v / 100;
+    });
+    var p = S.parseFr($('#plafondTaux').value);
+    var okp = p !== null && !isNaN(p) && p > 0 && p <= 100;
+    $('#plafondTaux').closest('.input').style.borderColor = okp ? '' : 'var(--danger)';
+    if (okp) state.plafond = p / 100;
+  }
+
+  /* ---------- Contrôles de cohérence ---------- */
+  function checks(inp) {
+    var w = [], blocked = false;
+    if (inp.dsoSaisi !== null && inp.delaiContractuel !== null && inp.dsoSaisi < inp.delaiContractuel)
+      w.push({ t: 'Votre DSO (' + j0(inp.dsoSaisi) + ') est inférieur au délai accordé (' + j0(inp.delaiContractuel) + ') : vérifiez ces deux chiffres.', f: 'dso' });
+    if (state.encoursOuvert && inp.encoursClients !== null && inp.encoursEchu !== null && inp.encoursEchu > inp.encoursClients)
+      w.push({ t: 'L’encours échu dépasse l’encours total.', f: 'encoursEchu' });
+    if (inp.dsoSaisi !== null && inp.dsoCalcule !== null && Math.abs(inp.dsoCalcule - inp.dsoSaisi) / inp.dsoSaisi > 0.15)
+      w.push({ t: 'Le DSO calculé à partir de votre encours (' + j0(inp.dsoCalcule) + ') s’écarte de plus de 15 % du DSO saisi.', f: 'dso' });
+    if (inp.impayesAnnuels > 0 && inp.nbDossiers > 0) {
+      var mm = inp.impayesAnnuels / inp.nbDossiers;
+      if (mm < 10 || mm > 500000) w.push({ t: 'Montant moyen de ' + eur(mm) + ' par dossier : vérifiez le montant ou le nombre de dossiers.', f: 'nbDossiers' });
+    }
+    if (inp.tauxActuel !== null && inp.tauxActuel >= state.plafond)
+      w.push({ t: 'Votre taux de recouvrement atteint déjà le plafond de ' + pct(state.plafond) + ' : le simulateur ne compte pas d’encaissements supplémentaires.', f: 'tauxActuel' });
+    if (inp.ca > 0 && inp.impayesAnnuels > inp.ca) { blocked = true; w.unshift({ t: 'Vos impayés annuels dépassent votre chiffre d’affaires : corrigez l’un des deux pour lancer la simulation.', f: 'impayesAnnuels' }); }
+    return { list: w, blocked: blocked };
+  }
+
+  /* ---------- Rendu ---------- */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function tween(el, to, fmt) {
+    if (to === null || to === undefined) { el.textContent = '—'; el._v = null; return; }
+    var from = el._v; el._v = to;
+    if (reduce || from === null || from === undefined || from === to) { el.textContent = fmt(to); return; }
+    var t0 = performance.now(), d = 260;
+    cancelAnimationFrame(el._raf);
+    var step = function (t) {
+      var k = Math.min(1, (t - t0) / d); k = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(from + (to - from) * k);
+      if (k < 1) el._raf = requestAnimationFrame(step); else el.textContent = fmt(to);
+    };
+    el._raf = requestAnimationFrame(step);
+    setTimeout(function () { if (el._v === to) el.textContent = fmt(to); }, d + 80);
+  }
+  function setRow(id, v, sub) {
+    tween(document.getElementById('r-' + id), v, eurR);
+    document.getElementById('r-' + id + '-sub').textContent = sub || '';
+  }
+  function manquants(list) { return 'Renseignez : ' + list.join(', ') + '.'; }
+
+  function render() {
+    readHyp();
+    var inp = gather();
+    var chk = checks(inp);
+    var R = {};
+    CONF.ordre.forEach(function (s) { R[s] = chk.blocked ? S.calculer({}, state.hyp[s]) : S.calculer(inp, state.hyp[s], { plafondTaux: state.plafond }); });
+    var r = R[state.sc], scLabel = CONF.scenarios[state.sc].label;
+    last = { inp: inp, R: R, r: r, blocked: chk.blocked };
+
+    /* Alertes */
+    var wl = $('#warns-list');
+    wl.innerHTML = chk.list.map(function (w) { return '<li>' + w.t + ' <button type="button" class="linkbtn" data-focus="' + w.f + '">Corriger</button></li>'; }).join('');
+    $('#warns').hidden = !chk.list.length;
+
+    /* Phrase de tête */
+    var hl;
+    if (chk.blocked) hl = 'Vos impayés annuels dépassent votre chiffre d’affaires : corrigez l’un des deux pour lancer la simulation.';
+    else if (r.tresorerieLiberee > 0 && r.gainAnnuel !== null) hl = 'Scénario ' + scLabel.toLowerCase() + ' : ' + eurR(r.tresorerieLiberee) + ' de trésorerie libérée une fois, puis ' + eurR(r.gainAnnuel) + ' de gain chaque année.';
+    else if (r.tresorerieLiberee === 0 && r.gainAnnuel !== null) hl = 'Scénario ' + scLabel.toLowerCase() + ' : votre DSO est déjà aligné sur vos conditions de paiement. Le gain porte sur le recouvrement et le temps, soit ' + eurR(r.gainAnnuel) + ' par an.';
+    else if (r.tresorerieLiberee > 0) hl = 'Scénario ' + scLabel.toLowerCase() + ' : ' + eurR(r.tresorerieLiberee) + ' de trésorerie libérée une fois.';
+    else if (r.gainAnnuel !== null) hl = 'Scénario ' + scLabel.toLowerCase() + ' : ' + eurR(r.gainAnnuel) + ' de gain chaque année. Renseignez votre chiffre d’affaires et votre DSO pour estimer la trésorerie libérée.';
+    else hl = 'Renseignez votre chiffre d’affaires et votre DSO pour lancer la simulation.';
+    $('#headline').textContent = hl;
+
+    /* Trésorerie */
+    tween($('#r-treso'), r.tresorerieLiberee, eurR);
+    var viz = $('#dso-viz');
+    if (r.tresorerieLiberee !== null) {
+      var dso = inp.dso, delai = Math.min(inp.delaiContractuel, dso);
+      $('#r-treso-sub').innerHTML = r.deltaDso > 0
+        ? 'DSO <b>' + j0(dso) + '</b> → <b>' + j0(r.dsoCible) + '</b> : ' + NF1.format(r.deltaDso) + ' jours de chiffre d’affaires en moins à financer.' + (inp.dsoSaisi === null ? ' DSO calculé à partir de votre encours.' : '')
+        : 'Votre DSO (' + j0(dso) + ') est déjà au niveau de vos délais accordés (' + j0(inp.delaiContractuel) + ').';
+      viz.hidden = false;
+      $('#dso-acc').style.width = 'calc(' + (delai / dso * 100) + '% - 1px)';
+      $('#dso-ret').style.width = 'calc(' + ((dso - delai) / dso * 100) + '% - 1px)';
+      $('#dso-ret').hidden = dso - delai <= 0;
+      var pos = r.dsoCible / dso * 100;
+      $('#dso-mark').style.left = pos + '%';
+      var lab = $('#dso-mark-t');
+      lab.textContent = 'Cible ' + j0(r.dsoCible);
+      lab.style.left = pos > 82 ? 'auto' : (pos < 18 ? '0' : '50%');
+      lab.style.right = pos > 82 ? '0' : 'auto';
+      lab.style.transform = (pos > 82 || pos < 18) ? 'none' : 'translateX(-50%)';
+      $('#dso-end').textContent = 'DSO actuel ' + j0(dso);
+      $('#lg-acc').textContent = 'Délai accordé ' + j0(inp.delaiContractuel);
+      $('#lg-ret').textContent = 'Retard ' + j0(r.retard);
+      $('#lg-cible').textContent = 'DSO cible ' + j0(r.dsoCible);
+    } else {
+      var miss = [];
+      if (!(inp.ca > 0)) miss.push('chiffre d’affaires');
+      if (!(inp.dso > 0)) miss.push('DSO');
+      if (inp.delaiContractuel === null) miss.push('délai accordé');
+      $('#r-treso-sub').textContent = chk.blocked ? '' : manquants(miss);
+      viz.hidden = true;
+    }
+
+    /* Gain annuel */
+    tween($('#r-gain'), r.gainAnnuel, eurR);
+    setRow('enc', r.encaissementsSupplementaires, r.encaissementsSupplementaires !== null
+      ? 'Taux ' + pct(inp.tauxActuel) + ' → ' + pct(r.tauxCible) + ' sur ' + eurR(inp.impayesAnnuels) + ' d’impayés'
+      : (chk.blocked ? '' : manquants(['impayés annuels', 'taux de recouvrement actuel'])));
+    setRow('fin', r.fraisFinanciersEvites, r.fraisFinanciersEvites !== null ? pct(inp.tauxFinancement) + ' sur la trésorerie libérée' : (chk.blocked ? '' : 'Calculé à partir de la trésorerie libérée et de votre coût de financement.'));
+    setRow('tps', r.valeurTemps, r.heuresLiberees !== null ? h0(r.heuresLiberees) + ' par an, soit ' + NF2.format(r.etp) + ' ETP' : (chk.blocked ? '' : manquants(['heures de relance', 'coût horaire'])));
+    $('#row-res').hidden = !inp.protekteoActif;
+    $('#lg-res').hidden = !inp.protekteoActif;
+    if (inp.protekteoActif) setRow('res', r.protekteo, r.protekteo !== null ? 'Protekteo : ' + pct(inp.tauxDefaillance) + ' de défaillance, ' + pct(inp.partRevendicable) + ' récupérable' : manquants(['ventes de biens identifiables']));
+    var eq = $('#r-equiv');
+    if (r.caEquivalent !== null) {
+      eq.hidden = false;
+      eq.innerHTML = 'Pour dégager le même résultat avec votre marge de ' + pct(inp.margeNette) + ', il faudrait vendre <b>' + eurR(r.caEquivalent) + '</b> de plus chaque année.';
+    } else eq.hidden = true;
+
+    renderStack(R);
+    renderTable(R, inp);
+    renderTips(inp, r);
+    renderCalc(inp, r);
+    renderRecaps(inp);
+    renderBadges();
+
+    /* Barre mobile */
+    $('#mbar-l').textContent = 'Scénario ' + scLabel.toLowerCase();
+    var parts = [];
+    if (r.tresorerieLiberee !== null) parts.push(kEur(r.tresorerieLiberee) + ' libérés');
+    if (r.gainAnnuel !== null) parts.push(kEur(r.gainAnnuel) + ' / an');
+    $('#mbar-t').textContent = parts.length ? parts.join(' · ') : 'À compléter';
+
+    updateCta();
+  }
+
+  var COMPOS = [
+    { k: 'fraisFinanciersEvites', nom: 'Frais financiers évités', c: 'var(--c-fin)' },
+    { k: 'encaissementsSupplementaires', nom: 'Encaissements supplémentaires', c: 'var(--c-enc)' },
+    { k: 'valeurTemps', nom: 'Temps de relance libéré', c: 'var(--c-tps)' },
+    { k: 'protekteo', nom: 'Réserve de propriété', c: 'var(--c-res)' }
+  ];
+  function renderStack(R) {
+    var max = 0;
+    CONF.ordre.forEach(function (s) { if (R[s].gainAnnuel > max) max = R[s].gainAnnuel; });
+    var box = $('#stack');
+    if (!(max > 0)) { box.innerHTML = '<p class="stack-empty">Le graphique apparaît dès que vos chiffres sont renseignés.</p>'; return; }
+    box.innerHTML = CONF.ordre.map(function (s) {
+      var r = R[s], segs = COMPOS.filter(function (c) { return r[c.k] > 0; });
+      var w = (r.gainAnnuel || 0) / max * 100;
+      return '<div class="stack-row' + (s === state.sc ? ' is-sel' : '') + '"><span class="stack-l">' + CONF.scenarios[s].label + '</span>' +
+        '<div class="stack-track"><div class="stack-bar" style="width:' + w + '%">' + segs.map(function (c) {
+          return '<i style="flex-grow:' + r[c.k] + ';flex-basis:0;background:' + c.c + '" data-tip="' + c.nom + '" data-val="' + Math.round(r[c.k]) + '"></i>';
+        }).join('') + '</div></div><span class="stack-v">' + (r.gainAnnuel !== null ? kEur(r.gainAnnuel) : '—') + '</span></div>';
+    }).join('') + '<div class="tip" id="tip" hidden></div>';
+  }
+  /* Infobulle au survol des segments */
+  $('#stack').addEventListener('pointermove', function (e) {
+    var seg = e.target.closest('i[data-tip]'), tip = $('#tip');
+    if (!tip) return;
+    if (!seg) { tip.hidden = true; return; }
+    var box = $('#stack').getBoundingClientRect(), b = seg.getBoundingClientRect();
+    tip.innerHTML = seg.dataset.tip + ' : <b>' + eur(Number(seg.dataset.val)) + '</b>';
+    tip.hidden = false;
+    var x = Math.min(Math.max(b.left + b.width / 2 - box.left, 90), box.width - 90);
+    tip.style.left = x + 'px'; tip.style.top = (b.top - box.top) + 'px';
+  });
+  $('#stack').addEventListener('pointerleave', function () { var t = $('#tip'); if (t) t.hidden = true; });
+
+  function renderTable(R, inp) {
+    var rows = [
+      ['DSO cible', function (r) { return r.dsoCible !== undefined && r.tresorerieLiberee !== null ? j0(r.dsoCible) : '—'; }],
+      ['Trésorerie libérée', function (r) { return r.tresorerieLiberee !== null ? eurR(r.tresorerieLiberee) : '—'; }],
+      ['Taux de recouvrement cible', function (r) { return r.tauxCible !== null ? pct(r.tauxCible) : '—'; }],
+      ['Encaissements supplémentaires', function (r) { return r.encaissementsSupplementaires !== null ? eurR(r.encaissementsSupplementaires) : '—'; }],
+      ['Frais financiers évités', function (r) { return r.fraisFinanciersEvites !== null ? eurR(r.fraisFinanciersEvites) : '—'; }],
+      ['Temps de relance libéré', function (r) { return r.valeurTemps !== null ? eurR(r.valeurTemps) : (r.heuresLiberees !== null ? h0(r.heuresLiberees) : '—'); }]
+    ];
+    if (inp.protekteoActif) rows.push(['Réserve de propriété', function (r) { return r.protekteo !== null ? eurR(r.protekteo) : '—'; }]);
+    rows.push(['Gain annuel', function (r) { return r.gainAnnuel !== null ? eurR(r.gainAnnuel) : '—'; }, 'total']);
+    rows.push(['CA équivalent', function (r) { return r.caEquivalent !== null ? eurR(r.caEquivalent) : '—'; }]);
+    var cap = '<caption class="sr">Résultats détaillés des trois scénarios</caption>';
+    var head = '<thead><tr><th scope="col">Par an, sauf trésorerie</th>' + CONF.ordre.map(function (s) { return '<th scope="col"' + (s === state.sc ? ' class="is-sel"' : '') + '>' + CONF.scenarios[s].label + '</th>'; }).join('') + '</tr></thead>';
+    var body = '<tbody>' + rows.map(function (row) {
+      return '<tr' + (row[2] ? ' class="' + row[2] + '"' : '') + '><td>' + row[0] + '</td>' + CONF.ordre.map(function (s) { return '<td' + (s === state.sc ? ' class="is-sel"' : '') + '>' + row[1](R[s]) + '</td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    $('#scen-table').innerHTML = cap + head + body;
+  }
+
+  function renderTips(inp, r) {
+    var tips = [], secteur = $('#secteur').value;
+    if (r.retard > 30) tips.push(['prevenir', 'Votre retard moyen dépasse 30 jours. Passé 45 jours de relances internes, chaque semaine d’attente réduit vos chances d’être payé : la relance téléphonique Collectel et la lettre Softcollect interviennent avant ce seuil.']);
+    var mm = r.montantMoyen;
+    if (mm !== null && mm !== undefined) {
+      if (mm < 75) tips.push(['recouvrer', 'Créances de moins de 75 € en moyenne : un parcours 100 % digital (email, SMS, page de paiement) a permis d’encaisser 41 % sur ce type de portefeuille.']);
+      else if (mm < 500) tips.push(['recouvrer', 'Amiable omnicanal avec scoring IA : email, SMS, RCS et appels de 8h30 à 19h30, samedi compris, selon le profil de chaque débiteur.']);
+      else if (mm <= 2000) tips.push(['recouvrer', 'Créances de 500 à 2 000 € : la visite d’un commissaire de justice sert d’étape intermédiaire avant le judiciaire.']);
+      else tips.push(['recouvrer', 'Au-delà de 2 000 € : injonction de payer ou assignation, après vérification de la solvabilité du débiteur, avec le pôle juridique de KREANCIA.']);
+    }
+    if (inp.partExport > 0) tips.push(['recouvrer', NF0.format(inp.partExport * 100) + ' % de vos impayés sont à l’étranger : KREANCIA, membre France du réseau SEKUNDI, les confie à un correspondant local dans plus de 60 pays.']);
+    if (inp.partB2C > 0.5) tips.push(['piloter', 'Majorité de particuliers : page de paiement à vos couleurs et serveur vocal 24h/24 pour payer ou signaler une difficulté.']);
+    if (inp.nbDossiers > 1000) tips.push(['piloter', 'Plus de 1 000 dossiers par an : transmission par API et IA conversationnelle pour traiter les réponses simples sans renfort d’effectifs.']);
+    if ((secteur === 'location' || secteur === 'distribution') && !inp.protekteoActif) tips.push(['prevenir', 'Vous vendez ou louez du matériel : une clause de réserve de propriété inscrite au greffe (Protekteo) permet de revendiquer vos biens si un client entre en procédure collective.', 'module']);
+    if (secteur === 'sante') tips.push(['recouvrer', 'Santé et protection sociale : approche de médiation, conformité RGPD et page de paiement co-brandée pour préserver la relation avec vos patients ou adhérents.']);
+    if (!tips.length) tips.push(['piloter', 'Portail GCollect 360 : chaque dossier et chaque euro suivis en temps réel, avec un comité de pilotage trimestriel.']);
+    $('#tips').innerHTML = tips.slice(0, 3).map(function (t) {
+      var L = LINES[t[0]];
+      return '<li style="--c:' + L.c + '"><span class="line">' + L.nom + '</span><p>' + t[1] + '</p>' + (t[2] === 'module' ? '<button type="button" class="linkbtn" data-action="module">Activer le module Ventes de matériel</button>' : '') + '</li>';
+    }).join('');
+  }
+
+  function renderCalc(inp, r) {
+    var sc = state.hyp[state.sc], items = [];
+    function add(dt, dd) { items.push('<dt>' + dt + '</dt><dd>' + dd + '</dd>'); }
+    if (r.tresorerieLiberee !== null) {
+      add('Chiffre d’affaires par jour', eur(inp.ca) + ' ÷ 365 = <b>' + eur(r.caJour) + '</b>');
+      add('Retard moyen', j0(inp.dso) + ' − ' + j0(inp.delaiContractuel) + ' = <b>' + j1(r.retard) + '</b>');
+      add('Jours gagnés', 'le plus petit de ' + j0(inp.dso) + ' × ' + pct(sc.reductionDso) + ' et ' + j1(r.retard) + ' = <b>' + j1(r.deltaDso) + '</b> (on ne descend pas sous les délais accordés)');
+      add('Trésorerie libérée, une fois', eur(r.caJour) + ' × ' + j1(r.deltaDso) + ' = <b>' + eur(r.tresorerieLiberee) + '</b>');
+      if (r.fraisFinanciersEvites !== null) add('Frais financiers évités', eur(r.tresorerieLiberee) + ' × ' + pct(inp.tauxFinancement) + ' = <b>' + eur(r.fraisFinanciersEvites) + '</b> par an');
+    }
+    if (r.encaissementsSupplementaires !== null) {
+      add('Taux de recouvrement cible', 'le plus petit de ' + pct(inp.tauxActuel) + ' + ' + pts(sc.gainPoints) + ' et ' + pct(state.plafond) + ' = <b>' + pct(r.tauxCible) + '</b>');
+      add('Encaissements supplémentaires', eur(inp.impayesAnnuels) + ' × (' + pct(r.tauxCible) + ' − ' + pct(inp.tauxActuel) + ') = <b>' + eur(r.encaissementsSupplementaires) + '</b> par an');
+    }
+    if (r.heuresLiberees !== null) add('Temps de relance libéré', NF2.format(inp.heuresMois) + ' h × 12 × ' + pct(sc.partTempsLibere) + ' = <b>' + h0(r.heuresLiberees) + '</b>' + (r.valeurTemps !== null ? ', × ' + eur(inp.coutHoraire) + ' = <b>' + eur(r.valeurTemps) + '</b> par an' : ''));
+    if (r.protekteo !== null) add('Réserve de propriété', '(' + eur(inp.caMateriel) + ' ÷ 365 × ' + j0(inp.dso) + ') × ' + pct(inp.tauxDefaillance) + ' × ' + pct(inp.partRevendicable) + ' = <b>' + eur(r.protekteo) + '</b> par an');
+    if (r.gainAnnuel !== null) add('Gain annuel', 'somme des gains annuels ci-dessus = <b>' + eur(r.gainAnnuel) + '</b>');
+    if (r.caEquivalent !== null) add('Chiffre d’affaires équivalent', '(encaissements + frais financiers' + (r.protekteo !== null ? ' + réserve de propriété' : '') + ') ÷ ' + pct(inp.margeNette) + ' = <b>' + eur(r.caEquivalent) + '</b>');
+    $('#calc').innerHTML = items.length
+      ? items.join('') + '<p class="note">La trésorerie libérée est un gain ponctuel, au bilan : elle n’est jamais additionnée aux gains annuels. Le temps libéré n’entre pas dans le chiffre d’affaires équivalent, car c’est une valeur d’opportunité et non un encaissement.</p>'
+      : '<p class="note">Le détail s’affiche dès que vos chiffres sont renseignés.</p>';
+  }
+
+  function renderRecaps(inp) {
+    function v(x, f) { return x === null || x === undefined ? null : f(x); }
+    function join(arr) { var a = arr.filter(Boolean); return a.length ? a.join(' · ') : 'À compléter'; }
+    $('#recap-1').textContent = join([v(inp.ca, function (x) { return 'CA ' + kEur(x); }), v(inp.margeNette, function (x) { return 'marge ' + pct(x); }), v(inp.tauxFinancement, function (x) { return 'financement ' + pct(x); })]);
+    $('#recap-2').textContent = join([v(inp.delaiContractuel, function (x) { return 'délai ' + j0(x); }), v(inp.dso, function (x) { return 'DSO ' + j0(x); })]);
+    $('#recap-3').textContent = join([v(inp.impayesAnnuels, function (x) { return kEur(x) + ' par an'; }), v(inp.nbDossiers, function (x) { return NF0.format(x) + ' dossiers'; }), v(inp.tauxActuel, function (x) { return 'taux ' + pct(x); })]);
+    $('#recap-4').textContent = join([v(inp.heuresMois, function (x) { return NF0.format(x) + ' h par mois'; }), v(inp.coutHoraire, function (x) { return eur(x) + ' / h'; })]);
+    var c = state.hyp.central;
+    $('#recap-hyp').textContent = 'Central : DSO −' + pct(c.reductionDso) + ', +' + pts(c.gainPoints) + ', ' + pct(c.partTempsLibere) + ' du temps libéré';
+    var dc = $('#dso-calc');
+    if (state.encoursOuvert && inp.dsoCalcule !== null) { dc.hidden = false; dc.innerHTML = 'DSO calculé : <b>' + j0(inp.dsoCalcule) + '</b>' + (inp.dsoSaisi === null ? ', utilisé dans la simulation.' : '. Le DSO saisi reste prioritaire.'); }
+    else dc.hidden = true;
+    var mmc = $('#mm-calc');
+    if (inp.impayesAnnuels > 0 && inp.nbDossiers > 0) { mmc.hidden = false; mmc.innerHTML = 'Montant moyen : <b>' + eur(inp.impayesAnnuels / inp.nbDossiers) + '</b> par dossier.'; }
+    else mmc.hidden = true;
+  }
+
+  /* ---------- Résumé, lien et appel à l'action ---------- */
+  function shareUrl() {
+    var q = new URLSearchParams();
+    q.set('profil', state.profil); q.set('secteur', $('#secteur').value); q.set('sc', state.sc);
+    FIELDS.forEach(function (f) {
+      if (f.conseiller) return;
+      if (f.toggled && !state.encoursOuvert) return;
+      if (f.step === 'mod' && !$('#protekteoActif').checked) return;
+      var v = S.parseFr(document.getElementById(f.id).value);
+      if (v !== null && !isNaN(v)) q.set(f.id, String(v));
+    });
+    if ($('#protekteoActif').checked) q.set('materiel', '1');
+    return URL_PUBLIC + '?' + q.toString();
+  }
+  function summary(court) {
+    if (!last) return '';
+    var r = last.r, inp = last.inp, L = [];
+    L.push('Simulation KREANCIA, scénario ' + CONF.scenarios[state.sc].label.toLowerCase());
+    if (r.tresorerieLiberee !== null) L.push('Trésorerie libérée (une fois) : ' + eur(r.tresorerieLiberee) + ' (DSO ' + j0(inp.dso) + ' → ' + j0(r.dsoCible) + ')');
+    if (r.gainAnnuel !== null) L.push('Gain annuel estimé : ' + eur(r.gainAnnuel));
+    if (!court) {
+      if (r.encaissementsSupplementaires !== null) L.push('- Encaissements supplémentaires : ' + eur(r.encaissementsSupplementaires) + ' (taux ' + pct(inp.tauxActuel) + ' → ' + pct(r.tauxCible) + ')');
+      if (r.fraisFinanciersEvites !== null) L.push('- Frais financiers évités : ' + eur(r.fraisFinanciersEvites));
+      if (r.valeurTemps !== null) L.push('- Temps de relance libéré : ' + h0(r.heuresLiberees) + ' par an (' + eur(r.valeurTemps) + ')');
+      if (r.protekteo !== null) L.push('- Réserve de propriété : ' + eur(r.protekteo));
+      if (r.caEquivalent !== null) L.push('Équivalent : ' + eur(r.caEquivalent) + ' de chiffre d’affaires à vendre en plus chaque année.');
+      L.push('Simulation indicative, hypothèses à confirmer lors du diagnostic.');
+    }
+    L.push('Simulation : ' + shareUrl());
+    return L.join('\n');
+  }
+  function updateCta() {
+    var a = $('#cta-diag');
+    a.href = $('#joindre').checked && last && last.r.gainAnnuel !== null ? URL_DIAG + '&message=' + encodeURIComponent(summary(true)) : URL_DIAG;
+  }
+  function copyText(text, ok) {
+    var status = $('#copy-status'), ta = $('#copy-fallback');
+    function fallback() {
+      ta.value = text; ta.hidden = false; ta.focus(); ta.select();
+      status.textContent = 'Texte sélectionné : copiez-le avec Ctrl+C ou Cmd+C.';
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { ta.hidden = true; status.textContent = ok; }, fallback);
+    } catch (e) { fallback(); }
+  }
+  $('#copy-summary').addEventListener('click', function () { copyText(summary(false), 'Résumé copié.'); });
+  $('#copy-link').addEventListener('click', function () { copyText(shareUrl(), 'Lien copié.'); });
+  $('#joindre').addEventListener('change', updateCta);
+
+  /* ---------- Événements ---------- */
+  var timer = null;
+  function schedule() { clearTimeout(timer); timer = setTimeout(render, 150); }
+  $('#form').addEventListener('submit', function (e) { e.preventDefault(); });
+  $('#form').addEventListener('input', function (e) {
+    var id = e.target.id;
+    if (FMAP[id]) state.example[id] = false;
+    schedule();
+  });
+  $('#form').addEventListener('focusout', function (e) {
+    var f = FMAP[e.target.id];
+    if (f) {
+      var v = S.parseFr(e.target.value);
+      if (v !== null && !isNaN(v) && v >= f.min && v <= f.max) e.target.value = fmtInput(v, f.id);
+    }
+    render();
+  });
+  $('#profils').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-profil]'); if (!b) return;
+    state.profil = b.dataset.profil;
+    $$('#profils button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    applyPreset(false); render();
+  });
+  $('#secteur').addEventListener('change', render);
+  $('#reload-example').addEventListener('click', function () { applyPreset(true); render(); });
+  $('#scen').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-sc]'); if (!b) return;
+    state.sc = b.dataset.sc;
+    $$('#scen button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    render();
+  });
+  $('#toggle-encours').addEventListener('click', function () {
+    state.encoursOuvert = !state.encoursOuvert;
+    $('#f-encoursClients').hidden = !state.encoursOuvert;
+    this.setAttribute('aria-expanded', String(state.encoursOuvert));
+    this.textContent = state.encoursOuvert ? 'Masquer le calcul à partir de l’encours' : 'Je ne connais pas mon DSO : le calculer à partir de mon encours';
+    if (state.encoursOuvert) document.getElementById('encoursClients').focus();
+    render();
+  });
+  function setModule(on) {
+    $('#protekteoActif').checked = on;
+    $('#fields-mod').hidden = !on;
+    $('#switch-txt').textContent = on ? 'Activé' : 'Désactivé';
+    render();
+  }
+  $('#protekteoActif').addEventListener('change', function () { setModule(this.checked); });
+  $('#hyp-reset').addEventListener('click', function () { state.hyp = JSON.parse(JSON.stringify(CONF.scenarios)); state.plafond = CONF.plafondTaux; fillHyp(); render(); });
+  document.addEventListener('click', function (e) {
+    var f = e.target.closest('[data-focus]');
+    if (f) { focusField(f.dataset.focus); return; }
+    var m = e.target.closest('[data-action="module"]');
+    if (m) { setModule(true); $('#module').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); document.getElementById('caMateriel').focus({ preventScroll: true }); }
+    var n = e.target.closest('.next');
+    if (n) { var d = document.getElementById('step-' + n.dataset.next); d.open = true; d.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
+  });
+  function focusField(id) {
+    var f = FMAP[id], d = f && document.getElementById('step-' + f.step);
+    if (d && d.tagName === 'DETAILS') d.open = true;
+    var el = document.getElementById(id);
+    if (el) { el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); el.focus({ preventScroll: true }); }
+  }
+
+  /* Barre mobile masquée quand les résultats sont visibles */
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { es.forEach(function (en) { $('#mbar').classList.toggle('is-hidden', en.isIntersecting); }); }, { threshold: 0.08 }).observe($('#resultats'));
+  }
+
+  /* ---------- Démarrage ---------- */
+  fillHyp();
+  applyPreset(true);
+  (function fromUrl() {
+    var q;
+    try { q = new URLSearchParams(window.location.search); } catch (e) { return; }
+    var any = false;
+    if (q.get('profil') && PRESETS[q.get('profil')]) {
+      state.profil = q.get('profil');
+      $$('#profils button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.profil === state.profil)); });
+      applyPreset(true);
+    }
+    if (q.get('secteur') && $('#secteur option[value="' + q.get('secteur') + '"]')) $('#secteur').value = q.get('secteur');
+    if (q.get('sc') && CONF.scenarios[q.get('sc')]) {
+      state.sc = q.get('sc');
+      $$('#scen button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.sc === state.sc)); });
+    }
+    FIELDS.forEach(function (f) {
+      if (f.conseiller || !q.has(f.id)) return;
+      var v = Number(q.get(f.id));
+      if (!isFinite(v)) return;
+      document.getElementById(f.id).value = fmtInput(v, f.id);
+      state.example[f.id] = false; any = true;
+      if (f.toggled) { state.encoursOuvert = true; $('#f-encoursClients').hidden = false; $('#toggle-encours').setAttribute('aria-expanded', 'true'); }
+    });
+    if (q.get('materiel') === '1') { $('#protekteoActif').checked = true; $('#fields-mod').hidden = false; $('#switch-txt').textContent = 'Activé'; }
+    return any;
+  })();
+  if (window.matchMedia && window.matchMedia('(max-width: 700px)').matches) {
+    ['step-2', 'step-3', 'step-4'].forEach(function (id) { document.getElementById(id).open = false; });
+  }
+  render();
+})();
+</script>
+</body>
+</html>
