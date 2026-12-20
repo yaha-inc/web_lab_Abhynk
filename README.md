@@ -44,7 +44,8 @@ Les fichiers `index.html` sont générés : ne les modifiez pas à la main.
 | `hubspotNewsletterFormGuid` | Formulaire d’inscription aux articles : champ `email`. |
 | `hubspotNewsletterSubscriptionId` | Type d’abonnement « Articles », si le portail utilise les options de consentement. |
 | `hubspotEnjeuProperty` | Propriété de contact qui reçoit l’enjeu : `ventes`, `offre`, `ia`, `kreancia`, `autre`. |
-| `meetingUrl` | Lien de prise de rendez-vous HubSpot (https). |
+| `meetingUrl` | Agenda HubSpot de la page Contact (échange en visio). |
+| `meetingUrlKreancia` | Agenda HubSpot de la page KREANCIA (audit offert du poste client). |
 | `ga4MeasurementId` | Identifiant Google Analytics 4 (`G-…`), facultatif. |
 | `contactPhone`, `contactEmail` | Coordonnées affichées si l’envoi échoue ; le courriel remplace aussi les emplacements `[À COMPLÉTER : courriel public]`. |
 
@@ -67,6 +68,8 @@ Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’e
 - HubSpot et GA4 ne se chargent qu’après accord ; GA4 limite ses cookies à 13 mois.
 - Le bouton « Gérer les cookies » du pied de page rouvre le bandeau. Un retrait d’accord efface les cookies de mesure.
 - Le jeton de visite HubSpot (`hutk`) n’est joint à une demande de contact que si le visiteur a accepté HubSpot.
+- Les agendas de rendez-vous HubSpot ne s’affichent dans la page qu’avec l’accord HubSpot ; sinon, un bouton les ouvre dans un nouvel onglet.
+- Les agendas sont servis sous www.abhynk.com/meetings/… : ce domaine est donc relié à HubSpot. Avant d’héberger le site chez OVH, vérifier où pointe www.abhynk.com (DNS) pour que le site et les agendas restent joignables.
 
 ## Avant la mise en ligne
 
