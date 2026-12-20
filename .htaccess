@@ -1,0 +1,43 @@
+# Réglages Apache pour l'hébergement OVH.
+
+# Page d'erreur
+ErrorDocument 404 /404.html
+
+# Le générateur et la notice ne sont pas destinés aux visiteurs.
+RedirectMatch 404 ^/(outils(/|$)|README\.md$)
+
+# Anciennes adresses du site vers les nouvelles (redirections permanentes)
+Redirect 301 /services.html /missions/ventes-previsibles/
+Redirect 301 /about.html /yann-hallosserie/
+Redirect 301 /contact.html /contact/
+Redirect 301 "/Mon site vitrine.html" /
+RedirectMatch 301 ^/missions/?$ /missions/ventes-previsibles/
+
+# Forcer HTTPS et l'adresse avec www : à activer une fois le certificat SSL en place sur OVH.
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTPS} off [OR]
+#   RewriteCond %{HTTP_HOST} !^www\. [NC]
+#   RewriteRule ^ https://www.abhynk.com%{REQUEST_URI} [R=301,L]
+# </IfModule>
+
+# Types et cache des fichiers statiques
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# En-têtes de sécurité
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
