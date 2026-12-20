@@ -3,17 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
-<title>Simulateur poste client KREANCIA | ABHYNK</title>
+<title>Simulateur KREANCIA</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Estimez la trésorerie libérée et le gain annuel avec les solutions de credit management et de recouvrement KREANCIA. Simulation indicative proposée par ABHYNK, partenaire de KREANCIA en Hauts-de-France et Île-de-France.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
-@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-latin-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow Condensed"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-condensed-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fonts/barlow-condensed-latin-700-normal.woff2") format("woff2"); }
 /* Layout : outil en deux colonnes, saisie à gauche, résultats collés à droite ; la frise des jours de DSO porte le propos.
    Les trois couleurs du triangle ABHYNK codent les lignes d'offre : vert Prévenir, orange Recouvrer, bleu Piloter. */
 :root {
@@ -33,9 +29,8 @@
   --danger: #B42318;
   --sel: color-mix(in srgb, var(--blue) 10%, transparent);
   --logo-chip: transparent;
-  --font-display: "Barlow", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Barlow", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-titre: "Barlow Condensed", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
   --step--1: 0.875rem; --step-0: 1.0625rem; --step-1: 1.25rem; --step-2: 1.6rem; --step-3: clamp(1.9rem, 4.2vw, 2.6rem); --step-4: clamp(2.1rem, 5.2vw, 3.3rem);
   --radius: 10px;
   --wrap: 1240px;
@@ -70,7 +65,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: var(--step-0); line-height: 1.55; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
-h1, h2, h3 { font-family: var(--font-titre); line-height: 1.15; text-wrap: balance; margin: 0; color: var(--ink); }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; margin: 0; color: var(--ink); }
 h1 { font-size: var(--step-4); font-weight: 700; letter-spacing: -0.02em; }
 h2 { font-size: var(--step-1); font-weight: 700; }
 h3 { font-size: 1.02rem; font-weight: 600; }
@@ -104,9 +99,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .top .btn { min-height: 42px; padding: 0 18px; font-size: 0.95rem; }
 @media (max-width: 900px) { .nav { display: none; } .top .btn { margin-left: auto; } }
 @media (max-width: 420px) { .brand span { display: none; } }
-.c-banner { background: color-mix(in srgb, var(--blue) 13%, var(--bg)); border-bottom: 1px solid color-mix(in srgb, var(--blue) 35%, transparent); font-size: 0.95rem; }
-.c-banner .wrap { padding-block: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
-.c-banner strong { font-family: var(--font-display); font-weight: 600; }
+
 
 /* Introduction */
 .intro .wrap { padding-block: clamp(28px, 5vw, 52px) 24px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px 56px; align-items: end; }
@@ -203,7 +196,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .block { display: grid; gap: 12px; border-top: 1px solid var(--line); padding-top: 18px; min-width: 0; }
 .block-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .tag { font-family: var(--font-display); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; }
-.big { font-family: var(--font-titre); font-weight: 700; font-size: clamp(2rem, 3.6vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 3.6vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
 .big-treso { color: var(--green-ink); }
 .sub { color: var(--muted); font-size: 0.97rem; }
 .sub b { color: var(--ink); font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -249,11 +242,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .tip b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
 
 /* Tableaux de résultats */
-.scen-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 380px; }
-.scen-table th, .scen-table td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.scen-table th:first-child, .scen-table td:first-child { text-align: left; white-space: normal; }
-.scen-table thead th { font-family: var(--font-display); font-weight: 600; font-size: 0.82rem; color: var(--slate); }
-.scen-table .is-sel { background: var(--sel); }
+.scen-table, .adv-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 380px; }
+.scen-table th, .scen-table td, .adv-table th, .adv-table td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scen-table th:first-child, .scen-table td:first-child, .adv-table th:first-child, .adv-table td:first-child { text-align: left; white-space: normal; }
+.scen-table thead th, .adv-table thead th { font-family: var(--font-display); font-weight: 600; font-size: 0.82rem; color: var(--slate); }
+.scen-table .is-sel, .adv-table .is-best { background: var(--sel); }
 .scen-table tr.total td { font-weight: 600; color: var(--ink); }
 .scen-table td { color: var(--ink); }
 
@@ -292,6 +285,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .price-note { font-size: 0.92rem; color: var(--ink); }
 
 
+
 /* Barre mobile */
 .mbar { display: none; }
 @media (max-width: 1040px) {
@@ -318,7 +312,7 @@ footer p { max-width: 95ch; }
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/kreancia/" aria-label="ABHYNK, retour à la page KREANCIA">
+    <a class="brand" href="/kreancia/" aria-label="KREANCIA par ABHYNK, retour au site">
       <img src="data:image/png;base64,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" alt="ABHYNK" width="41" height="44">
       <span><strong>KREANCIA</strong>Partenaire Hauts-de-France &amp; Île-de-France</span>
     </a>
@@ -590,7 +584,6 @@ var Simulateur = (function () {
     eq('7. ETP', Math.round(r7.etp * 100) / 100, 0.09, 1e-9);
     eq('8. réserve de propriété', calculer({ protekteoActif: true, caMateriel: 3650000, dso: 60, tauxDefaillance: 0.015, partRevendicable: 0.30 }, sc).protekteo, 2700);
 
-
     eq('11. « 1 500 000 »', parseFr('1 500 000'), 1500000, 0);
     eq('11. « 1500000 »', parseFr('1500000'), 1500000, 0);
     eq('11. « 1,5 »', parseFr('1,5'), 1.5, 0);
@@ -613,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = Simulateur;
   'use strict';
   var EDITION = 'public';
   var S = Simulateur, CONF = S.CONFIG;
-  var URL_PUBLIC = 'https://www.abhynk.com/kreancia/simulateur-conseiller.html';
+  var URL_PUBLIC = 'https://www.abhynk.com/kreancia/simulateur.html';
   var URL_DIAG = '/contact/?enjeu=kreancia';
   document.documentElement.lang = 'fr';
 
@@ -659,7 +652,7 @@ if (typeof module !== 'undefined') module.exports = Simulateur;
     { id: 'partRevendicable', step: 'mod', label: 'Part des biens encore récupérables', unit: '%', sr: 'en pourcentage', min: 0, max: 100, ex: '30', help: 'Biens retrouvés et identifiables au moment de la revendication.' }
   ];
   var FMAP = {}; FIELDS.forEach(function (f) { FMAP[f.id] = f; });
-  var PCT = ['margeNette', 'tauxFinancement', 'tauxActuel', 'partB2C', 'partExport', 'tauxDefaillance', 'partRevendicable'];
+  var PCT = ['margeNette', 'tauxFinancement', 'tauxActuel', 'partB2C', 'partExport', 'tauxDefaillance', 'partRevendicable', 'commissionActuelle'];
 
   /* Valeurs d'exemple, toutes illustratives. */
   var COMMUN = { encoursClients: '', encoursEchu: '', partExport: '', tauxDefaillance: 1.5, partRevendicable: 30 };
@@ -907,6 +900,7 @@ if (typeof module !== 'undefined') module.exports = Simulateur;
     renderTable(R, inp);
     renderTips(inp, r);
     renderCalc(inp, r);
+
     renderRecaps(inp);
     renderBadges();
 

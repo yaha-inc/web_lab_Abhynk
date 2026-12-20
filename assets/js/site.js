@@ -234,7 +234,7 @@
       var radio = formulaireContact.querySelector('input[name="enjeu"][value="' + enjeuDemande + '"]');
       if (radio) { radio.checked = true; }
     }
-    // Résumé joint depuis le simulateur KREANCIA (/kreancia/simulateur-conseiller.html).
+    // Résumé joint depuis le simulateur KREANCIA (/kreancia/simulateur.html).
     var messageDemande = new URLSearchParams(window.location.search).get("message");
     var zoneMessage = formulaireContact.querySelector('textarea[name="message"]');
     if (messageDemande && zoneMessage && !zoneMessage.value) { zoneMessage.value = messageDemande.slice(0, 2000); }

@@ -19,7 +19,7 @@ les demandes de contact partent directement vers un formulaire HubSpot, et la me
 | `/yann-hallosserie/` | `outils/generateur/pages/yann.html` |
 | `/contact/` | `outils/generateur/pages/contact.html` |
 | `/kreancia/` | `outils/generateur/pages/kreancia.html` (indexée depuis la V2.4 : accord de KREANCIA reçu) |
-| `/kreancia/simulateur-conseiller.html` | Simulateur de gain KREANCIA, édition publique sans les tarifs KREANCIA (fichier autonome, hors générateur, non indexé). Le formulaire de contact reprend le résumé joint par le simulateur (`?message=`). |
+| `/kreancia/simulateur.html` | Simulateur de gain KREANCIA, édition publique fournie par Yann (fichier autonome, hors générateur ; seuls ses liens ont été repointés vers ce site). Le formulaire de contact reprend le résumé joint par le simulateur (`?message=`). |
 | `/actualites/` | `outils/generateur/pages/actualites.html` |
 | `/actualites/dix-affaires-recentes/` | `outils/generateur/pages/article.html` |
 | `/confidentialite/` | `outils/generateur/pages/confidentialite.html` |
