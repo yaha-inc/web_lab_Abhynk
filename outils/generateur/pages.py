@@ -66,6 +66,7 @@ YANN = {
     "knowsLanguage": ["fr", "en", "es"],
     "image": SITE + "/assets/img/yann-hallosserie.jpg",
     "url": SITE + "/yann-hallosserie/",
+    "sameAs": ["https://www.linkedin.com/in/yann-hallosserie-969baa/"],
     "workLocation": [{"@type": "Place", "name": "Lille"}, {"@type": "Place", "name": "Paris"}],
 }
 
