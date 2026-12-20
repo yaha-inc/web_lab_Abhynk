@@ -17,6 +17,7 @@ NAV = [
     ("/cas-pratiques/", "Cas pratiques", "cas"),
     ("/methode/", "Méthode et outils", "methode"),
     ("/yann-hallosserie/", "Yann et le collectif", "yann"),
+    ("/kreancia/", "Solution Poste Clients", "kreancia"),
     ("/actualites/", "Actualités", "actualites"),
 ]
 
