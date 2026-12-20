@@ -6,7 +6,7 @@ Les textes de chaque page sont dans outils/generateur/pages/ ; l'en-tête, le pi
 les balises pour Google et le bandeau de cookies sont communs et définis ici.
 Ne modifiez pas directement les fichiers index.html : ils sont réécrits à chaque génération.
 """
-import json, pathlib, html, hashlib
+import json, pathlib, html, hashlib, re
 
 SITE = "https://www.abhynk.com"
 REPO = pathlib.Path(__file__).resolve().parents[2]
@@ -178,8 +178,16 @@ def page(chemin, sortie, titre, description, nav, corps, donnees=None, robots=No
     cible.write_text(doc, encoding="utf-8")
     return chemin
 
+ILLUS = pathlib.Path(__file__).parent / "illustrations"
+
+def illustration(m):
+    """Remplace {{ILLUSTRATION:nom}} par l'illustration SVG du même nom, placée en haut à gauche de la page."""
+    svg = (ILLUS / (m.group(1) + ".svg")).read_text(encoding="utf-8").strip()
+    return f'<figure class="hero__illustration">{svg}</figure>'
+
 def frag(nom):
-    return (FRAG / nom).read_text(encoding="utf-8")
+    texte = (FRAG / nom).read_text(encoding="utf-8")
+    return re.sub(r"\{\{ILLUSTRATION:([a-z0-9-]+)\}\}", illustration, texte)
 
 if __name__ == "__main__":
     exec((pathlib.Path(__file__).parent / "pages.py").read_text(encoding="utf-8"))

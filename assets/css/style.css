@@ -169,6 +169,45 @@ p + p { margin-top: 0.75rem; }
 .hero__texte { flex: 1 1 560px; min-width: 0; }
 .hero__aside { flex: 1 1 380px; min-width: 0; }
 
+/* V2.1 : illustration en haut à gauche, premier titre à droite */
+.hero__ligne--illustre { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 56px; align-items: start; }
+.hero__ligne--illustre .hero__texte { min-width: 0; }
+.hero__illustration { margin: 0; }
+.hero__illustration svg { display: block; width: 100%; height: auto; }
+.hero__gauche { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.hero--article { padding: 24px 0 8px; }
+.section--suite { padding-top: 8px; }
+.hero__identite { display: flex; align-items: center; gap: 24px; }
+.portrait.portrait--rond { width: 128px; height: 128px; max-width: none; aspect-ratio: 1; border-radius: 50%; object-position: center 22%; flex: none; }
+.logos-partenaires.logos-partenaires--ligne { flex-direction: row; flex-wrap: wrap; justify-content: center; padding: 20px 24px; gap: 10px 18px; }
+.logos-partenaires.logos-partenaires--ligne .logo-abhynk { height: 64px; }
+.logos-partenaires.logos-partenaires--ligne .logo-kreancia { width: 150px; }
+.logos-partenaires.logos-partenaires--ligne p { flex: 1 1 100%; margin: 4px 0 0; }
+@media (max-width: 900px) {
+  .hero__ligne--illustre { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .hero__illustration { max-width: 560px; }
+  .hero__gauche { display: contents; }
+  .hero__gauche .logos-partenaires { order: 2; }
+}
+@media (max-width: 480px) {
+  .hero__identite { gap: 16px; }
+  .portrait.portrait--rond { width: 88px; height: 88px; }
+}
+
+/* Accueil : les cinq niveaux, sous le haut de page */
+.bande-niveaux { background: var(--encre); color: #FFFFFF; padding: 48px 0 56px; }
+.bande-niveaux .surtitre { color: #FFB38F; }
+.bande-niveaux__liste { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; counter-reset: niveau; }
+.bande-niveaux__liste li { counter-increment: niveau; border-top: 4px solid #E94E0E; padding-top: 14px; color: #DCE5E9; }
+.bande-niveaux__liste li:nth-child(2) { border-top-color: #01A75D; }
+.bande-niveaux__liste li:nth-child(3) { border-top-color: #009CD9; }
+.bande-niveaux__liste li:nth-child(4) { border-top-color: #8FA6B0; }
+.bande-niveaux__liste li:nth-child(5) { border-top-color: #FFFFFF; }
+.bande-niveaux__liste li::before { content: counter(niveau); display: block; font-family: var(--titre); font-weight: 700; font-size: 2rem; line-height: 1; color: #FFFFFF; margin-bottom: 8px; }
+.bande-niveaux__liste strong { display: block; color: #FFFFFF; }
+@media (max-width: 960px) { .bande-niveaux__liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .bande-niveaux__liste { grid-template-columns: minmax(0, 1fr); } }
+
 /* Grilles et cartes */
 .grille { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
 .grille--2 { grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); }

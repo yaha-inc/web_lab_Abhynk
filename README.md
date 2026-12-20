@@ -29,6 +29,7 @@ Les fichiers `index.html` sont générés : ne les modifiez pas à la main.
 1. Modifier le texte dans `outils/generateur/pages/`.
 2. Titres Google, descriptions et données structurées : `outils/generateur/pages.py`.
    En-tête, pied de page, bandeau de cookies et balises communes : `outils/generateur/build.py`.
+   Illustrations du haut de page (V2.1) : `outils/generateur/illustrations/`, une par page, insérée par `{{ILLUSTRATION:nom}}`. Le texte de la balise `<title>` de chaque fichier décrit l’illustration aux lecteurs d’écran.
 3. Depuis la racine du dépôt : `python3 outils/generateur/build.py` (Python 3, sans dépendance).
    Le script régénère toutes les pages, `sitemap.xml` et `robots.txt`.
 4. Aperçu local : `python3 -m http.server 8000`, puis http://localhost:8000.
