@@ -72,7 +72,12 @@ Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’e
 - Le bouton « Gérer les cookies » du pied de page rouvre le bandeau. Un retrait d’accord efface les cookies de mesure.
 - Le jeton de visite HubSpot (`hutk`) n’est joint à une demande de contact que si le visiteur a accepté HubSpot.
 - Les agendas de rendez-vous HubSpot ne s’affichent dans la page qu’avec l’accord HubSpot ; sinon, un bouton les ouvre dans un nouvel onglet.
-- Les agendas sont servis sous www.abhynk.com/meetings/… : ce domaine est donc relié à HubSpot. Avant d’héberger le site chez OVH, vérifier où pointe www.abhynk.com (DNS) pour que le site et les agendas restent joignables.
+- Les agendas sont servis par HubSpot sous meetings-eu1.hubspot.com : abhynk.com et www.abhynk.com pointent vers OVH, le domaine personnalisé des réunions a été retiré dans HubSpot (20/12/2026).
+
+## Hébergement OVH
+
+- Le site est relié au dossier `www` de l’hébergement : c’est dans ce dossier, et non à la racine du FTP, qu’il faut déposer les fichiers.
+- Si `config.js` ou `style.css` change, le numéro `?v=` change dans toutes les pages : renvoyer aussi tous les fichiers `index.html` et `404.html`.
 
 ## Avant la mise en ligne
 
@@ -84,7 +89,7 @@ Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’e
 - [ ] Faire relire la page Confidentialité et mentions légales par un juriste.
 - [ ] Choisir l’outil de publication des articles (HubSpot, WordPress…) : le site statique impose de passer par ce dépôt.
 - [ ] Activer HTTPS et l’adresse avec www dans `.htaccess` une fois le certificat en place.
-- [ ] Déposer le contenu sur l’hébergement OVH, sans les dossiers `.git` et `outils` (ce dernier est de toute façon bloqué par `.htaccess`).
+- [ ] Déposer le contenu dans le dossier `www` de l’hébergement OVH, sans les dossiers `.git` et `outils` (ce dernier est de toute façon bloqué par `.htaccess`).
 - [ ] Déclarer `sitemap.xml` dans Google Search Console.
 
 ## Polices et images

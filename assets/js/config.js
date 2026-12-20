@@ -31,12 +31,13 @@ window.ABHYNK_CONFIG = {
   // (valeurs : ventes, offre, ia, kreancia, autre). À créer dans HubSpot.
   hubspotEnjeuProperty: "enjeu_abhynk",
 
-  // Lien de prise de rendez-vous HubSpot (outil « Réunions »), fourni par Yann le 20/12/2026.
+  // Lien de prise de rendez-vous HubSpot (outil « Réunions ») : agenda par défaut de Yann,
+  // « Echange Visio Yann », fourni le 20/12/2026 après le passage du site chez OVH.
   // L'agenda s'affiche dans la page Contact seulement si le visiteur accepte les cookies HubSpot.
-  meetingUrl: "https://www.abhynk.com/meetings/yhallosserie/echange-visio-clone",
+  meetingUrl: "https://meetings-eu1.hubspot.com/yhallosserie",
 
   // Agenda de la page KREANCIA (audit offert du poste client), fourni par Yann le 20/12/2026.
-  meetingUrlKreancia: "https://www.abhynk.com/meetings/yhallosserie/kreancia-par-abhynkl",
+  meetingUrlKreancia: "https://meetings-eu1.hubspot.com/yhallosserie/kreancia-par-abhynkl",
 
   // Identifiant Google Analytics 4, de la forme G-XXXXXXXXXX. Facultatif.
   ga4MeasurementId: "",
