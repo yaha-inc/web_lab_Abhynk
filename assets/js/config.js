@@ -6,9 +6,9 @@
   Rien n'est chargé avant l'accord du visiteur dans le bandeau de consentement.
 */
 window.ABHYNK_CONFIG = {
-  // Identifiant numérique du portail HubSpot d'ABHYNK.
-  // Attention : pas le portail d'un client. [À COMPLÉTER]
-  hubspotPortalId: "",
+  // Identifiant numérique du portail HubSpot d'ABHYNK, confirmé par Yann le 20/12/2026.
+  // Attention : jamais le portail d'un client.
+  hubspotPortalId: "143619199",
 
   // Région du portail HubSpot : "eu1" pour un compte hébergé en Europe, "na1" sinon.
   hubspotRegion: "eu1",
