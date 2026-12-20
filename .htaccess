@@ -24,6 +24,8 @@ RedirectMatch 301 ^/missions/?$ /missions/ventes-previsibles/
 # Types et cache des fichiers statiques
 <IfModule mod_mime.c>
   AddType font/woff2 .woff2
+  # llms.txt, llms-full.txt et robots.txt sont en UTF-8 (accents).
+  AddCharset utf-8 .txt
 </IfModule>
 <IfModule mod_expires.c>
   ExpiresActive On

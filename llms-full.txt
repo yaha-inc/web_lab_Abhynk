@@ -1,0 +1,885 @@
+# ABHYNK : texte intégral du site
+
+> ABHYNK est un cabinet de conseil en stratégie commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
+
+Accroche du site : « Votre stratégie commerciale doit se voir dans le travail de vos équipes. »
+
+Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Le cabinet conjugue vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
+
+Site en français. Fichier mis à jour le 20 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
+
+### L’essentiel
+
+- Pour qui : les dirigeants de PME B2B (qui vendent à d’autres entreprises), en particulier quand chaque vente importante passe encore par le dirigeant ; les directions d’ETI qui vivent la même situation à plus grande échelle.
+- Où : Lille et Paris, en France et dans l’Union européenne.
+- Trois missions : rendre les ventes plus prévisibles ; lancer une offre et obtenir des ventes répétées ; faire gagner du temps avec une IA contrôlée. Chaque mission fixe une mesure au départ et se termine par un test de sortie.
+- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
+- Ce qu’il faut au départ : un décideur disponible, une équipe accessible, un problème économique identifiable, une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+- Premier contact : une première séance de diagnostic, offerte.
+- Prix : il dépend de la charge estimée (jours de conseil, forfait mensuel ou formation). Il est fixé après le premier échange, une fois le périmètre connu.
+- Outils : HubSpot maîtrisé. Pratique de Salesforce, Zoho, Pipedrive, Dynamics, Power BI, Make, n8n et Zapier.
+- Partenariat : depuis septembre 2026, ABHYNK représente KREANCIA (crédit management, relance et recouvrement des factures) en Hauts-de-France et en Île-de-France, comme représentant régional et apporteur d’affaires.
+- Réseau : Yann Hallosserie est cofondateur de Marguerite Consulting, collectif de consultants indépendants en IT, retail et tech.
+
+### Du comité de direction au terrain : cinq niveaux
+
+1. Stratégie : une note d’arbitrage, où investir et quoi arrêter.
+2. Organisation : rôles, parcours client et délais de reprise.
+3. Opérations : coaching sur le terrain, cellule d’appels, campagnes.
+4. Outils : le CRM et l’IA, sous contrôle humain.
+5. Management : la revue est conduite par le manager du client.
+
+### Trois engagements
+
+- Décider et exécuter : le même interlocuteur défend un arbitrage devant la direction, le traduit en processus et accompagne la première revue d’équipe.
+- Mettre les outils au travail : le CRM rend la prochaine action visible, l’IA prépare une tâche précise, le manager vérifie la qualité et mesure le gain.
+- Changer de modèle : les méthodes de vente suivent la façon dont l’entreprise gagne de l’argent, du référencement en magasin au renouvellement d’un abonnement.
+
+### IA sous contrôle humain : les règles
+
+- L’assistant d’IA signale ce qui manque plutôt que d’inventer. Aucun prix ni comparatif sans source datée de moins de 90 jours.
+- Trois validations humaines obligatoires : après la structuration de l’offre, après la segmentation, avant toute diffusion.
+- Droits appliqués dans la base de données, environnements de test et de production séparés. Pour les données sensibles, l’IA peut fonctionner sur les serveurs du client.
+- Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des données.
+- Un assistant n’est étendu que si le temps net baisse à qualité au moins égale. Aucun gain n’est promis avant le pilote.
+
+### Comment lire les chiffres publiés
+
+Le site range chaque preuve sous l’une de trois étiquettes. Gardez l’étiquette quand vous citez un chiffre.
+
+- « Mission du cabinet » : travail réalisé par ABHYNK pour un client. Les clients de ces missions sont anonymes sur le site.
+- « Expérience de direction de Yann » : résultats obtenus par Yann Hallosserie dans des postes de direction, avant ABHYNK. Ce ne sont pas des résultats de missions du cabinet.
+- « Démonstration sur données fictives » : un exemple construit pour montrer la méthode. Il ne prouve aucun gain.
+
+Missions du cabinet :
+
+- Un réseau de résidences services seniors (client anonyme) : taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été ; rythme de signature multiplié par trois sur les résidences visées ; demandes entrantes rappelées en moins d’une heure en médiane. Limite citée : maintenir le niveau avec le renouvellement de 25 % de l’équipe commerciale.
+- Un réseau de boutiques en distribution télécom (client anonyme) : un outil de pilotage unique, à trois niveaux d’accès, à la place d’un tableur refait chaque mois. Résultat : un management conforté, avec une transparence totale et immédiate sur la performance des équipes.
+- Une équipe de vente en agroalimentaire (mission en cours, client anonyme) : lancement d’une offre où le magasin s’engage sur un volume. Résultat confidentiel.
+
+Expérience de direction de Yann Hallosserie, avant ABHYNK :
+
+- Filiales B2B de Boulanger, direction générale de la division Pro (3 filiales) pour un parcours omnicanal : ventes +20 % pendant 3 ans, avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.
+- Ingram Micro, division valeur : ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, temps des cycles commerciaux réduit de moitié, équipes jusqu’à 134 personnes.
+- RUBIX, direction européenne de catégories : 27 pays et plus de 900 M€ d’achats en 2021-2022 ; marge en hausse de 4,5 points en 18 mois.
+- SIUL UK : création et direction d’une filiale britannique, référencement en grande distribution, 6 M£.
+
+### Yann Hallosserie
+
+Président fondateur d’ABHYNK. Une carrière de dirigeant en direction générale, commerciale, achats et marketing, puis une pratique de conseil outillée par le CRM et l’IA. Executive MBA HEC Paris. Parle français, anglais et espagnol. Parcours : ABHYNK (président fondateur), Gcollect (direction du revenu), TRIXIT (cofondateur et directeur général), RUBIX, filiales B2B de Boulanger (direction générale), Ingram Micro, Imation (3M), DACEM / Kingfisher, SIUL UK, Ville de Lille (cabinet du maire).
+
+Ce fichier reprend le texte des pages publiques de https://www.abhynk.com/, généré le 2026-12-20 à partir du site. Les mentions encore à compléter ou à valider en sont retirées. Résumé et liens : https://www.abhynk.com/llms.txt
+
+---
+
+## Accueil : Votre stratégie commerciale doit se voir dans le travail de vos équipes.
+
+Adresse : https://www.abhynk.com/
+
+Stratégie commerciale · PME et ETI · Lille et Paris
+
+**Aux côtés des dirigeants de PME et d’ETI (entreprises de taille intermédiaire), nous transformons les opportunités de croissance en activités rentables et durables.** Nous conjuguons vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
+
+Where Excellence Meets Change
+
+### Du comité de direction au terrain
+
+- **Stratégie.** Une note d’arbitrage : où investir, quoi arrêter.
+- **Organisation.** Rôles, parcours client et délais de reprise.
+- **Opérations.** Coaching sur le terrain, cellule d’appels, campagnes.
+- **Outils.** Le CRM et l’IA, sous contrôle humain.
+- **Management.** La revue est conduite par votre manager.
+
+### Par où commencer ?
+
+Trois situations reviennent chez les dirigeants. Chacune a sa mission, avec une mesure fixée au départ.
+
+#### Rendre les ventes plus prévisibles
+
+« Mes commerciaux sont actifs, mais je ne sais pas sur quoi compter à la fin du mois. »
+
+Nous partons de dix affaires gagnées, perdues ou bloquées. Puis nous revoyons avec l’équipe les étapes de vente, le CRM (logiciel de suivi des clients et des ventes) et la revue d’affaires.
+
+Mesure : écart entre prévision et ventes réalisées.
+
+[Voir la mission](https://www.abhynk.com/missions/ventes-previsibles/)
+
+#### Lancer une offre et obtenir des ventes répétées
+
+« Nous avons enregistré les premières commandes. Comment savoir si ce marché mérite une équipe dédiée ? »
+
+Nous comparons les canaux, le coût de service et la marge du partenaire. Nous testons sur quelques comptes, jusqu’au réachat. Vous décidez ensuite d’étendre, d’adapter ou d’arrêter.
+
+Mesure : réachat sur les comptes tests.
+
+[Voir la mission](https://www.abhynk.com/missions/lancer-une-offre/)
+
+#### Faire gagner du temps avec une IA contrôlée
+
+« Chaque collaborateur utilise son outil, mais je ne sais ni ce qu’il gagne ni ce qui est fiable. »
+
+Nous partons d’une tâche fréquente. Un atelier, puis un pilote avec des critères d’acceptation. Un responsable valide chaque résultat de l’IA (intelligence artificielle).
+
+Mesure : minutes gagnées après validation, part des corrections importantes.
+
+[Voir la mission](https://www.abhynk.com/missions/ia-controlee/)
+
+### Trois engagements que vous pouvez vérifier
+
+#### Décider et exécuter
+
+Le même interlocuteur défend un arbitrage devant la direction, le traduit en processus et accompagne la première revue d’équipe.
+
+#### Mettre les outils au travail
+
+Le CRM rend la prochaine action visible. L’IA prépare une tâche précise. Le manager vérifie la qualité et mesure le gain.
+
+#### Changer de modèle
+
+Les méthodes de vente suivent la façon dont vous gagnez de l’argent, du référencement en magasin au renouvellement d’un abonnement.
+
+Étiquette : Mission du cabinet.
+
+#### Un réseau de résidences services seniors : améliorer la conversion avant d’acheter plus de visibilité
+
+**Point de départ.** Beaucoup de demandes, peu d’entrées : l’été, environ 9 % des visites aboutissaient à une signature. Un cycle de vente d’environ quatre mois en médiane.
+
+**Décision.** Comprendre où les prospects se perdent entre la demande et la signature, avant toute nouvelle dépense publicitaire.
+
+**Travail réalisé.** Diagnostic, pipeline unique dans le CRM avec critères de passage, formation et coaching chaque semaine, cellule d’appels et rappel des demandes en moins d’une heure.
+
+**Résultat.** Taux de transformation des visites porté à plus de 24 % en 120 jours. Rythme de signature multiplié par trois sur les résidences visées.
+
+**Limites.** Une équipe en mouvement, avec de nouveaux collaborateurs à intégrer dans la dynamique à très court terme.
+
+[Lire le cas complet](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+Étiquette : Expérience de direction de Yann.
+
+#### Des résultats mesurés en postes de direction
+
+**+23 %** de marge, Ingram Micro, division valeur
+
+**+20 %** filiales B2B de Boulanger : ventes en hausse de plus de 20 % trois années consécutives ; EBE (excédent brut d’exploitation) +32 % en 3 ans
+
+**+4,5 pts** de marge en 18 mois, RUBIX
+
+**6 M£** SIUL UK, création d’une filiale britannique
+
+Chiffres de postes de direction occupés par Yann, distincts des résultats des missions d’ABHYNK.
+
+[Découvrir le parcours de Yann](https://www.abhynk.com/yann-hallosserie/)
+
+---
+
+## Rendre les ventes plus prévisibles
+
+Adresse : https://www.abhynk.com/missions/ventes-previsibles/
+
+Mission 1 sur 3
+
+Structurer l’équipe commerciale d’une PME pour savoir sur quoi compter à la fin du mois, sans porter vous-même chaque vente importante.
+
+### Ce que vous vivez
+
+« Je ne sais pas sur quoi compter à la fin du mois. »
+
+« Si je cesse de relancer moi-même les affaires clés, que se passe-t-il ? »
+
+Un CRM que personne ne tient à jour.
+
+CRM : logiciel de suivi des clients et des ventes.
+
+### Ce que nous faisons avec vous
+
+#### 1. Partir de dix affaires
+
+Dix affaires récentes, gagnées, perdues ou bloquées. Nous repérons l’étape qui exige encore votre intervention.
+
+#### 2. Poser le plan de décision
+
+Diagnostic des étapes de vente, priorités à 90 jours, règles de transmission entre les personnes.
+
+#### 3. Installer et transmettre
+
+Refonte du CRM, formation, coaching sur le terrain, revue d’affaires conduite par le manager.
+
+#### Ce que vous recevez
+
+- Lecture des ventes, segments, marges et canaux, avec priorités à 90 jours
+- Cibles, offre, parcours de vente et règles de transmission
+- Étapes du CRM avec critères de passage, vues de travail, tableau de bord
+- Ordre du jour de la revue d’affaires, un propriétaire par indicateur
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Écart entre la prévision et les ventes réalisées, à horizon constant.
+
+Test de sortie
+
+Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé.
+
+### Trois façons de travailler ensemble
+
+- **Conseil.** Un arbitrage préparé et défendu devant la direction.
+- **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
+- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de résidences services seniors
+
+Pipeline unique dans le CRM avec critères de passage, formation, coaching chaque semaine, cellule d’appels.
+
+Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été.
+
+[Lire le cas](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+### Questions fréquentes
+
+**Comment fiabiliser les prévisions de ventes d’une PME ?**
+
+En reliant chaque étape de vente à un fait client vérifiable : un échange, un rendez-vous, une décision. Puis en revoyant chaque semaine l’écart entre la prévision et le réalisé.
+
+**Mes commerciaux sont actifs. Pourquoi les ventes ne suivent-elles pas ?**
+
+L’activité ne dit pas où les affaires se bloquent. L’étude de dix affaires récentes montre l’étape qui coince et qui doit décider.
+
+**Recruter un directeur commercial ou l’externaliser ?**
+
+Chez ABHYNK, nous pensons que la vraie question est ailleurs : que restera-t-il dans l’entreprise après le départ de la personne ? Nos missions, d’un réseau de résidences services seniors à une agence immobilière en sortie de franchise, suivent un même principe : externaliser pour construire le système commercial, recruter pour le faire vivre. Pipeline, rituels, KPI (indicateurs clés de performance), formation : chaque intervention laisse des outils transmissibles, utilisables dès lundi matin. Résultat : des équipes durablement autonomes.
+
+---
+
+## Lancer une offre et obtenir des ventes répétées
+
+Adresse : https://www.abhynk.com/missions/lancer-une-offre/
+
+Mission 2 sur 3
+
+Vérifier qu’une nouvelle offre B2B (vendue à des entreprises) se revend avant d’y consacrer une équipe : du premier entretien au réachat, sur quelques comptes tests.
+
+### Ce que vous vivez
+
+« Nous avons enregistré les premières commandes. Comment savoir si ce marché mérite une équipe dédiée ? »
+
+« Le canal qui nous a lancés peut-il absorber la croissance ? »
+
+Un intermédiaire, distributeur ou magasin, se tient entre vous et le client final.
+
+### Ce que nous faisons avec vous
+
+#### 1. Comparer les canaux
+
+Marge, délai de vente, coût de service et capacité de renouvellement, canal par canal. La marge du partenaire compte autant que la vôtre.
+
+#### 2. Tester sur quelques comptes
+
+Du premier entretien au réachat. Convaincre l’intermédiaire, puis vérifier la vente au client final.
+
+#### 3. Décider
+
+Étendre, adapter ou arrêter, à partir du réachat constaté sur les comptes tests.
+
+#### Ce que vous recevez
+
+- Lecture des ventes, segments, marges et canaux, avec priorités à 90 jours
+- Cibles, offre, prix, parcours de vente et règles de transmission
+- Un parcours de vente testé jusqu’au premier réassort
+- Une décision écrite : étendre, adapter ou arrêter
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Réachat sur les comptes tests.
+
+Quand un intermédiaire revend votre offre : écoulement réel, réassort et marge du point de vente.
+
+Test de sortie
+
+La décision d’étendre, d’adapter ou d’arrêter repose sur le réachat constaté, pas sur les premières commandes.
+
+### Trois façons de travailler ensemble
+
+- **Conseil.** Un arbitrage préparé et défendu devant la direction.
+- **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
+- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+
+Étiquette : Mission du cabinet, en cours.
+
+#### Exemple : une équipe de vente en agroalimentaire
+
+Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d’écoulement. Entretiens préalables, parcours de vente jusqu’au premier réassort, séminaire de vente en janvier 2027.
+
+[Lire le cas](https://www.abhynk.com/cas-pratiques/#agroalimentaire)
+
+### Questions fréquentes
+
+**Comment savoir si une nouvelle offre B2B mérite une équipe dédiée ?**
+
+En la testant sur quelques comptes jusqu’au réachat. Les premières commandes montrent un intérêt. Le réachat montre que l’offre se revend.
+
+**Pourquoi regarder la marge du distributeur ou du magasin ?**
+
+Parce que c’est lui qui décide de remettre votre offre en rayon ou dans son catalogue. S’il n’y gagne pas assez, le réassort ne vient pas, même quand le client final achète.
+
+---
+
+## Faire gagner du temps avec une IA contrôlée
+
+Adresse : https://www.abhynk.com/missions/ia-controlee/
+
+Mission 3 sur 3
+
+Partir d’une tâche fréquente, mesurer le temps gagné après validation humaine, et n’étendre un assistant d’IA (intelligence artificielle) que si la qualité suit.
+
+### Ce que vous vivez
+
+« Chaque collaborateur utilise son outil, mais je ne sais ni ce qu’il gagne ni ce qui est fiable. »
+
+Des essais qui restent des essais, sans mesure de départ ni responsable.
+
+Des données clients sensibles que vous hésitez à confier à un outil en ligne.
+
+### Ce que nous faisons avec vous
+
+#### 1. Choisir une tâche fréquente
+
+Inventaire des tâches, des données accessibles, des risques et des gains possibles. Le pilote a un responsable et une mesure de départ.
+
+#### 2. Atelier et cadrage
+
+Cas d’usage, sources, contrôles et critères d’acceptation. Le métier sait accepter ou rejeter une réponse.
+
+#### 3. Pilote mesuré
+
+Un échantillon de cas ordinaires et difficiles. Le temps est mesuré avant et après, correction incluse. Les erreurs sont notées et la reprise manuelle est prévue.
+
+#### Ce que vous recevez
+
+- Inventaire des tâches, données accessibles, risques et gains potentiels
+- Cas d’usage, sources, contrôles et critères de recette
+- Assistant, jeu de tests et procédure de reprise
+- Ateliers pratiques et bibliothèque de consignes testées
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Minutes économisées après validation, et part des corrections importantes.
+
+Règle d’extension
+
+Un assistant n’est étendu que si le temps net baisse à qualité au moins égale, et si un référent sait contrôler les exceptions. Le pilote s’arrête en cas d’erreur grave non maîtrisée.
+
+### Des garde-fous à chaque projet
+
+#### Données
+
+L’assistant signale ce qui manque plutôt que d’inventer. Aucun prix ni comparatif sans source datée de moins de 90 jours.
+
+#### Contrôle humain
+
+Trois validations obligatoires : après la structuration de l’offre, après la segmentation, avant toute diffusion.
+
+#### Sécurité
+
+Droits appliqués dans la base, jamais par simple masquage à l’écran. Environnements de test et de production séparés.
+
+#### Conformité
+
+Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des données.
+
+### Trois façons de travailler ensemble
+
+- **Conseil.** Un arbitrage préparé et défendu devant la direction.
+- **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
+- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+
+Étiquette : Démonstration sur données fictives.
+
+#### Exemple : un assistant pour une cellule commerciale
+
+Il prépare la synthèse d’un appel et liste les informations manquantes. Le conseiller corrige, puis valide. Il n’écrit jamais un budget ou une date que le client n’a pas donnés.
+
+Aucun gain chiffré n’est établi à ce jour.
+
+[Voir la démonstration](https://www.abhynk.com/methode/#demonstration)
+
+### Questions fréquentes
+
+**Combien de temps l’IA fait-elle gagner à une PME ?**
+
+Cela se mesure sur vos cas réels, correction incluse. Aucun gain n’est promis avant le pilote.
+
+**Nos données restent-elles chez nous ?**
+
+Pour les données sensibles, l’IA peut fonctionner sur vos propres serveurs. Dans tous les cas, l’accès est limité aux données nécessaires.
+
+**Faut-il former les équipes ?**
+
+Oui, par des ateliers pratiques et une bibliothèque de consignes testées. Un participant doit savoir reproduire et contrôler une tâche nouvelle.
+
+---
+
+## Cas pratiques
+
+Adresse : https://www.abhynk.com/cas-pratiques/
+
+Chaque cas suit le même fil : la situation de départ, la décision, le travail réalisé, le résultat et ses limites. Une étiquette dit d’où vient la preuve.
+
+Étiquette : Mission du cabinet. Étiquette : Expérience de direction de Yann. Étiquette : Démonstration sur données fictives.
+
+Étiquette : Mission du cabinet. Thème : Ventes plus prévisibles.
+
+### Un réseau de résidences services seniors : améliorer la conversion avant d’acheter plus de visibilité
+
+**Point de départ.** Les demandes arrivaient en nombre, mais peu se terminaient par une entrée. L’été, environ 9 % des visites aboutissaient à une signature. Le cycle de vente était long, d’environ quatre mois en médiane. Les données commerciales étaient réparties entre plusieurs outils.
+
+**Décision.** Avant d’engager de nouvelles dépenses publicitaires, comprendre à quelle étape les prospects se perdent entre la demande et la signature, puis corriger ces étapes.
+
+**Travail réalisé.**
+
+- **Diagnostic :** entretiens avec les directeurs et les commerciales de chaque résidence, et comparaison des concurrents sur chaque zone.
+- **Structure :** un pipeline unique dans le CRM (logiciel de suivi des clients et des ventes), avec des critères clairs pour passer d’une étape à l’autre, et des rituels de pilotage (revue hebdomadaire du pipeline, points individuels).
+- **Accompagnement :** formation des équipes, puis coaching chaque semaine sur le terrain, la conduite des visites et la conclusion.
+- **Plan d’accélération** sur les deux résidences en montée en charge : une cellule d’appels, le rappel des demandes entrantes en moins d’une heure, et l’activation des prescripteurs.
+
+**Résultat.**
+
+- Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été et 9 à 11 % chez les concurrents observés.
+- Rythme de signature multiplié par trois sur les résidences visées.
+- Demandes entrantes rappelées en moins d’une heure en médiane.
+- Objectifs atteints ou un peu dépassés dans les deux autres résidences.
+
+**Limites.**
+
+- Garder le focus d’une équipe qui gère simultanément de multiples échéances de transformation.
+- Maintenir le niveau de performance avec le renouvellement de 25 % de l’équipe commerciale.
+- Fédérer et actionner un réseau de partenaires sur le projet du bien vieillir.
+- Ancrer au cœur du métier les gestes de reporting.
+
+Étiquette : Mission du cabinet. Thème : Outils de pilotage.
+
+### Un réseau de boutiques en distribution télécom
+
+**Point de départ.** Un pilotage commercial tenu dans un tableur refait chaque mois.
+
+**Décision.** Faire d’un outil unique la source du pilotage, du vendeur à la direction.
+
+**Travail réalisé.** Cahier des charges, outil de pilotage sécurisé à trois niveaux d’accès, historique des indicateurs, règles de calcul des primes, projet conduit par étapes.
+
+**Résultat.** Un management conforté, avec une transparence totale et immédiate sur la performance des équipes.
+
+Étiquette : Mission du cabinet, en cours. Thème : Lancer une offre.
+
+### Une équipe de vente en agroalimentaire
+
+**Point de départ.** Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d’écoulement. Le commercial doit convaincre la direction du magasin et le chef de rayon.
+
+**Travail réalisé.** Entretiens préalables, parcours de vente jusqu’au premier réassort, séminaire de vente en janvier 2027.
+
+**Mesure suivie.** Part des magasins qui repassent commande dans les 30 jours suivant la livraison.
+
+**Résultat.** Confidentiel.
+
+Étiquette : Démonstration sur données fictives. Thème : IA contrôlée.
+
+### Un assistant IA pour une cellule commerciale
+
+**Ce qu’il fait.** Il prépare la synthèse d’un appel et liste les informations manquantes. Le conseiller corrige, puis valide.
+
+**Règle.** L’assistant signale ce qui manque plutôt que d’inventer. Il n’écrit jamais un budget ou une date que le client n’a pas donnés.
+
+**Mesure prévue.** Minutes gagnées après validation et part des corrections importantes.
+
+**Limite.** Aucun gain chiffré n’est établi à ce jour.
+
+[Voir la démonstration](https://www.abhynk.com/methode/#demonstration)
+
+Étiquette : Expérience de direction de Yann.
+
+### Avant ABHYNK : des résultats de direction
+
+Ces chiffres viennent de postes de direction occupés par Yann. Ce ne sont pas des résultats de missions du cabinet.
+
+#### Filiales B2B de Boulanger, direction générale
+
+Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.
+
+#### Ingram Micro, division valeur
+
+Ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, temps des cycles commerciaux réduit de moitié.
+
+#### RUBIX, direction européenne de catégories
+
+Marge en hausse de 4,5 points en 18 mois.
+
+#### SIUL UK, création d’une filiale
+
+Filiale britannique créée et dirigée, référencement en grande distribution, 6 M£.
+
+---
+
+## Méthode et outils
+
+Adresse : https://www.abhynk.com/methode/
+
+Du comité de direction au terrain, sur cinq niveaux. Le CRM (logiciel de suivi des clients et des ventes) rend la prochaine action visible, l’IA (intelligence artificielle) prépare une tâche précise, le manager vérifie.
+
+### Une décision, cinq niveaux
+
+Exemple : un réseau veut remplir ses sites plus vite. Le dirigeant hésite entre dépenser plus pour attirer des demandes et mieux traiter celles qu’il reçoit déjà.
+
+#### Stratégie
+
+Comparer la demande, la capacité disponible et la valeur d’une entrée par site.
+
+Trace : note d’arbitrage, options écartées, décision attendue.
+
+#### Organisation
+
+Séparer ce que traite la cellule centrale de ce que prend le responsable local ; fixer un délai de reprise.
+
+Trace : parcours client, responsables, engagement de délai.
+
+#### Opérations
+
+Écouter les appels, accompagner les visites, tester un argumentaire, revoir les dossiers sans suite.
+
+Trace : guide d’entretien, règles de relance testées.
+
+#### Outils
+
+Configurer les étapes du CRM ; préparer la synthèse d’un appel avec un assistant IA ; faire valider les informations sensibles.
+
+Trace : vues de travail, critères de passage, journal d’erreurs.
+
+#### Management
+
+Faire conduire la revue par le manager ; observer ses décisions ; corriger les règles qui ne servent pas.
+
+Trace : tableau de bord, ordre du jour, un propriétaire par indicateur.
+
+Étiquette : Démonstration sur données fictives.
+
+### Une synthèse d’appel, corrigée par le conseiller
+
+L’assistant prépare. Le conseiller corrige, puis valide. Rien n’entre dans le CRM sans cette validation. L’assistant signale ce qui manque au lieu de l’inventer.
+
+Un assistant n’est étendu que si le temps net baisse à qualité au moins égale, et si un référent sait contrôler les exceptions.
+
+### Des outils sous contrôle humain
+
+#### Données
+
+Une donnée propre d’abord. Aucun prix ni comparatif sans source datée de moins de 90 jours.
+
+#### Contrôle humain
+
+Trois validations humaines obligatoires : après la structuration de l’offre, après la segmentation, avant toute diffusion.
+
+#### Sécurité
+
+Droits appliqués dans la base, jamais par simple masquage à l’écran. Environnements de test et de production séparés.
+
+#### Conformité
+
+Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des données.
+
+**Outils.** HubSpot maîtrisé. Pratique de Salesforce, Zoho, Pipedrive, Dynamics, Power BI, Make, n8n et Zapier. RevOps (revenue operations) : la vente, le marketing et le service travaillent sur les mêmes données.
+
+### Le test de sortie
+
+Votre responsable ouvre sa vue, repère les demandes bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé. Il sait expliquer pourquoi un dossier reste ouvert ou se ferme.
+
+---
+
+## Yann Hallosserie, fondateur d’ABHYNK
+
+Adresse : https://www.abhynk.com/yann-hallosserie/
+
+Une carrière de dirigeant en direction générale, commerciale, achats et marketing. Puis une pratique de conseil outillée par le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle).
+
+- Lille et Paris, France et Union européenne
+- Executive MBA HEC Paris
+- Français, anglais, espagnol
+
+[Profil LinkedIn](https://www.linkedin.com/in/yann-hallosserie-969baa/)
+
+Étiquette : Expérience de direction de Yann.
+
+### Quatre responsabilités de direction
+
+Chiffres de carrière déclarés, distincts des résultats des missions d’ABHYNK.
+
+Direction générale
+
+#### Filiales B2B de Boulanger, du commerce de détail aux entreprises
+
+Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.
+
+Vente complexe
+
+#### Ingram Micro, division valeur
+
+Ventes de 170 à 250 M€ en 24 mois. Marge en hausse de 23 %. Temps des cycles commerciaux réduit de moitié. Équipes jusqu’à 134 personnes.
+
+Achats et catégories
+
+#### RUBIX, direction européenne
+
+27 pays et plus de 900 M€ d’achats en 2021-2022. Marge en hausse de 4,5 points en 18 mois.
+
+Ouverture d’un pays
+
+#### SIUL UK, filiale britannique
+
+Création et direction de la filiale, référencement en grande distribution, 6 M£.
+
+#### Parcours
+
+- ABHYNK, président fondateur
+- Gcollect, direction du revenu
+- TRIXIT, cofondateur et directeur général
+- RUBIX
+- Filiales B2B de Boulanger, direction générale
+- Ingram Micro
+- Imation (3M)
+- DACEM / Kingfisher
+- SIUL UK
+- Ville de Lille, cabinet du maire
+
+### Le collectif
+
+Yann est cofondateur de Marguerite Consulting, collectif de consultants en IT, retail et tech. Une intégration technique complexe se dimensionne avec les spécialistes nécessaires.
+
+Des consultants indépendants, chacun à la tête de sa propre structure. Yann y représente ABHYNK. Les autres membres apportent leurs compétences quand un projet dépasse celles d’ABHYNK.
+
+[Le site de Marguerite Consulting](https://margueriteconsulting.com/)
+
+#### Modalités d’intervention
+
+**Conseil.** Un arbitrage préparé et défendu devant la direction.
+
+**Conduite de projet.** La coordination des métiers et des outils.
+
+**Direction de transition.** La responsabilité d’un périmètre défini, avec une délégation écrite.
+
+Dans les trois cas, le mandat précise les décisions déléguées, les moyens et les conditions du passage de relais.
+
+### Les autres membres du collectif
+
+Développement et organisation des entreprises
+
+#### Catherine Le Douche
+
+Fondatrice de CLD-C
+
+Administration des ventes, achats, opérations et service commercial. Elle relie le développement commercial au fonctionnement interne.
+
+Achats, organisation et performance opérationnelle
+
+#### Xavier Bour
+
+Fondateur de E.M.A Consulting
+
+Trente ans dans l’IT, comme directeur des achats, du marketing produits, puis des approvisionnements et du service client. Négociation, partenariats, productivité.
+
+Achats, déstockage et équipes
+
+#### Alessandro Federico
+
+Fondateur de CARFAM
+
+Plus de vingt ans en Europe, dont la création de structures d’achats. Déstockage, recrutement, outils de pilotage commercial.
+
+Présentations reprises du site du collectif, margueriteconsulting.com.
+
+---
+
+## Parlons de votre enjeu
+
+Adresse : https://www.abhynk.com/contact/
+
+Décrivez votre situation en quelques lignes pour accéder à une première séance de diagnostic, offerte.
+
+### Vous préférez un rendez-vous ?
+
+Choisissez un créneau pour un échange en visio avec Yann.
+
+### Ce qui se passe ensuite
+
+- Yann lit votre demande.
+- Il vous propose une première séance de diagnostic, offerte, pour préciser la situation.
+
+### Coordonnées
+
+ABHYNK · Lille et Paris
+
+Téléphone : 06 08 23 94 74
+
+### Choisir un créneau avec Yann
+
+Un échange en visio pour décrire votre situation.
+
+[Ouvrir l’agenda de Yann](https://meetings-eu1.hubspot.com/yhallosserie)
+
+### Combien coûte un consultant en stratégie commerciale ?
+
+Le prix dépend de la charge estimée : jours de conseil, forfait mensuel ou formation. Il est fixé après le premier échange, une fois le périmètre connu.
+
+---
+
+## ABHYNK représente KREANCIA en Hauts-de-France et en Île-de-France
+
+Adresse : https://www.abhynk.com/kreancia/
+
+Partenariat actif depuis septembre 2026. ABHYNK est le représentant régional de KREANCIA et son apporteur d’affaires.
+
+[Testez le simulateur de gain](https://www.abhynk.com/kreancia/simulateur.html)
+
+Partenariat · Hauts-de-France et Île-de-France
+
+Encaisser vos factures échues tout en préservant la relation commerciale.
+
+KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit que vous accordez à vos clients, de la facture à l’encaissement. Elle accompagne les entreprises, de la TPE (très petite entreprise) à l’ETI (entreprise de taille intermédiaire), dans la sécurisation de leur poste client : l’ensemble des factures que vos clients vous doivent.
+
+### Les situations que KREANCIA prend en charge
+
+Des factures échues s’accumulent et la relance passe après l’urgent.
+
+Vous hésitez à relancer un bon client, de peur d’abîmer la relation.
+
+Un client ne répond plus et il faut passer à une étape plus ferme, en France ou à l’étranger.
+
+### Les solutions KREANCIA
+
+Noms et descriptifs repris du site [kreancia.com](https://www.kreancia.com/), consulté le 19 décembre 2026.
+
+#### Prévenir et relancer
+
+- **Relance commerciale.** Vos clients en retard sont relancés avec courtoisie, dans un esprit commercial.
+- **COLLECTEL.** Vous confiez la relance de vos factures en retard de paiement.
+- **Protekteo.** Clause de réserve de propriété. KREANCIA inscrit vos clauses de réserve de propriété au greffe du tribunal de commerce pour chaque client. En cas d’impayé, elle organise avec des commissaires de justice la restitution des marchandises non payées, ou leur règlement en priorité en cas de procédure collective.
+- **Renseignement commercial.** Vérifiez la solvabilité d’un client avant de vous engager. Vous obtenez une analyse du risque de défaillance et un score de solvabilité par client, avec les données d’Infolegale et d’Altares. KREANCIA surveille aussi les redressements et liquidations judiciaires de vos clients, pour que vos créances soient déclarées dans les délais.
+
+#### Recouvrer
+
+- **Recouvrement amiable.** Une équipe spécialisée prend le relais de vos relances.
+- **Recouvrement judiciaire.** La procédure est engagée avec le réseau national d’huissiers de justice de KREANCIA.
+- **Recouvrement international.** Un réseau de spécialistes du recouvrement dans le monde.
+- **Enquêtes civiles.** Retrouvez un débiteur introuvable et évaluez sa solvabilité. Avec son partenaire ERSI, KREANCIA vérifie l’état civil, localise le débiteur, retrouve ses coordonnées et étudie sa solvabilité : employeur, banque, biens immobiliers. Ces enquêtes sont faites avant toute procédure judiciaire, pour éviter des frais inutiles si le débiteur n’est pas solvable.
+- **Payklik.** Des forfaits de recouvrement.
+
+#### Gérer le poste client
+
+- **DEBTEO.** Un service de gestion du poste client garanti pour les PME, conçu pour anticiper les impayés.
+- **Collecteo.** Un portail de suivi de votre poste client.
+- **Chequeasy.** L’encaissement de chèques pour compte de tiers.
+
+### Comment ça se passe avec ABHYNK
+
+#### 1. Un premier échange avec ABHYNK
+
+Vous décrivez vos factures échues, vos clients et ce que vous avez déjà tenté. Nous regardons ensemble si une solution KREANCIA convient.
+
+#### 2. La mise en relation
+
+ABHYNK vous présente à KREANCIA avec votre situation déjà décrite.
+
+#### 3. La prise en charge par KREANCIA
+
+ABHYNK vous propose les offres KREANCIA et suit le traitement de vos dossiers.
+
+#### En toute transparence
+
+ABHYNK représente KREANCIA en Hauts-de-France et en Île-de-France dans le cadre d’un contrat d’apporteur d’affaires. Vous contractez avec KREANCIA.
+
+Étiquette : Expérience de direction de Yann.
+
+#### La gestion du poste client au cœur du parcours de Yann Hallosserie
+
+Fort de plus de 20 ans d’expérience dans la direction d’entreprises et le développement commercial B2B (entre entreprises), Yann Hallosserie a développé une expertise transversale de la gestion du poste client. Cofondateur de TRIXIT, solution de paiement fractionné B2B, puis directeur des revenus de transition chez Gcollect, acteur du recouvrement digital, il accompagne également le développement stratégique de KREANCIA.
+
+**Une vente n’est véritablement réussie que lorsqu’elle est encaissée, tout en préservant la relation client.**
+
+### Un audit offert de votre poste client
+
+Choisissez un créneau avec Yann Hallosserie pour faire le point sur vos factures échues, lors d’un audit de 30 minutes.
+
+[Ouvrir l’agenda de l’audit](https://meetings-eu1.hubspot.com/yhallosserie/kreancia-par-abhynkl)
+
+---
+
+## Pourquoi partir de dix affaires récentes pour comprendre vos ventes
+
+Adresse : https://www.abhynk.com/actualites/dix-affaires-recentes/
+
+Stratégie commerciale
+
+**Yann Hallosserie**, fondateur d’ABHYNK
+
+Quand les ventes ne suivent pas, le réflexe est de regarder l’activité : appels, rendez-vous, devis. L’activité ne dit pas où les affaires se bloquent. Dix affaires récentes le disent.
+
+### La situation
+
+Vous dirigez une PME (petite ou moyenne entreprise) qui vend à d’autres entreprises. Vos commerciaux sont actifs, mais vous ne savez pas sur quoi compter à la fin du mois. Et chaque vente importante finit par passer par vous.
+
+### Ce que l’on regarde
+
+Dix affaires récentes : des gagnées, des perdues, des bloquées. Pour chacune, on retrace les étapes et le fait client qui l’a fait avancer ou l’a arrêtée : un échange, un rendez-vous, une décision.
+
+On repère l’étape qui exige encore votre intervention, et la personne qui devrait décider à votre place.
+
+### Ce que l’on en tire
+
+- Des étapes de vente avec des critères de passage vérifiables.
+- Des règles de transmission entre les personnes.
+- Des priorités à 90 jours.
+
+### Comment savoir que c’est réglé
+
+Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé.
+
+### Les limites
+
+Dix affaires ne font pas une statistique. Elles montrent où regarder, pas ce que donnera le trimestre. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+Vous voulez faire l’exercice sur vos dix dernières affaires ?
+
+### À lire aussi
+
+CRM et IA
+
+Étiquette : Démonstration sur données fictives.
+
+#### Une synthèse d’appel préparée par l’IA, corrigée par le conseiller
+
+[Voir la démonstration](https://www.abhynk.com/methode/#demonstration)
+
+Stratégie commerciale
+
+Étiquette : Mission du cabinet.
+
+#### Structurer la vente d’un réseau de résidences services seniors
+
+[Voir le cas pratique](https://www.abhynk.com/cas-pratiques/#residences-seniors)

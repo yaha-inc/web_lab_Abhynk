@@ -34,9 +34,18 @@ Les fichiers `index.html` sont générés : ne les modifiez pas à la main.
    En-tête, pied de page, bandeau de cookies et balises communes : `outils/generateur/build.py`.
    Illustrations du haut de page (V2.1) : `outils/generateur/illustrations/`, une par page, insérée par `{{ILLUSTRATION:nom}}`. Le texte de la balise `<title>` de chaque fichier décrit l’illustration aux lecteurs d’écran.
 3. Depuis la racine du dépôt : `python3 outils/generateur/build.py` (Python 3, sans dépendance).
-   Le script régénère toutes les pages, `sitemap.xml` et `robots.txt`.
+   Le script régénère toutes les pages, `sitemap.xml`, `robots.txt` et `llms-full.txt`.
 4. Aperçu local : `python3 -m http.server 8000`, puis http://localhost:8000.
    Les redirections de `.htaccess` ne fonctionnent qu’avec Apache.
+
+## Fichiers pour les assistants d’IA : `llms.txt` et `llms-full.txt`
+
+Deux fichiers à la racine du site aident les assistants d’IA (ChatGPT, Claude, Perplexity, Gemini…) à présenter ABHYNK sans erreur. Ils suivent la proposition [llms.txt](https://llmstxt.org/) (version 2.1, novembre 2026).
+
+- `llms.txt` est **rédigé à la main** : présentation du cabinet, faits clés, règles de lecture des chiffres (mission du cabinet, expérience de direction de Yann, démonstration sur données fictives) et liens vers les pages. À relire chaque fois qu’un chiffre, une offre ou un nom change sur le site.
+- `llms-full.txt` est **généré** par `build.py` (module `outils/generateur/llms.py`) : il reprend la présentation de `llms.txt` (tout ce qui précède la première rubrique `##`), puis le texte de chaque page publique. Les mentions `[À COMPLÉTER : …]` en sont retirées ; un paragraphe qui contient `[À VALIDER : …]` ou `[À VÉRIFIER : …]` est retiré en entier. Les pages Actualités (liste) et Confidentialité n’y figurent pas.
+
+Les deux fichiers se déposent à la racine du dossier `www` chez OVH, avec `.htaccess` (qui les sert en UTF-8).
 
 ## Réglages : `assets/js/config.js`
 

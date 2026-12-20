@@ -1,0 +1,112 @@
+# ABHYNK
+
+> ABHYNK est un cabinet de conseil en stratégie commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
+
+Accroche du site : « Votre stratégie commerciale doit se voir dans le travail de vos équipes. »
+
+Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Le cabinet conjugue vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
+
+Site en français. Fichier mis à jour le 20 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
+
+### L’essentiel
+
+- Pour qui : les dirigeants de PME B2B (qui vendent à d’autres entreprises), en particulier quand chaque vente importante passe encore par le dirigeant ; les directions d’ETI qui vivent la même situation à plus grande échelle.
+- Où : Lille et Paris, en France et dans l’Union européenne.
+- Trois missions : rendre les ventes plus prévisibles ; lancer une offre et obtenir des ventes répétées ; faire gagner du temps avec une IA contrôlée. Chaque mission fixe une mesure au départ et se termine par un test de sortie.
+- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
+- Ce qu’il faut au départ : un décideur disponible, une équipe accessible, un problème économique identifiable, une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+- Premier contact : une première séance de diagnostic, offerte.
+- Prix : il dépend de la charge estimée (jours de conseil, forfait mensuel ou formation). Il est fixé après le premier échange, une fois le périmètre connu.
+- Outils : HubSpot maîtrisé. Pratique de Salesforce, Zoho, Pipedrive, Dynamics, Power BI, Make, n8n et Zapier.
+- Partenariat : depuis septembre 2026, ABHYNK représente KREANCIA (crédit management, relance et recouvrement des factures) en Hauts-de-France et en Île-de-France, comme représentant régional et apporteur d’affaires.
+- Réseau : Yann Hallosserie est cofondateur de Marguerite Consulting, collectif de consultants indépendants en IT, retail et tech.
+
+### Du comité de direction au terrain : cinq niveaux
+
+1. Stratégie : une note d’arbitrage, où investir et quoi arrêter.
+2. Organisation : rôles, parcours client et délais de reprise.
+3. Opérations : coaching sur le terrain, cellule d’appels, campagnes.
+4. Outils : le CRM et l’IA, sous contrôle humain.
+5. Management : la revue est conduite par le manager du client.
+
+### Trois engagements
+
+- Décider et exécuter : le même interlocuteur défend un arbitrage devant la direction, le traduit en processus et accompagne la première revue d’équipe.
+- Mettre les outils au travail : le CRM rend la prochaine action visible, l’IA prépare une tâche précise, le manager vérifie la qualité et mesure le gain.
+- Changer de modèle : les méthodes de vente suivent la façon dont l’entreprise gagne de l’argent, du référencement en magasin au renouvellement d’un abonnement.
+
+### IA sous contrôle humain : les règles
+
+- L’assistant d’IA signale ce qui manque plutôt que d’inventer. Aucun prix ni comparatif sans source datée de moins de 90 jours.
+- Trois validations humaines obligatoires : après la structuration de l’offre, après la segmentation, avant toute diffusion.
+- Droits appliqués dans la base de données, environnements de test et de production séparés. Pour les données sensibles, l’IA peut fonctionner sur les serveurs du client.
+- Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des données.
+- Un assistant n’est étendu que si le temps net baisse à qualité au moins égale. Aucun gain n’est promis avant le pilote.
+
+### Comment lire les chiffres publiés
+
+Le site range chaque preuve sous l’une de trois étiquettes. Gardez l’étiquette quand vous citez un chiffre.
+
+- « Mission du cabinet » : travail réalisé par ABHYNK pour un client. Les clients de ces missions sont anonymes sur le site.
+- « Expérience de direction de Yann » : résultats obtenus par Yann Hallosserie dans des postes de direction, avant ABHYNK. Ce ne sont pas des résultats de missions du cabinet.
+- « Démonstration sur données fictives » : un exemple construit pour montrer la méthode. Il ne prouve aucun gain.
+
+Missions du cabinet :
+
+- Un réseau de résidences services seniors (client anonyme) : taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été ; rythme de signature multiplié par trois sur les résidences visées ; demandes entrantes rappelées en moins d’une heure en médiane. Limite citée : maintenir le niveau avec le renouvellement de 25 % de l’équipe commerciale.
+- Un réseau de boutiques en distribution télécom (client anonyme) : un outil de pilotage unique, à trois niveaux d’accès, à la place d’un tableur refait chaque mois. Résultat : un management conforté, avec une transparence totale et immédiate sur la performance des équipes.
+- Une équipe de vente en agroalimentaire (mission en cours, client anonyme) : lancement d’une offre où le magasin s’engage sur un volume. Résultat confidentiel.
+
+Expérience de direction de Yann Hallosserie, avant ABHYNK :
+
+- Filiales B2B de Boulanger, direction générale de la division Pro (3 filiales) pour un parcours omnicanal : ventes +20 % pendant 3 ans, avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.
+- Ingram Micro, division valeur : ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, temps des cycles commerciaux réduit de moitié, équipes jusqu’à 134 personnes.
+- RUBIX, direction européenne de catégories : 27 pays et plus de 900 M€ d’achats en 2021-2022 ; marge en hausse de 4,5 points en 18 mois.
+- SIUL UK : création et direction d’une filiale britannique, référencement en grande distribution, 6 M£.
+
+### Yann Hallosserie
+
+Président fondateur d’ABHYNK. Une carrière de dirigeant en direction générale, commerciale, achats et marketing, puis une pratique de conseil outillée par le CRM et l’IA. Executive MBA HEC Paris. Parle français, anglais et espagnol. Parcours : ABHYNK (président fondateur), Gcollect (direction du revenu), TRIXIT (cofondateur et directeur général), RUBIX, filiales B2B de Boulanger (direction générale), Ingram Micro, Imation (3M), DACEM / Kingfisher, SIUL UK, Ville de Lille (cabinet du maire).
+
+## Missions
+
+Trois situations de dirigeant, chacune avec sa mission et sa mesure.
+
+- [Rendre les ventes plus prévisibles](https://www.abhynk.com/missions/ventes-previsibles/): structurer l’équipe commerciale d’une PME. On part de dix affaires récentes (gagnées, perdues ou bloquées), puis on revoit avec l’équipe les étapes de vente, le CRM et la revue d’affaires. Mesure : écart entre la prévision et les ventes réalisées.
+- [Lancer une offre et obtenir des ventes répétées](https://www.abhynk.com/missions/lancer-une-offre/): comparer les canaux, le coût de service et la marge du partenaire, tester sur quelques comptes jusqu’au réachat, puis décider d’étendre, d’adapter ou d’arrêter. Mesure : réachat sur les comptes tests.
+- [Faire gagner du temps avec une IA contrôlée](https://www.abhynk.com/missions/ia-controlee/): partir d’une tâche fréquente, un atelier, puis un pilote avec des critères d’acceptation ; un responsable valide chaque résultat. Mesure : minutes gagnées après validation et part des corrections importantes.
+
+## Preuves, méthode et réseau
+
+- [Cas pratiques](https://www.abhynk.com/cas-pratiques/): chaque cas suit le même fil (situation, décision, travail réalisé, résultat, limites) et porte son étiquette d’origine.
+- [Méthode et outils](https://www.abhynk.com/methode/): une décision déclinée sur cinq niveaux, une démonstration d’assistant d’IA sur données fictives, les garde-fous et le test de sortie.
+- [Yann Hallosserie et le réseau](https://www.abhynk.com/yann-hallosserie/): parcours du fondateur, collectif Marguerite Consulting (Catherine Le Douche, Xavier Bour, Alessandro Federico) et modalités d’intervention.
+- [Marguerite Consulting](https://margueriteconsulting.com/): site du collectif de consultants indépendants dont Yann Hallosserie est cofondateur.
+
+## Solution Poste Clients : partenariat KREANCIA
+
+KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit accordé aux clients, de la facture à l’encaissement. ABHYNK la représente en Hauts-de-France et en Île-de-France, dans le cadre d’un contrat d’apporteur d’affaires.
+
+- [ABHYNK représente KREANCIA](https://www.abhynk.com/kreancia/): solutions pour prévenir et relancer, recouvrer (amiable, judiciaire, international) et gérer le poste client ; audit offert du poste client en 30 minutes.
+- [Simulateur de gain KREANCIA](https://www.abhynk.com/kreancia/simulateur.html): estimation indicative de la trésorerie libérée et du gain annuel.
+- [Site de KREANCIA](https://www.kreancia.com/): l’offre complète du partenaire.
+
+## Articles
+
+- [Actualités](https://www.abhynk.com/actualites/): articles courts tirés du terrain sur la stratégie commerciale des PME, le CRM et l’IA, et nouvelles du cabinet.
+- [Pourquoi partir de dix affaires récentes pour comprendre vos ventes](https://www.abhynk.com/actualites/dix-affaires-recentes/): la méthode, ce qu’on en tire et ses limites, par Yann Hallosserie.
+
+## Contact
+
+Téléphone : 06 08 23 94 74 (+33 6 08 23 94 74).
+
+- [Parler de mon enjeu](https://www.abhynk.com/contact/): formulaire de contact pour accéder à une première séance de diagnostic, offerte.
+- [Prendre rendez-vous avec Yann Hallosserie](https://meetings-eu1.hubspot.com/yhallosserie): échange en visio.
+- [Yann Hallosserie sur LinkedIn](https://www.linkedin.com/in/yann-hallosserie-969baa/): profil professionnel du fondateur.
+
+## Informations légales
+
+ABHYNK, société par actions simplifiée à associé unique au capital de 1 500 euros. Siège : 14 rue Desmazières, 59800 Lille. RCS Lille Métropole 917 832 156. Président : Yann Hallosserie.
+
+- [Confidentialité et mentions légales](https://www.abhynk.com/confidentialite/): éditeur, hébergeur, données personnelles et cookies.
+- [Texte intégral du site](https://www.abhynk.com/llms-full.txt): toutes les pages publiques en un seul fichier Markdown.
