@@ -1,0 +1,92 @@
+<section class="hero hero--page">
+  <div class="conteneur hero__ligne hero__ligne--illustre">
+    {{ILLUSTRATION:11-contact}}
+    <div class="hero__texte">
+      <h1>Parlons de votre enjeu</h1>
+      <p class="chapo">Décrivez votre situation en quelques lignes pour accéder à une première séance de diagnostic, offerte.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--serree">
+  <div class="conteneur contact__ligne">
+    <div class="contact__formulaire">
+      <form id="formulaire-contact" class="formulaire" data-statut="statut-contact">
+        <div class="formulaire__ligne">
+          <label class="champ">Prénom<input type="text" name="prenom" required autocomplete="given-name"></label>
+          <label class="champ">Nom<input type="text" name="nom" required autocomplete="family-name"></label>
+        </div>
+        <div class="formulaire__ligne">
+          <label class="champ">Courriel professionnel<input type="email" name="email" required autocomplete="email"></label>
+          <label class="champ">Entreprise<input type="text" name="entreprise" required autocomplete="organization"></label>
+        </div>
+        <fieldset>
+          <legend>Votre enjeu</legend>
+          <div class="choix">
+            <label><input type="radio" name="enjeu" value="ventes" required>Rendre les ventes plus prévisibles</label>
+            <label><input type="radio" name="enjeu" value="offre">Lancer une offre et obtenir des ventes répétées</label>
+            <label><input type="radio" name="enjeu" value="ia">Faire gagner du temps avec une IA (intelligence artificielle) contrôlée</label>
+            <label><input type="radio" name="enjeu" value="kreancia">Encaisser des factures échues (solutions KREANCIA)</label>
+            <label><input type="radio" name="enjeu" value="autre">Autre situation</label>
+          </div>
+        </fieldset>
+        <label class="champ">
+          <span>Message <span class="aide">(facultatif)</span></span>
+          <textarea name="message" rows="5"></textarea>
+        </label>
+        <div class="piege" aria-hidden="true">
+          <label>Site web<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <p class="info-rgpd">ABHYNK utilise ces informations pour répondre à votre demande et préparer une éventuelle proposition. Elles sont enregistrées dans son logiciel de suivi des clients (HubSpot) et conservées trois ans après votre dernier contact. Vous pouvez y accéder, les faire corriger ou supprimer, et vous opposer à leur utilisation : voir la <a href="/confidentialite/#donnees">politique de confidentialité</a>.</p>
+        <div><button type="submit" class="bouton bouton--principal">Envoyer ma demande</button></div>
+      </form>
+      <div id="statut-contact" class="statut" role="status" aria-live="polite" tabindex="-1"></div>
+      <noscript><p class="statut statut--erreur">Le formulaire a besoin de JavaScript. Appelez le <a href="tel:+33608239474">06 08 23 94 74</a>.</p></noscript>
+    </div>
+
+    <aside class="contact__aside">
+      <div class="carte">
+        <h2 style="font-size: 1.75rem;">Vous préférez un rendez-vous ?</h2>
+        <p class="texte-doux">Choisissez un créneau pour un échange en visio avec Yann.</p>
+        <a class="bouton bouton--secondaire" href="#rendez-vous" style="align-self: flex-start;">Choisir un créneau</a>
+      </div>
+      <div class="carte">
+        <p class="provisoire" style="align-self: flex-start; margin-bottom: 0;">Texte provisoire</p>
+        <h2 style="font-size: 1.75rem;">Ce qui se passe ensuite</h2>
+        <ol class="liste">
+          <li>Yann lit votre demande. <span class="a-completer">[À COMPLÉTER : délai de réponse]</span></li>
+          <li>Il vous propose une première séance de diagnostic, offerte, pour préciser la situation.</li>
+        </ol>
+      </div>
+      <div class="carte">
+        <h2 style="font-size: 1.75rem;">Coordonnées</h2>
+        <p>ABHYNK · Lille et Paris</p>
+        <p>Téléphone : <a href="tel:+33608239474">06 08 23 94 74</a></p>
+        <p>Courriel : <span data-courriel><span class="a-completer">[À COMPLÉTER : courriel public]</span></span></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="rendez-vous" aria-labelledby="titre-rendez-vous">
+  <div class="conteneur" data-agenda="general">
+    <h2 id="titre-rendez-vous">Choisir un créneau avec Yann</h2>
+    <p class="section__intro">Un échange en visio pour décrire votre situation.</p>
+    <div class="agenda"></div>
+    <div class="agenda__sans-accord">
+      <p>L’agenda s’affiche ici si vous acceptez les cookies HubSpot. Vous pouvez aussi l’ouvrir dans un nouvel onglet.</p>
+      <div class="groupe-boutons">
+        <a class="bouton bouton--principal" href="https://meetings-eu1.hubspot.com/yhallosserie" data-lien-rdv="general" target="_blank" rel="noopener">Ouvrir l’agenda de Yann</a>
+        <button type="button" class="bouton bouton--secondaire" data-gerer-cookies hidden data-avec-js>Gérer les cookies</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--gris">
+  <div class="conteneur">
+    <h2>Combien coûte un consultant en stratégie commerciale ?</h2>
+    <p class="chapo">Le prix dépend de la charge estimée : jours de conseil, forfait mensuel ou formation. Il est fixé après le premier échange, une fois le périmètre connu.</p>
+    <p style="margin-top: 12px;"><span class="a-completer">[À COMPLÉTER : repères de prix, quand ils seront fixés]</span></p>
+  </div>
+</section>

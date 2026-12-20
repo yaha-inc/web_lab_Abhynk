@@ -1,0 +1,98 @@
+# Site abhynk.com
+
+Version 2.3 du 20 décembre 2026 (projet, non publié).
+
+Site statique d’ABHYNK, pensé pour un hébergement mutualisé OVH (Apache). Pas de serveur applicatif :
+les demandes de contact partent directement vers un formulaire HubSpot, et la mesure d’audience
+(HubSpot, Google Analytics 4) ne se charge qu’après l’accord du visiteur.
+
+## Pages
+
+| Adresse | Fichier source du texte |
+| --- | --- |
+| `/` | `outils/generateur/pages/accueil.html` |
+| `/missions/ventes-previsibles/` | `outils/generateur/pages/mission-ventes.html` |
+| `/missions/lancer-une-offre/` | `outils/generateur/pages/mission-offre.html` |
+| `/missions/ia-controlee/` | `outils/generateur/pages/mission-ia.html` |
+| `/cas-pratiques/` | `outils/generateur/pages/cas.html` |
+| `/methode/` | `outils/generateur/pages/methode.html` |
+| `/yann-hallosserie/` | `outils/generateur/pages/yann.html` |
+| `/contact/` | `outils/generateur/pages/contact.html` |
+| `/kreancia/` | `outils/generateur/pages/kreancia.html` (non indexée, hors plan du site, tant que KREANCIA n’a pas donné son accord écrit) |
+| `/actualites/` | `outils/generateur/pages/actualites.html` |
+| `/actualites/dix-affaires-recentes/` | `outils/generateur/pages/article.html` |
+| `/confidentialite/` | `outils/generateur/pages/confidentialite.html` |
+| `/404.html` | `outils/generateur/pages/404.html` |
+
+## Modifier une page
+
+Les fichiers `index.html` sont générés : ne les modifiez pas à la main.
+
+1. Modifier le texte dans `outils/generateur/pages/`.
+2. Titres Google, descriptions et données structurées : `outils/generateur/pages.py`.
+   En-tête, pied de page, bandeau de cookies et balises communes : `outils/generateur/build.py`.
+   Illustrations du haut de page (V2.1) : `outils/generateur/illustrations/`, une par page, insérée par `{{ILLUSTRATION:nom}}`. Le texte de la balise `<title>` de chaque fichier décrit l’illustration aux lecteurs d’écran.
+3. Depuis la racine du dépôt : `python3 outils/generateur/build.py` (Python 3, sans dépendance).
+   Le script régénère toutes les pages, `sitemap.xml` et `robots.txt`.
+4. Aperçu local : `python3 -m http.server 8000`, puis http://localhost:8000.
+   Les redirections de `.htaccess` ne fonctionnent qu’avec Apache.
+
+## Réglages : `assets/js/config.js`
+
+| Réglage | Rôle |
+| --- | --- |
+| `hubspotPortalId` | Identifiant du portail HubSpot **d’ABHYNK** (pas celui d’un client). |
+| `hubspotRegion` | `eu1` si le portail est hébergé en Europe (adresse `app-eu1.hubspot.com`), sinon `na1`. |
+| `hubspotContactFormGuid` | Formulaire de contact : champs `firstname`, `lastname`, `email`, `company`, la propriété d’enjeu et `message`. |
+| `hubspotNewsletterFormGuid` | Formulaire d’inscription aux articles : champ `email`. |
+| `hubspotNewsletterSubscriptionId` | Type d’abonnement « Articles », si le portail utilise les options de consentement. |
+| `hubspotEnjeuProperty` | Propriété de contact qui reçoit l’enjeu : `ventes`, `offre`, `ia`, `kreancia`, `autre`. |
+| `meetingUrl` | Agenda HubSpot de la page Contact (échange en visio). |
+| `meetingUrlKreancia` | Agenda HubSpot de la page KREANCIA (audit offert du poste client). |
+| `ga4MeasurementId` | Identifiant Google Analytics 4 (`G-…`), facultatif. |
+| `contactPhone`, `contactEmail` | Coordonnées affichées si l’envoi échoue ; le courriel remplace aussi les emplacements `[À COMPLÉTER : courriel public]`. |
+
+Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’envoie rien et affiche le téléphone.
+
+### Formulaires HubSpot
+
+- Créer les formulaires dans le portail ABHYNK. L’envoi passe par l’interface publique de soumission
+  (`api-eu1.hsforms.com/submissions/v3/integration/submit/…`), sans clé secrète.
+- Désactiver le reCAPTCHA de ces formulaires : il bloque les envois par cette interface.
+  La protection contre les robots repose sur un champ invisible.
+- Si un envoi est refusé, tester un formulaire de type « hérité » (legacy) : certains nouveaux
+  formulaires n’acceptent pas cette interface. À vérifier au premier essai.
+- Créer la propriété de contact de l’enjeu (liste déroulante avec les cinq valeurs ci-dessus).
+
+## Mesure d’audience et consentement
+
+- Bandeau à la première visite : Refuser et Accepter ont le même poids visuel ; Choisir permet de régler HubSpot et GA4 séparément.
+- Le choix est gardé six mois dans le navigateur (`localStorage`, clé `abhynk-consentement`).
+- HubSpot et GA4 ne se chargent qu’après accord ; GA4 limite ses cookies à 13 mois.
+- Le bouton « Gérer les cookies » du pied de page rouvre le bandeau. Un retrait d’accord efface les cookies de mesure.
+- Le jeton de visite HubSpot (`hutk`) n’est joint à une demande de contact que si le visiteur a accepté HubSpot.
+- Les agendas de rendez-vous HubSpot ne s’affichent dans la page qu’avec l’accord HubSpot ; sinon, un bouton les ouvre dans un nouvel onglet.
+- Les agendas sont servis par HubSpot sous meetings-eu1.hubspot.com : abhynk.com et www.abhynk.com pointent vers OVH, le domaine personnalisé des réunions a été retiré dans HubSpot (20/12/2026).
+
+## Hébergement OVH
+
+- Le site est relié au dossier `www` de l’hébergement : c’est dans ce dossier, et non à la racine du FTP, qu’il faut déposer les fichiers.
+- Si `config.js` ou `style.css` change, le numéro `?v=` change dans toutes les pages : renvoyer aussi tous les fichiers `index.html` et `404.html`.
+
+## Avant la mise en ligne
+
+- [ ] Rechercher `[À COMPLÉTER`, `[À VALIDER` et `[À VÉRIFIER` dans `outils/generateur/` et traiter chaque mention.
+- [ ] Retirer le bandeau « Site en préparation » (`outils/generateur/build.py`, fonction `entete`) et les mentions « Texte provisoire ».
+- [ ] Renseigner `assets/js/config.js`, puis tester un envoi réel des deux formulaires.
+- [ ] Obtenir l’accord écrit des clients cités (résidences seniors) et de KREANCIA. Pour publier la page KREANCIA :
+      retirer `robots="noindex"` et `/kreancia/` de `EXCLUES` dans `pages.py`.
+- [ ] Faire relire la page Confidentialité et mentions légales par un juriste.
+- [ ] Choisir l’outil de publication des articles (HubSpot, WordPress…) : le site statique impose de passer par ce dépôt.
+- [ ] Activer HTTPS et l’adresse avec www dans `.htaccess` une fois le certificat en place.
+- [ ] Déposer le contenu dans le dossier `www` de l’hébergement OVH, sans les dossiers `.git` et `outils` (ce dernier est de toute façon bloqué par `.htaccess`).
+- [ ] Déclarer `sitemap.xml` dans Google Search Console.
+
+## Polices et images
+
+Barlow et Barlow Condensed sont servies depuis `assets/fonts/` (licence SIL Open Font License, fichiers `OFL-*.txt`),
+sans appel à Google Fonts. Le logo KREANCIA est un fichier de 200 px : demander une version vectorielle.
