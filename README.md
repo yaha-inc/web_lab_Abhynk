@@ -1,6 +1,6 @@
 # Site abhynk.com
 
-Version 2.3 du 20 décembre 2026 (projet, non publié).
+Version 2.4 du 20 décembre 2026.
 
 Site statique d’ABHYNK, pensé pour un hébergement mutualisé OVH (Apache). Pas de serveur applicatif :
 les demandes de contact partent directement vers un formulaire HubSpot, et la mesure d’audience
@@ -18,7 +18,8 @@ les demandes de contact partent directement vers un formulaire HubSpot, et la me
 | `/methode/` | `outils/generateur/pages/methode.html` |
 | `/yann-hallosserie/` | `outils/generateur/pages/yann.html` |
 | `/contact/` | `outils/generateur/pages/contact.html` |
-| `/kreancia/` | `outils/generateur/pages/kreancia.html` (non indexée, hors plan du site, tant que KREANCIA n’a pas donné son accord écrit) |
+| `/kreancia/` | `outils/generateur/pages/kreancia.html` (indexée depuis la V2.4 : accord de KREANCIA reçu) |
+| `/kreancia/simulateur.html` | Simulateur de gain KREANCIA, édition publique fournie par Yann (fichier autonome, hors générateur ; seuls ses liens ont été repointés vers ce site). Le formulaire de contact reprend le résumé joint par le simulateur (`?message=`). |
 | `/actualites/` | `outils/generateur/pages/actualites.html` |
 | `/actualites/dix-affaires-recentes/` | `outils/generateur/pages/article.html` |
 | `/confidentialite/` | `outils/generateur/pages/confidentialite.html` |
@@ -82,10 +83,9 @@ Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’e
 ## Avant la mise en ligne
 
 - [ ] Rechercher `[À COMPLÉTER`, `[À VALIDER` et `[À VÉRIFIER` dans `outils/generateur/` et traiter chaque mention.
-- [ ] Retirer le bandeau « Site en préparation » (`outils/generateur/build.py`, fonction `entete`) et les mentions « Texte provisoire ».
+- [x] Retirer le bandeau « Site en préparation » et les mentions « Texte provisoire » (V2.4).
 - [ ] Renseigner `assets/js/config.js`, puis tester un envoi réel des deux formulaires.
-- [ ] Obtenir l’accord écrit des clients cités (résidences seniors) et de KREANCIA. Pour publier la page KREANCIA :
-      retirer `robots="noindex"` et `/kreancia/` de `EXCLUES` dans `pages.py`.
+- [x] Accords de principe des clients et marques cités, dont KREANCIA (V2.4) : la page KREANCIA est indexée et dans le plan du site.
 - [ ] Faire relire la page Confidentialité et mentions légales par un juriste.
 - [ ] Choisir l’outil de publication des articles (HubSpot, WordPress…) : le site statique impose de passer par ce dépôt.
 - [ ] Activer HTTPS et l’adresse avec www dans `.htaccess` une fois le certificat en place.
