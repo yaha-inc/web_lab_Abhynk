@@ -178,4 +178,10 @@ Allow: /
 Sitemap: {SITE}/sitemap.xml
 """, encoding="utf-8")
 
+# Texte intégral pour les assistants d'IA (llms.txt est rédigé à la main, à la racine du dépôt).
+import sys
+sys.dont_write_bytecode = True
+import llms
+llms.ecrire_llms_full(SITE, REPO, pages, exclues={"/actualites/", "/confidentialite/"})
+
 print("Pages générées :", len(pages) + 1)
