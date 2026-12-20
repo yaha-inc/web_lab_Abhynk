@@ -75,7 +75,7 @@ pages = []
 # Accueil
 pages.append(page("/", "index.html",
     "Conseil en stratégie commerciale pour PME et ETI | ABHYNK",
-    "ABHYNK aide les dirigeants de PME et d’ETI à choisir où investir pour grandir, puis forme leurs équipes à vendre, livrer et piloter. Lille et Paris.",
+    "Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Lille et Paris.",
     "accueil", frag("accueil.html") + appel(), donnees=[ORG, {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "ABHYNK", "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#abhynk"}}]))
 
 # Missions
@@ -119,7 +119,7 @@ pages.append(page("/yann-hallosserie/", "yann-hallosserie/index.html",
 
 pages.append(page("/contact/", "contact/index.html",
     "Audit commercial PME : parlons de votre enjeu | ABHYNK",
-    "Décrivez votre enjeu commercial en quelques lignes : ventes, nouvelle offre ou IA. Vous recevez une première synthèse de diagnostic, offerte.",
+    "Décrivez votre enjeu commercial en quelques lignes (ventes, nouvelle offre ou IA) pour accéder à une première séance de diagnostic, offerte.",
     "contact", frag("contact.html")))
 
 pages.append(page("/kreancia/", "kreancia/index.html",
@@ -135,7 +135,7 @@ pages.append(page("/actualites/", "actualites/index.html",
     "Actualités : stratégie commerciale, CRM et IA | ABHYNK",
     "Articles courts tirés du terrain sur la stratégie commerciale des PME, le CRM et l’IA sous contrôle humain, et nouvelles du cabinet ABHYNK.",
     "actualites", frag("actualites.html") + appel(titre="Un article vous parle de votre situation ?",
-        texte="Décrivez-la en quelques lignes. Vous recevez une première synthèse de diagnostic, offerte."),
+        texte="Décrivez-la en quelques lignes pour accéder à une première séance de diagnostic, offerte."),
     donnees=[{"@type": "Blog", "@id": SITE + "/actualites/#blog", "name": "Actualités ABHYNK", "url": SITE + "/actualites/",
               "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#abhynk"}}]))
 

@@ -159,6 +159,7 @@ p + p { margin-top: 0.75rem; }
   text-transform: uppercase; color: var(--orange-fonce); margin-bottom: 16px;
 }
 .chapo { font-size: 1.25rem; color: var(--texte-doux); max-width: 720px; margin-top: 24px; }
+.chapo strong { color: var(--encre); }
 .texte-doux { color: var(--texte-doux); }
 .petit { font-size: 0.9375rem; }
 
@@ -279,6 +280,15 @@ p + p { margin-top: 0.75rem; }
 .pied a[aria-current="page"] { color: var(--orange-fonce); }
 .pied .bouton-lien { font: inherit; color: var(--bleu-texte); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .pied .bouton-lien:hover { color: var(--encre); }
+.bouton-linkedin {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 16px;
+  background: #0A66C2; color: #FFFFFF; font-weight: 700; text-decoration: none;
+  padding: 10px 18px; border-radius: 4px;
+}
+.pied a.bouton-linkedin { color: #FFFFFF; }
+.pied a.bouton-linkedin:hover, .pied a.bouton-linkedin:focus-visible { background: #004182; color: #FFFFFF; }
+.icone-linkedin { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.bouton .icone-linkedin { display: inline-block; vertical-align: -3px; margin-right: 8px; }
 
 /* Formulaires */
 .formulaire { display: flex; flex-direction: column; gap: 18px; }
