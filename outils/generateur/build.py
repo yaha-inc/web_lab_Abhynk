@@ -49,8 +49,6 @@ def entete(courant):
     lignes.append(f'        <li><a class="bouton bouton--principal" href="/contact/"{cur}>Parler de mon enjeu</a></li>')
     return f"""<a class="lien-evitement" href="#contenu">Aller au contenu</a>
 <div class="bande-couleurs" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-<!-- Bandeau à retirer avant la mise en ligne, avec les mentions [À COMPLÉTER]. -->
-<div class="bandeau-provisoire" role="note">Site en préparation : textes provisoires tant qu’ils ne sont pas validés</div>
 <header class="entete">
   <div class="entete__ligne">
     <a class="entete__logo" href="/"><img src="/assets/img/logo-abhynk.png" alt="ABHYNK, accueil" width="220" height="240"></a>

@@ -26,7 +26,6 @@ PREREQUIS = """<div class="carte">
     </div>"""
 
 FORMATS = """<div>
-      <p class="provisoire">Texte provisoire</p>
       <h2>Trois façons de travailler ensemble</h2>
       <ul class="liste" style="margin-top: 16px;">
         <li><strong>Conseil.</strong> <span class="texte-doux">Un arbitrage préparé et défendu devant la direction.</span></li>
@@ -128,8 +127,7 @@ pages.append(page("/kreancia/", "kreancia/index.html",
     "kreancia", frag("kreancia.html") + appel(
         titre="Des factures échues à encaisser ?",
         texte="Décrivez votre situation en quelques lignes. ABHYNK regarde avec vous si une solution KREANCIA convient.",
-        href="/contact/?enjeu=kreancia"),
-    robots="noindex"))
+        href="/contact/?enjeu=kreancia")))
 
 pages.append(page("/actualites/", "actualites/index.html",
     "Actualités : stratégie commerciale, CRM et IA | ABHYNK",
@@ -166,8 +164,8 @@ page(None, "404.html", "Page introuvable | ABHYNK",
      "Cette page n’existe pas ou plus. Retrouvez les missions, les cas pratiques et le contact d’ABHYNK.",
      "", frag("404.html"), robots="noindex")
 
-# Plan du site : toutes les pages indexables (sans KREANCIA tant que l'accord écrit manque).
-EXCLUES = {"/kreancia/"}
+# Plan du site : toutes les pages indexables.
+EXCLUES = set()
 aujourdhui = datetime.date.today().isoformat()
 urls = "\n".join(f"  <url><loc>{SITE}{c}</loc><lastmod>{aujourdhui}</lastmod></url>" for c in pages if c not in EXCLUES)
 (REPO / "sitemap.xml").write_text(
