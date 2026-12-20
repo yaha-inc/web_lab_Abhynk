@@ -1,5 +1,7 @@
 # Site abhynk.com
 
+Version 2.3 du 20 décembre 2026 (projet, non publié).
+
 Site statique d’ABHYNK, pensé pour un hébergement mutualisé OVH (Apache). Pas de serveur applicatif :
 les demandes de contact partent directement vers un formulaire HubSpot, et la mesure d’audience
 (HubSpot, Google Analytics 4) ne se charge qu’après l’accord du visiteur.
