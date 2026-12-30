@@ -128,7 +128,7 @@ Tant que le portail ou le formulaire n’est pas renseigné, le formulaire n’e
 - [x] Accords de principe des clients et marques cités, dont KREANCIA (V2.4) : la page KREANCIA est indexée et dans le plan du site.
 - [ ] Faire relire la page Confidentialité et mentions légales par un juriste.
 - [ ] Choisir l’outil de publication des articles (HubSpot, WordPress…) : le site statique impose de passer par ce dépôt.
-- [ ] Activer HTTPS et l’adresse avec www dans `.htaccess` une fois le certificat en place.
+- [x] HTTPS et adresse avec www : activés dans `.htaccess` (V2.5). Certificat de www.abhynk.com vérifié le 30/12/2026.
 - [ ] Déposer le contenu dans le dossier `www` de l’hébergement OVH, sans les dossiers `.git` et `outils` (ce dernier est de toute façon bloqué par `.htaccess`).
 - [ ] Déclarer `sitemap.xml` dans Google Search Console.
 
