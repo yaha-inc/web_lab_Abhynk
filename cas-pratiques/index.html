@@ -21,9 +21,9 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=1909dcab">
+<link rel="stylesheet" href="/assets/css/style.css?v=8419b66f">
 <script src="/assets/js/config.js?v=4b2141a6" defer></script>
-<script src="/assets/js/site.js?v=483911b1" defer></script>
+<script src="/assets/js/site.js?v=b8b35c47" defer></script>
 </head>
 <body>
 <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -34,7 +34,36 @@
     <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">Menu</button>
     <nav id="nav-principale" class="nav-principale" aria-label="Navigation principale">
       <ul>
-        <li><a href="/missions/ventes-previsibles/">Missions</a></li>
+        <li class="nav-missions">
+          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
+          <div id="sous-menu-missions" class="sous-menu">
+          <div class="sous-menu__groupe">
+            <p>Stratégie et ventes</p>
+            <ul>
+              <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+              <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+              <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+              <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>CRM et IA</p>
+            <ul>
+              <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+              <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+              <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>Marchés et trésorerie</p>
+            <ul>
+              <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+              <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+              <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+            </ul>
+          </div>
+          </div>
+        </li>
         <li><a href="/cas-pratiques/" aria-current="page">Cas pratiques</a></li>
         <li><a href="/methode/">Méthode et outils</a></li>
         <li><a href="/yann-hallosserie/">Le réseau</a></li>
@@ -49,10 +78,10 @@
 <main id="contenu">
 <section class="hero hero--page">
   <div class="conteneur hero__ligne hero__ligne--illustre">
-    <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : situation de départ, décision et mise en œuvre, résultats et limites ou adaptation.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 115.0 Q55 139 116 179 C215 139,210 60,330 100 S455 139,544 179 Q600 139 670 115.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 127.8 Q55 147 116 179 C215 147,210 68,330 100 S455 147,544 179 Q600 147 670 127.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 140.6 Q55 155 116 179 C215 155,210 76,330 100 S455 155,544 179 Q600 155 670 140.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 153.4 Q55 163 116 179 C215 163,210 84,330 100 S455 163,544 179 Q600 163 670 153.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 166.2 Q55 171 116 179 C215 171,210 92,330 100 S455 171,544 179 Q600 171 670 166.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 179.0 Q55 179 116 179 C215 179,210 100,330 100 S455 179,544 179 Q600 179 670 179.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 191.8 Q55 187 116 179 C215 187,210 108,330 100 S455 187,544 179 Q600 187 670 191.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 204.6 Q55 195 116 179 C215 195,210 116,330 100 S455 195,544 179 Q600 195 670 204.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 217.4 Q55 203 116 179 C215 203,210 124,330 100 S455 203,544 179 Q600 203 670 217.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 230.2 Q55 211 116 179 C215 211,210 132,330 100 S455 211,544 179 Q600 211 670 230.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 243.0 Q55 219 116 179 C215 219,210 140,330 100 S455 219,544 179 Q600 219 670 243.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 179)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-20 -5a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M6 6L20 20" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="262" font-size="26" font-weight="700" fill="#1F2D33">Situation</text><text x="116" y="289" font-size="22" font-weight="400" fill="#4A6673">de départ</text></g><g transform="translate(330 100)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-17 16V9Q-17 0 -7 0H5Q14 0 14 -9V-18M6 -10L14 -18L22 -10M-7 0Q14 0 14 12V17" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="186" font-size="26" font-weight="700" fill="#1F2D33">Décision</text><text x="330" y="213" font-size="22" font-weight="400" fill="#4A6673">et mise en œuvre</text></g><g transform="translate(544 179)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M-16 17V0M-5 17V-16M6 17V-6M17 17V-21" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="262" font-size="26" font-weight="700" fill="#1F2D33">Résultats</text><text x="544" y="289" font-size="22" font-weight="400" fill="#4A6673">et limites /</text><text x="544" y="316" font-size="22" font-weight="400" fill="#4A6673">adaptation</text></g></g></svg></figure>
+    <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : situation de départ, décision et mise en œuvre, résultats et limites ou adaptation.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 115.0 Q55 139 116 179 C215 139,210 60,330 100 S455 139,544 179 Q600 139 670 115.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 127.8 Q55 147 116 179 C215 147,210 68,330 100 S455 147,544 179 Q600 147 670 127.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 140.6 Q55 155 116 179 C215 155,210 76,330 100 S455 155,544 179 Q600 155 670 140.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 153.4 Q55 163 116 179 C215 163,210 84,330 100 S455 163,544 179 Q600 163 670 153.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 166.2 Q55 171 116 179 C215 171,210 92,330 100 S455 171,544 179 Q600 171 670 166.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 179.0 Q55 179 116 179 C215 179,210 100,330 100 S455 179,544 179 Q600 179 670 179.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 191.8 Q55 187 116 179 C215 187,210 108,330 100 S455 187,544 179 Q600 187 670 191.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 204.6 Q55 195 116 179 C215 195,210 116,330 100 S455 195,544 179 Q600 195 670 204.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 217.4 Q55 203 116 179 C215 203,210 124,330 100 S455 203,544 179 Q600 203 670 217.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 230.2 Q55 211 116 179 C215 211,210 132,330 100 S455 211,544 179 Q600 211 670 230.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 243.0 Q55 219 116 179 C215 219,210 140,330 100 S455 219,544 179 Q600 219 670 243.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 179)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-20 -5a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M6 6L20 20" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="262" font-size="26" font-weight="700" fill="#1F2D33">Situation</text><text x="116" y="289" font-size="22" font-weight="400" fill="#4A6673">de départ</text></g><g transform="translate(330 100)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-17 16V9Q-17 0 -7 0H5Q14 0 14 -9V-18M6 -10L14 -18L22 -10M-7 0Q14 0 14 12V17" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="186" font-size="26" font-weight="700" fill="#1F2D33">Décision</text><text x="330" y="213" font-size="22" font-weight="400" fill="#4A6673">et mise en œuvre</text></g><g transform="translate(544 179)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M-16 17V0M-5 17V-16M6 17V-6M17 17V-21" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="262" font-size="26" font-weight="700" fill="#1F2D33">Résultats</text><text x="544" y="289" font-size="22" font-weight="400" fill="#4A6673">et limites /</text><text x="544" y="316" font-size="22" font-weight="400" fill="#4A6673">adaptation</text></g></g></svg></figure>
     <div class="hero__texte">
       <h1>Cas pratiques</h1>
-      <p class="chapo">Chaque cas suit le même fil : la situation de départ, la décision, le travail réalisé, le résultat et ses limites. Une étiquette dit d’où vient la preuve.</p>
+      <p class="chapo">Chaque cas suit le même fil : la situation de départ, la décision, le travail réalisé, le résultat et ses limites. Une étiquette dit d’où vient la preuve.</p>
       <p style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;">
         <span class="etiquette etiquette--mission">Mission du cabinet</span>
         <span class="etiquette etiquette--yann">Expérience de direction de Yann</span>
@@ -66,20 +95,20 @@
   <div class="conteneur grille grille--2">
     <article class="carte" id="residences-seniors" style="grid-column: 1 / -1;">
       <p style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;"><span class="etiquette etiquette--mission">Mission du cabinet</span> <span class="carte__meta">Ventes plus prévisibles</span></p>
-      <h2 style="font-size: 2rem;">Un réseau de résidences services seniors : améliorer la conversion avant d’acheter plus de visibilité</h2>
+      <h2 style="font-size: 2rem;">Un réseau de résidences services seniors : améliorer la conversion avant d’acheter plus de visibilité</h2>
       <div class="recit">
-        <p><strong>Point de départ.</strong> Les demandes arrivaient en nombre, mais peu se terminaient par une entrée. L’été, environ 9 % des visites aboutissaient à une signature. Le cycle de vente était long, d’environ quatre mois en médiane. Les données commerciales étaient réparties entre plusieurs outils.</p>
+        <p><strong>Point de départ.</strong> Les demandes arrivaient en nombre, mais peu se terminaient par une entrée. L’été, environ 9 % des visites aboutissaient à une signature. Le cycle de vente était long, d’environ quatre mois en médiane. Les données commerciales étaient réparties entre plusieurs outils.</p>
         <p><strong>Décision.</strong> Avant d’engager de nouvelles dépenses publicitaires, comprendre à quelle étape les prospects se perdent entre la demande et la signature, puis corriger ces étapes.</p>
         <p><strong>Travail réalisé.</strong></p>
         <ul class="liste">
-          <li><strong>Diagnostic :</strong> entretiens avec les directeurs et les commerciales de chaque résidence, et comparaison des concurrents sur chaque zone.</li>
-          <li><strong>Structure :</strong> un pipeline unique dans le CRM (logiciel de suivi des clients et des ventes), avec des critères clairs pour passer d’une étape à l’autre, et des rituels de pilotage (revue hebdomadaire du pipeline, points individuels).</li>
-          <li><strong>Accompagnement :</strong> formation des équipes, puis coaching chaque semaine sur le terrain, la conduite des visites et la conclusion.</li>
-          <li><strong>Plan d’accélération</strong> sur les deux résidences en montée en charge : une cellule d’appels, le rappel des demandes entrantes en moins d’une heure, et l’activation des prescripteurs.</li>
+          <li><strong>Diagnostic :</strong> entretiens avec les directeurs et les commerciales de chaque résidence, et comparaison des concurrents sur chaque zone.</li>
+          <li><strong>Structure :</strong> un pipeline unique dans le CRM (logiciel de suivi des clients et des ventes), avec des critères clairs pour passer d’une étape à l’autre, et des rituels de pilotage (revue hebdomadaire du pipeline, points individuels).</li>
+          <li><strong>Accompagnement :</strong> formation des équipes, puis coaching chaque semaine sur le terrain, la conduite des visites et la conclusion.</li>
+          <li><strong>Plan d’accélération</strong> sur les deux résidences en montée en charge : une cellule d’appels, le rappel des demandes entrantes en moins d’une heure, et l’activation des prescripteurs.</li>
         </ul>
         <p><strong>Résultat.</strong></p>
         <ul class="liste">
-          <li>Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été et 9 à 11 % chez les concurrents observés.</li>
+          <li>Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été et 9 à 11 % chez les concurrents observés.</li>
           <li>Rythme de signature multiplié par trois sur les résidences visées.</li>
           <li>Demandes entrantes rappelées en moins d’une heure en médiane.</li>
           <li>Objectifs atteints ou un peu dépassés dans les deux autres résidences.</li>
@@ -87,11 +116,12 @@
         <p><strong>Limites.</strong></p>
         <ul class="liste">
           <li>Garder le focus d’une équipe qui gère simultanément de multiples échéances de transformation.</li>
-          <li>Maintenir le niveau de performance avec le renouvellement de 25 % de l’équipe commerciale.</li>
+          <li>Maintenir le niveau de performance avec le renouvellement de 25 % de l’équipe commerciale.</li>
           <li>Fédérer et actionner un réseau de partenaires sur le projet du bien vieillir.</li>
           <li>Ancrer au cœur du métier les gestes de reporting.</li>
         </ul>
       </div>
+      <a class="carte__lien" href="/performance-commerciale/">Notre conseil en performance commerciale</a>
     </article>
     <article class="carte" id="distribution-telecom">
       <p style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;"><span class="etiquette etiquette--mission">Mission du cabinet</span> <span class="carte__meta">Outils de pilotage</span></p>
@@ -102,6 +132,7 @@
         <p><strong>Travail réalisé.</strong> Cahier des charges, outil de pilotage sécurisé à trois niveaux d’accès, historique des indicateurs, règles de calcul des primes, projet conduit par étapes.</p>
         <p><strong>Résultat.</strong> Un management conforté, avec une transparence totale et immédiate sur la performance des équipes.</p>
       </div>
+      <a class="carte__lien" href="/conseil-revops/">Notre conseil RevOps et pilotage</a>
     </article>
     <article class="carte" id="agroalimentaire">
       <p style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;"><span class="etiquette etiquette--mission">Mission du cabinet, en cours</span> <span class="carte__meta">Lancer une offre</span></p>
@@ -109,9 +140,10 @@
       <div class="recit">
         <p><strong>Point de départ.</strong> Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d’écoulement. Le commercial doit convaincre la direction du magasin et le chef de rayon.</p>
         <p><strong>Travail réalisé.</strong> Entretiens préalables, parcours de vente jusqu’au premier réassort, séminaire de vente en janvier 2027.</p>
-        <p><strong>Mesure suivie.</strong> Part des magasins qui repassent commande dans les 30 jours suivant la livraison.</p>
+        <p><strong>Mesure suivie.</strong> Part des magasins qui repassent commande dans les 30 jours suivant la livraison.</p>
         <p><strong>Résultat.</strong> Confidentiel.</p>
       </div>
+      <a class="carte__lien" href="/go-to-market/">Notre conseil go-to-market</a>
     </article>
     <article class="carte" id="assistant-ia">
       <p style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;"><span class="etiquette etiquette--demo">Démonstration sur données fictives</span> <span class="carte__meta">IA contrôlée</span></p>
@@ -130,13 +162,13 @@
 <section class="section">
   <div class="conteneur">
     <span class="etiquette etiquette--yann">Expérience de direction de Yann</span>
-    <h2 style="margin-top: 14px;">Avant ABHYNK : des résultats de direction</h2>
+    <h2 style="margin-top: 14px;">Avant ABHYNK : des résultats de direction</h2>
     <p class="section__intro">Ces chiffres viennent de postes de direction occupés par Yann. Ce ne sont pas des résultats de missions du cabinet.</p>
     <div class="grille grille--2" style="margin-top: 28px;">
-      <div class="carte carte--trait-gris"><h3>Filiales B2B de Boulanger, direction générale</h3><p class="texte-doux">Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.</p></div>
-      <div class="carte carte--trait-bleu"><h3>Ingram Micro, division valeur</h3><p class="texte-doux">Ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, temps des cycles commerciaux réduit de moitié.</p></div>
+      <div class="carte carte--trait-gris"><h3>Filiales B2B de Boulanger, direction générale</h3><p class="texte-doux">Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.</p></div>
+      <div class="carte carte--trait-bleu"><h3>Ingram Micro, division valeur</h3><p class="texte-doux">Ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, temps des cycles commerciaux réduit de moitié.</p></div>
       <div class="carte carte--trait-vert"><h3>RUBIX, direction européenne de catégories</h3><p class="texte-doux">Marge en hausse de 4,5 points en 18 mois.</p></div>
-      <div class="carte carte--trait-orange"><h3>SIUL UK, création d’une filiale</h3><p class="texte-doux">Filiale britannique créée et dirigée, référencement en grande distribution, 6 M£.</p></div>
+      <div class="carte carte--trait-orange"><h3>SIUL UK, création d’une filiale</h3><p class="texte-doux">Filiale britannique créée et dirigée, référencement en grande distribution, 6 M£.</p></div>
     </div>
   </div>
 </section>
@@ -163,6 +195,21 @@
         <p>Yann Hallosserie est aussi cofondateur de Marguerite Consulting, collectif de consultants en IT, retail et tech.</p>
       </div>
     </div>
+    <nav class="pied__expertises" aria-label="Expertises">
+      <p>Expertises</p>
+      <ul>
+        <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+        <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+        <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+        <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+        <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+        <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+        <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+        <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+        <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+        <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+      </ul>
+    </nav>
     <nav aria-label="Liens utiles">
       <ul>
         <li><a href="/contact/">Contact</a></li>

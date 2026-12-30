@@ -21,9 +21,9 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=1909dcab">
+<link rel="stylesheet" href="/assets/css/style.css?v=8419b66f">
 <script src="/assets/js/config.js?v=4b2141a6" defer></script>
-<script src="/assets/js/site.js?v=483911b1" defer></script>
+<script src="/assets/js/site.js?v=b8b35c47" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -74,7 +74,36 @@
     <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">Menu</button>
     <nav id="nav-principale" class="nav-principale" aria-label="Navigation principale">
       <ul>
-        <li><a href="/missions/ventes-previsibles/">Missions</a></li>
+        <li class="nav-missions">
+          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
+          <div id="sous-menu-missions" class="sous-menu">
+          <div class="sous-menu__groupe">
+            <p>Stratégie et ventes</p>
+            <ul>
+              <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+              <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+              <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+              <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>CRM et IA</p>
+            <ul>
+              <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+              <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+              <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>Marchés et trésorerie</p>
+            <ul>
+              <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+              <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+              <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+            </ul>
+          </div>
+          </div>
+        </li>
         <li><a href="/cas-pratiques/">Cas pratiques</a></li>
         <li><a href="/methode/">Méthode et outils</a></li>
         <li><a href="/yann-hallosserie/" aria-current="page">Le réseau</a></li>
@@ -89,7 +118,7 @@
 <main id="contenu">
 <section class="hero hero--page">
   <div class="conteneur hero__ligne hero__ligne--illustre">
-    <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : ABHYNK à la direction, un réseau de ressources spécialistes, l’intervention d’une équipe projet.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 133.0 Q55 157 116 197 C215 157,210 46,330 86 S455 157,544 197 Q600 157 670 133.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 145.8 Q55 165 116 197 C215 165,210 54,330 86 S455 165,544 197 Q600 165 670 145.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 158.6 Q55 173 116 197 C215 173,210 62,330 86 S455 173,544 197 Q600 173 670 158.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 171.4 Q55 181 116 197 C215 181,210 70,330 86 S455 181,544 197 Q600 181 670 171.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 184.2 Q55 189 116 197 C215 189,210 78,330 86 S455 189,544 197 Q600 189 670 184.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 197.0 Q55 197 116 197 C215 197,210 86,330 86 S455 197,544 197 Q600 197 670 197.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 209.8 Q55 205 116 197 C215 205,210 94,330 86 S455 205,544 197 Q600 205 670 209.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 222.6 Q55 213 116 197 C215 213,210 102,330 86 S455 213,544 197 Q600 213 670 222.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 235.4 Q55 221 116 197 C215 221,210 110,330 86 S455 221,544 197 Q600 221 670 235.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 248.2 Q55 229 116 197 C215 229,210 118,330 86 S455 229,544 197 Q600 229 670 248.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 261.0 Q55 237 116 197 C215 237,210 126,330 86 S455 237,544 197 Q600 237 670 261.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 197)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-19 18C-19 -3 19 -3 19 18M-9 -11a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="280" font-size="26" font-weight="700" fill="#1F2D33">ABHYNK</text><text x="116" y="307" font-size="22" font-weight="400" fill="#4A6673">direction</text></g><g transform="translate(330 86)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-13 18C-13 0 13 0 13 18M-7 -8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-15 -13a6 6 0 0 0 0 12M15 -13a6 6 0 0 1 0 12M-24 13Q-24 4 -16 4M24 13Q24 4 16 4" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="172" font-size="26" font-weight="700" fill="#1F2D33">Réseau</text><text x="330" y="199" font-size="22" font-weight="400" fill="#4A6673">de ressources</text><text x="330" y="226" font-size="22" font-weight="400" fill="#4A6673">spécialistes</text></g><g transform="translate(544 197)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M-22 16H-8V3H6V-10H21M-17 -5L-2 -20M-14 -20H-2V-8" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="280" font-size="23" font-weight="700" fill="#1F2D33">Intervention /</text><text x="544" y="307" font-size="22" font-weight="400" fill="#4A6673">Équipe projet</text></g></g></svg></figure>
+    <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : ABHYNK à la direction, un réseau de ressources spécialistes, l’intervention d’une équipe projet.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 133.0 Q55 157 116 197 C215 157,210 46,330 86 S455 157,544 197 Q600 157 670 133.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 145.8 Q55 165 116 197 C215 165,210 54,330 86 S455 165,544 197 Q600 165 670 145.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 158.6 Q55 173 116 197 C215 173,210 62,330 86 S455 173,544 197 Q600 173 670 158.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 171.4 Q55 181 116 197 C215 181,210 70,330 86 S455 181,544 197 Q600 181 670 171.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 184.2 Q55 189 116 197 C215 189,210 78,330 86 S455 189,544 197 Q600 189 670 184.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 197.0 Q55 197 116 197 C215 197,210 86,330 86 S455 197,544 197 Q600 197 670 197.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 209.8 Q55 205 116 197 C215 205,210 94,330 86 S455 205,544 197 Q600 205 670 209.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 222.6 Q55 213 116 197 C215 213,210 102,330 86 S455 213,544 197 Q600 213 670 222.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 235.4 Q55 221 116 197 C215 221,210 110,330 86 S455 221,544 197 Q600 221 670 235.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 248.2 Q55 229 116 197 C215 229,210 118,330 86 S455 229,544 197 Q600 229 670 248.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 261.0 Q55 237 116 197 C215 237,210 126,330 86 S455 237,544 197 Q600 237 670 261.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 197)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-19 18C-19 -3 19 -3 19 18M-9 -11a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="280" font-size="26" font-weight="700" fill="#1F2D33">ABHYNK</text><text x="116" y="307" font-size="22" font-weight="400" fill="#4A6673">direction</text></g><g transform="translate(330 86)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-13 18C-13 0 13 0 13 18M-7 -8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-15 -13a6 6 0 0 0 0 12M15 -13a6 6 0 0 1 0 12M-24 13Q-24 4 -16 4M24 13Q24 4 16 4" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="172" font-size="26" font-weight="700" fill="#1F2D33">Réseau</text><text x="330" y="199" font-size="22" font-weight="400" fill="#4A6673">de ressources</text><text x="330" y="226" font-size="22" font-weight="400" fill="#4A6673">spécialistes</text></g><g transform="translate(544 197)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M-22 16H-8V3H6V-10H21M-17 -5L-2 -20M-14 -20H-2V-8" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="280" font-size="23" font-weight="700" fill="#1F2D33">Intervention /</text><text x="544" y="307" font-size="22" font-weight="400" fill="#4A6673">Équipe projet</text></g></g></svg></figure>
     <div class="hero__texte">
       <div class="hero__identite">
         <img class="portrait portrait--rond" src="/assets/img/yann-hallosserie.jpg" alt="Portrait de Yann Hallosserie" width="800" height="1200">
@@ -118,22 +147,22 @@
       <article class="carte carte--trait-gris">
         <p class="carte__meta">Direction générale</p>
         <h3>Filiales B2B de Boulanger, du commerce de détail aux entreprises</h3>
-        <p class="texte-doux">Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.</p>
+        <p class="texte-doux">Directeur général de la division Pro (3 filiales) pour un parcours omnicanal. Ventes +20 % pendant 3 ans avec un EBE (excédent brut d’exploitation) en hausse de plus de 30 %.</p>
       </article>
       <article class="carte carte--trait-bleu">
         <p class="carte__meta" style="color: var(--bleu-texte);">Vente complexe</p>
         <h3>Ingram Micro, division valeur</h3>
-        <p class="texte-doux">Ventes de 170 à 250 M€ en 24 mois. Marge en hausse de 23 %. Temps des cycles commerciaux réduit de moitié. Équipes jusqu’à 134 personnes.</p>
+        <p class="texte-doux">Ventes de 170 à 250 M€ en 24 mois. Marge en hausse de 23 %. Temps des cycles commerciaux réduit de moitié. Équipes jusqu’à 134 personnes.</p>
       </article>
       <article class="carte carte--trait-vert">
         <p class="carte__meta" style="color: var(--vert-texte);">Achats et catégories</p>
         <h3>RUBIX, direction européenne</h3>
-        <p class="texte-doux">27 pays et plus de 900 M€ d’achats en 2021-2022. Marge en hausse de 4,5 points en 18 mois.</p>
+        <p class="texte-doux">27 pays et plus de 900 M€ d’achats en 2021-2022. Marge en hausse de 4,5 points en 18 mois.</p>
       </article>
       <article class="carte carte--trait-orange">
         <p class="carte__meta" style="color: var(--orange-texte);">Ouverture d’un pays</p>
         <h3>SIUL UK, filiale britannique</h3>
-        <p class="texte-doux">Création et direction de la filiale, référencement en grande distribution, 6 M£.</p>
+        <p class="texte-doux">Création et direction de la filiale, référencement en grande distribution, 6 M£.</p>
       </article>
     </div>
     <h3 style="margin-top: 36px; font-size: 1.375rem;">Parcours</h3>
@@ -168,7 +197,8 @@
       <p><strong>Conseil.</strong> <span class="texte-doux">Un arbitrage préparé et défendu devant la direction.</span></p>
       <p><strong>Conduite de projet.</strong> <span class="texte-doux">La coordination des métiers et des outils.</span></p>
       <p><strong>Direction de transition.</strong> <span class="texte-doux">La responsabilité d’un périmètre défini, avec une délégation écrite.</span></p>
-      <p class="petit texte-doux" style="margin-top: 8px;">Dans les trois cas, le mandat précise les décisions déléguées, les moyens et les conditions du passage de relais.</p>
+      <p><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a> <span class="texte-doux">: quelques jours par mois, pour une PME.</span></p>
+      <p class="petit texte-doux" style="margin-top: 8px;">Dans tous les cas, le mandat précise les décisions déléguées, les moyens et les conditions du passage de relais.</p>
     </div>
   </div>
 </section>
@@ -222,6 +252,21 @@
         <p>Yann Hallosserie est aussi cofondateur de Marguerite Consulting, collectif de consultants en IT, retail et tech.</p>
       </div>
     </div>
+    <nav class="pied__expertises" aria-label="Expertises">
+      <p>Expertises</p>
+      <ul>
+        <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+        <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+        <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+        <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+        <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+        <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+        <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+        <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+        <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+        <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+      </ul>
+    </nav>
     <nav aria-label="Liens utiles">
       <ul>
         <li><a href="/contact/">Contact</a></li>

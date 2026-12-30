@@ -21,9 +21,9 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=1909dcab">
+<link rel="stylesheet" href="/assets/css/style.css?v=8419b66f">
 <script src="/assets/js/config.js?v=4b2141a6" defer></script>
-<script src="/assets/js/site.js?v=483911b1" defer></script>
+<script src="/assets/js/site.js?v=b8b35c47" defer></script>
 </head>
 <body>
 <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -34,7 +34,36 @@
     <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">Menu</button>
     <nav id="nav-principale" class="nav-principale" aria-label="Navigation principale">
       <ul>
-        <li><a href="/missions/ventes-previsibles/">Missions</a></li>
+        <li class="nav-missions">
+          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
+          <div id="sous-menu-missions" class="sous-menu">
+          <div class="sous-menu__groupe">
+            <p>Stratégie et ventes</p>
+            <ul>
+              <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+              <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+              <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+              <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>CRM et IA</p>
+            <ul>
+              <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+              <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+              <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>Marchés et trésorerie</p>
+            <ul>
+              <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+              <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+              <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+            </ul>
+          </div>
+          </div>
+        </li>
         <li><a href="/cas-pratiques/">Cas pratiques</a></li>
         <li><a href="/methode/">Méthode et outils</a></li>
         <li><a href="/yann-hallosserie/">Le réseau</a></li>
@@ -50,7 +79,7 @@
 <section class="hero hero--page">
   <div class="conteneur hero__ligne hero__ligne--illustre">
     <div class="hero__gauche">
-      <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : prévenir les retards, relancer avec tact, recouvrer les créances.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 105.0 Q55 129 116 169 C215 129,210 59,330 99 S455 129,544 169 Q600 129 670 105.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 117.8 Q55 137 116 169 C215 137,210 67,330 99 S455 137,544 169 Q600 137 670 117.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 130.6 Q55 145 116 169 C215 145,210 75,330 99 S455 145,544 169 Q600 145 670 130.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 143.4 Q55 153 116 169 C215 153,210 83,330 99 S455 153,544 169 Q600 153 670 143.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 156.2 Q55 161 116 169 C215 161,210 91,330 99 S455 161,544 169 Q600 161 670 156.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 169.0 Q55 169 116 169 C215 169,210 99,330 99 S455 169,544 169 Q600 169 670 169.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 181.8 Q55 177 116 169 C215 177,210 107,330 99 S455 177,544 169 Q600 177 670 181.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 194.6 Q55 185 116 169 C215 185,210 115,330 99 S455 185,544 169 Q600 185 670 194.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 207.4 Q55 193 116 169 C215 193,210 123,330 99 S455 193,544 169 Q600 193 670 207.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 220.2 Q55 201 116 169 C215 201,210 131,330 99 S455 201,544 169 Q600 201 670 220.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 233.0 Q55 209 116 169 C215 209,210 139,330 99 S455 209,544 169 Q600 209 670 233.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 169)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-19 0a19 19 0 1 0 38 0a19 19 0 1 0 -38 0M0 -11V1L9 6" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="252" font-size="26" font-weight="700" fill="#1F2D33">Prévenir</text><text x="116" y="279" font-size="22" font-weight="400" fill="#4A6673">les retards</text></g><g transform="translate(330 99)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-20 -16H20V10H-4L-15 19V10H-20ZM-10 -5H10M-10 2H1" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="185" font-size="26" font-weight="700" fill="#1F2D33">Relancer</text><text x="330" y="212" font-size="22" font-weight="400" fill="#4A6673">avec tact</text></g><g transform="translate(544 169)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M14 -14C-10 -35 -26 22 3 19Q10 19 15 14M-19 -5H6M-19 5H6" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="252" font-size="26" font-weight="700" fill="#1F2D33">Recouvrer</text><text x="544" y="279" font-size="22" font-weight="400" fill="#4A6673">les créances</text></g></g></svg></figure>
+      <figure class="hero__illustration"><svg viewBox="0 0 660 350" width="660" height="350" role="img" focusable="false"><title>Trois temps : prévenir les retards, relancer avec tact, recouvrer les créances.</title><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 105.0 Q55 129 116 169 C215 129,210 59,330 99 S455 129,544 169 Q600 129 670 105.0" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 117.8 Q55 137 116 169 C215 137,210 67,330 99 S455 137,544 169 Q600 137 670 117.8" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 130.6 Q55 145 116 169 C215 145,210 75,330 99 S455 145,544 169 Q600 145 670 130.6" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 143.4 Q55 153 116 169 C215 153,210 83,330 99 S455 153,544 169 Q600 153 670 143.4" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 156.2 Q55 161 116 169 C215 161,210 91,330 99 S455 161,544 169 Q600 161 670 156.2" stroke="#E94E0E" stroke-width="1.5" opacity="0.54"/><path d="M-5 169.0 Q55 169 116 169 C215 169,210 99,330 99 S455 169,544 169 Q600 169 670 169.0" stroke="#4A6673" stroke-width="2.8" opacity="0.95"/><path d="M-5 181.8 Q55 177 116 169 C215 177,210 107,330 99 S455 177,544 169 Q600 177 670 181.8" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 194.6 Q55 185 116 169 C215 185,210 115,330 99 S455 185,544 169 Q600 185 670 194.6" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 207.4 Q55 193 116 169 C215 193,210 123,330 99 S455 193,544 169 Q600 193 670 207.4" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 220.2 Q55 201 116 169 C215 201,210 131,330 99 S455 201,544 169 Q600 201 670 220.2" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><path d="M-5 233.0 Q55 209 116 169 C215 209,210 139,330 99 S455 209,544 169 Q600 209 670 233.0" stroke="#009CD9" stroke-width="1.5" opacity="0.54"/><g transform="translate(116 169)"><circle r="57" fill="#E94E0E" fill-opacity=".09"/><circle r="44" stroke="#E94E0E" stroke-width="2" fill="white"/><path d="M-19 0a19 19 0 1 0 38 0a19 19 0 1 0 -38 0M0 -11V1L9 6" stroke="#E94E0E" stroke-width="3.8"/><circle r="5" cx="44" fill="#E94E0E"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="116" y="252" font-size="26" font-weight="700" fill="#1F2D33">Prévenir</text><text x="116" y="279" font-size="22" font-weight="400" fill="#4A6673">les retards</text></g><g transform="translate(330 99)"><circle r="57" fill="#009CD9" fill-opacity=".09"/><circle r="44" stroke="#009CD9" stroke-width="2" fill="white"/><path d="M-20 -16H20V10H-4L-15 19V10H-20ZM-10 -5H10M-10 2H1" stroke="#009CD9" stroke-width="3.8"/><circle r="5" cx="44" fill="#009CD9"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="330" y="185" font-size="26" font-weight="700" fill="#1F2D33">Relancer</text><text x="330" y="212" font-size="22" font-weight="400" fill="#4A6673">avec tact</text></g><g transform="translate(544 169)"><circle r="57" fill="#01A75D" fill-opacity=".09"/><circle r="44" stroke="#01A75D" stroke-width="2" fill="white"/><path d="M14 -14C-10 -35 -26 22 3 19Q10 19 15 14M-19 -5H6M-19 5H6" stroke="#01A75D" stroke-width="3.8"/><circle r="5" cx="44" fill="#01A75D"/></g><g font-family="Barlow,Arial,sans-serif" text-anchor="middle"><text x="544" y="252" font-size="26" font-weight="700" fill="#1F2D33">Recouvrer</text><text x="544" y="279" font-size="22" font-weight="400" fill="#4A6673">les créances</text></g></g></svg></figure>
       <div class="carte logos-partenaires logos-partenaires--ligne">
         <img class="logo-abhynk" src="/assets/img/logo-abhynk.png" alt="ABHYNK" width="220" height="240">
         <span>représente</span>
@@ -63,7 +92,7 @@
       <p class="surtitre">Partenariat · Hauts-de-France et Île-de-France</p>
       <h1>ABHYNK représente KREANCIA en Hauts-de-France et en Île-de-France</h1>
       <p class="chapo" style="color: var(--encre); font-weight: 600; font-size: 1.5rem; line-height: 1.35;">Encaisser vos factures échues tout en préservant la relation commerciale.</p>
-      <p class="texte-doux" style="margin-top: 16px; font-size: 1.125rem; max-width: 680px;">KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit que vous accordez à vos clients, de la facture à l’encaissement. Elle accompagne les entreprises, de la TPE (très petite entreprise) à l’ETI (entreprise de taille intermédiaire), dans la sécurisation de leur poste client : l’ensemble des factures que vos clients vous doivent.</p>
+      <p class="texte-doux" style="margin-top: 16px; font-size: 1.125rem; max-width: 680px;">KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit que vous accordez à vos clients, de la facture à l’encaissement. Elle accompagne les entreprises, de la TPE (très petite entreprise) à l’ETI (entreprise de taille intermédiaire), dans la sécurisation de leur poste client : l’ensemble des factures que vos clients vous doivent. Pour comprendre les délais et les leviers, lisez notre page sur l’<a href="/optimisation-poste-client/">optimisation du poste client</a>.</p>
       <div class="groupe-boutons">
         <a class="bouton bouton--principal" href="#rendez-vous">Réserver l’audit offert</a>
         <a class="bouton bouton--secondaire" href="#solutions">Voir les solutions KREANCIA</a>
@@ -80,7 +109,7 @@
       <p class="carte">Vous hésitez à relancer un bon client, de peur d’abîmer la relation.</p>
       <p class="carte">Un client ne répond plus et il faut passer à une étape plus ferme, en France ou à l’étranger.</p>
     </div>
-    <p class="petit texte-doux" style="margin-top: 20px;">Secteurs suivis en priorité par ABHYNK : distribution, santé, services de santé au travail. <span class="a-completer">[À VALIDER : afficher ou non ces secteurs]</span></p>
+    <p class="petit texte-doux" style="margin-top: 20px;">Secteurs suivis en priorité par ABHYNK : distribution, santé, services de santé au travail. <span class="a-completer">[À VALIDER : afficher ou non ces secteurs]</span></p>
   </div>
 </section>
 
@@ -104,7 +133,7 @@
           <li><strong>Recouvrement amiable.</strong> <span class="texte-doux">Une équipe spécialisée prend le relais de vos relances.</span></li>
           <li><strong>Recouvrement judiciaire.</strong> <span class="texte-doux">La procédure est engagée avec le réseau national d’huissiers de justice de KREANCIA.</span></li>
           <li><strong>Recouvrement international.</strong> <span class="texte-doux">Un réseau de spécialistes du recouvrement dans le monde.</span></li>
-          <li><strong>Enquêtes civiles.</strong> <span class="texte-doux">Retrouvez un débiteur introuvable et évaluez sa solvabilité. Avec son partenaire ERSI, KREANCIA vérifie l’état civil, localise le débiteur, retrouve ses coordonnées et étudie sa solvabilité : employeur, banque, biens immobiliers. Ces enquêtes sont faites avant toute procédure judiciaire, pour éviter des frais inutiles si le débiteur n’est pas solvable.</span></li>
+          <li><strong>Enquêtes civiles.</strong> <span class="texte-doux">Retrouvez un débiteur introuvable et évaluez sa solvabilité. Avec son partenaire ERSI, KREANCIA vérifie l’état civil, localise le débiteur, retrouve ses coordonnées et étudie sa solvabilité : employeur, banque, biens immobiliers. Ces enquêtes sont faites avant toute procédure judiciaire, pour éviter des frais inutiles si le débiteur n’est pas solvable.</span></li>
           <li><strong>Payklik.</strong> <span class="texte-doux">Des forfaits de recouvrement.</span></li>
         </ul>
       </div>
@@ -134,13 +163,12 @@
       <div class="carte carte--sombre">
         <h3>En toute transparence</h3>
         <p>ABHYNK représente KREANCIA en Hauts-de-France et en Île-de-France dans le cadre d’un contrat d’apporteur d’affaires. Vous contractez avec KREANCIA.</p>
-        <p><span class="a-completer">[À VALIDER : qui signe le contrat, et mention de la rémunération d’ABHYNK]</span></p>
       </div>
       <article class="carte">
         <span class="etiquette etiquette--yann">Expérience de direction de Yann</span>
         <h3>La gestion du poste client au cœur du parcours de Yann Hallosserie</h3>
         <p class="texte-doux">Fort de plus de 20 ans d’expérience dans la direction d’entreprises et le développement commercial B2B (entre entreprises), Yann Hallosserie a développé une expertise transversale de la gestion du poste client. Cofondateur de TRIXIT, solution de paiement fractionné B2B, puis directeur des revenus de transition chez Gcollect, acteur du recouvrement digital, il accompagne également le développement stratégique de KREANCIA.</p>
-        <p class="texte-doux">Son approche conjugue performance commerciale, maîtrise du risque client, digitalisation des processus et optimisation de la trésorerie, avec une conviction forte :</p>
+        <p class="texte-doux">Son approche conjugue performance commerciale, maîtrise du risque client, digitalisation des processus et optimisation de la trésorerie, avec une conviction forte :</p>
         <p><strong>Une vente n’est véritablement réussie que lorsqu’elle est encaissée, tout en préservant la relation client.</strong></p>
       </article>
     </div>
@@ -167,16 +195,16 @@
     <h2>Questions fréquentes</h2>
     <div class="faq">
       <details>
-        <summary>Combien coûtent les solutions KREANCIA ?</summary>
-        <p><span class="a-completer">[À COMPLÉTER : tarifs ou mode de tarification, fournis par KREANCIA]</span></p>
+        <summary>Combien coûtent les solutions KREANCIA ?</summary>
+        <p><span class="a-completer">[À COMPLÉTER : tarifs ou mode de tarification, fournis par KREANCIA]</span></p>
       </details>
       <details>
-        <summary>Passer par ABHYNK change-t-il le prix ?</summary>
-        <p><span class="a-completer">[À VALIDER : réponse de KREANCIA et de Yann]</span></p>
+        <summary>Passer par ABHYNK change-t-il le prix ?</summary>
+        <p><span class="a-completer">[À VALIDER : réponse de KREANCIA et de Yann]</span></p>
       </details>
       <details>
-        <summary>Mon entreprise n’est ni en Hauts-de-France ni en Île-de-France. Que faire ?</summary>
-        <p>KREANCIA a des agences en Bretagne, dans le Grand Est, le Sud-Est et le Sud-Ouest. <span class="a-completer">[À VALIDER : orienter vers l’agence KREANCIA concernée]</span></p>
+        <summary>Mon entreprise n’est ni en Hauts-de-France ni en Île-de-France. Que faire ?</summary>
+        <p>KREANCIA a des agences en Bretagne, dans le Grand Est, le Sud-Est et le Sud-Ouest. <span class="a-completer">[À VALIDER : orienter vers l’agence KREANCIA concernée]</span></p>
       </details>
     </div>
   </div>
@@ -185,7 +213,7 @@
 <section class="appel">
   <div class="conteneur appel__ligne">
     <div class="appel__texte">
-      <h2>Des factures échues à encaisser ?</h2>
+      <h2>Des factures échues à encaisser ?</h2>
       <p>Décrivez votre situation en quelques lignes. ABHYNK regarde avec vous si une solution KREANCIA convient.</p>
     </div>
     <a class="bouton bouton--principal" href="/contact/?enjeu=kreancia">Parler de mon enjeu</a>
@@ -204,6 +232,21 @@
         <p>Yann Hallosserie est aussi cofondateur de Marguerite Consulting, collectif de consultants en IT, retail et tech.</p>
       </div>
     </div>
+    <nav class="pied__expertises" aria-label="Expertises">
+      <p>Expertises</p>
+      <ul>
+        <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+        <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+        <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+        <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+        <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+        <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+        <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+        <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+        <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+        <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+      </ul>
+    </nav>
     <nav aria-label="Liens utiles">
       <ul>
         <li><a href="/contact/">Contact</a></li>

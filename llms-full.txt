@@ -1,19 +1,19 @@
 # ABHYNK : texte intégral du site
 
-> ABHYNK est un cabinet de conseil en stratégie commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
+> ABHYNK est un cabinet de conseil en stratégie et performance commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
 
-Accroche du site : « Votre stratégie commerciale doit se voir dans le travail de vos équipes. »
+Accroche du site : « Accélérez votre croissance. Structurez vos ventes. Faites de l’IA un levier de performance. » Principe de travail : la stratégie commerciale doit se voir dans le travail des équipes.
 
 Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Le cabinet conjugue vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
 
-Site en français. Fichier mis à jour le 20 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
+Site en français. Fichier mis à jour le 30 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
 
 ### L’essentiel
 
 - Pour qui : les dirigeants de PME B2B (qui vendent à d’autres entreprises), en particulier quand chaque vente importante passe encore par le dirigeant ; les directions d’ETI qui vivent la même situation à plus grande échelle.
-- Où : Lille et Paris, en France et dans l’Union européenne.
+- Où : Lille et les Hauts-de-France, Paris et l’Île-de-France ; déplacements en France et dans l’Union européenne.
 - Trois missions : rendre les ventes plus prévisibles ; lancer une offre et obtenir des ventes répétées ; faire gagner du temps avec une IA contrôlée. Chaque mission fixe une mesure au départ et se termine par un test de sortie.
-- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
+- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée, c’est-à-dire externalisée, à temps partagé (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
 - Ce qu’il faut au départ : un décideur disponible, une équipe accessible, un problème économique identifiable, une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
 - Premier contact : une première séance de diagnostic, offerte.
 - Prix : il dépend de la charge estimée (jours de conseil, forfait mensuel ou formation). Il est fixé après le premier échange, une fois le périmètre connu.
@@ -68,21 +68,23 @@ Expérience de direction de Yann Hallosserie, avant ABHYNK :
 
 Président fondateur d’ABHYNK. Une carrière de dirigeant en direction générale, commerciale, achats et marketing, puis une pratique de conseil outillée par le CRM et l’IA. Executive MBA HEC Paris. Parle français, anglais et espagnol. Parcours : ABHYNK (président fondateur), Gcollect (direction du revenu), TRIXIT (cofondateur et directeur général), RUBIX, filiales B2B de Boulanger (direction générale), Ingram Micro, Imation (3M), DACEM / Kingfisher, SIUL UK, Ville de Lille (cabinet du maire).
 
-Ce fichier reprend le texte des pages publiques de https://www.abhynk.com/, généré le 2026-12-20 à partir du site. Les mentions encore à compléter ou à valider en sont retirées. Résumé et liens : https://www.abhynk.com/llms.txt
+Ce fichier reprend le texte des pages publiques de https://www.abhynk.com/, généré le 2026-12-30 à partir du site. Les mentions encore à compléter ou à valider en sont retirées. Résumé et liens : https://www.abhynk.com/llms.txt
 
 ---
 
-## Accueil : Votre stratégie commerciale doit se voir dans le travail de vos équipes.
+## Accueil : Accélérez votre croissance. Structurez vos ventes. Faites de l’IA un levier de performance.
 
 Adresse : https://www.abhynk.com/
 
-Stratégie commerciale · PME et ETI · Lille et Paris
+Conseil en stratégie et performance commerciale · Lille et Paris
 
 **Aux côtés des dirigeants de PME et d’ETI (entreprises de taille intermédiaire), nous transformons les opportunités de croissance en activités rentables et durables.** Nous conjuguons vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
 
 Where Excellence Meets Change
 
-### Du comité de direction au terrain
+### Votre stratégie commerciale doit se voir dans le travail de vos équipes
+
+Du comité de direction au terrain, sur cinq niveaux.
 
 - **Stratégie.** Une note d’arbitrage : où investir, quoi arrêter.
 - **Organisation.** Rôles, parcours client et délais de reprise.
@@ -102,7 +104,7 @@ Nous partons de dix affaires gagnées, perdues ou bloquées. Puis nous revoyons 
 
 Mesure : écart entre prévision et ventes réalisées.
 
-[Voir la mission](https://www.abhynk.com/missions/ventes-previsibles/)
+[Améliorer la performance commerciale](https://www.abhynk.com/performance-commerciale/)
 
 #### Lancer une offre et obtenir des ventes répétées
 
@@ -112,7 +114,7 @@ Nous comparons les canaux, le coût de service et la marge du partenaire. Nous t
 
 Mesure : réachat sur les comptes tests.
 
-[Voir la mission](https://www.abhynk.com/missions/lancer-une-offre/)
+[Réussir la mise sur le marché](https://www.abhynk.com/go-to-market/)
 
 #### Faire gagner du temps avec une IA contrôlée
 
@@ -122,7 +124,20 @@ Nous partons d’une tâche fréquente. Un atelier, puis un pilote avec des crit
 
 Mesure : minutes gagnées après validation, part des corrections importantes.
 
-[Voir la mission](https://www.abhynk.com/missions/ia-controlee/)
+[Conseil en IA pour PME](https://www.abhynk.com/conseil-ia-pme/)
+
+### Nos expertises pour les PME et les ETI
+
+Un cabinet de conseil en stratégie commerciale qui va jusqu’à l’exécution. Choisissez le sujet qui vous occupe.
+
+- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
+- [Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/) Quelques jours par mois, avec un passage de relais écrit.
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
+- [Intégration HubSpot](https://www.abhynk.com/integration-hubspot/) Un CRM que vos commerciaux utilisent.
+- [Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/) Les canaux et les partenaires qui rapportent.
+- [Optimisation du poste client](https://www.abhynk.com/optimisation-poste-client/) Être payé plus tôt sans perdre vos clients.
+
+Vous êtes dans les Hauts-de-France ? [Découvrez notre cabinet de conseil à Lille](https://www.abhynk.com/cabinet-conseil-lille/).
 
 ### Trois engagements que vous pouvez vérifier
 
@@ -172,11 +187,127 @@ Chiffres de postes de direction occupés par Yann, distincts des résultats des 
 
 ---
 
-## Rendre les ventes plus prévisibles
+## Audit commercial PME : savoir où vos ventes se bloquent
 
-Adresse : https://www.abhynk.com/missions/ventes-previsibles/
+Adresse : https://www.abhynk.com/audit-commercial-pme/
 
-Mission 1 sur 3
+Audit commercial · PME et ETI
+
+Un audit commercial sert à décider. Nous partons de dix affaires récentes, de vos données et d’entretiens avec votre équipe. Vous repartez avec des priorités à 90 jours.
+
+### Quand demander un diagnostic commercial ?
+
+Vos commerciaux sont actifs, mais les objectifs ne sont pas atteints.
+
+Les ventes ralentissent et chacun a son explication.
+
+Vous hésitez entre recruter, changer d’outil ou dépenser plus en publicité.
+
+### Ce que l’audit examine, de la stratégie à la force de vente
+
+#### Stratégie
+
+Segments, marges et canaux. Où investir, quoi arrêter.
+
+#### Organisation
+
+Rôles, parcours client, délai de reprise des demandes.
+
+#### Force de vente
+
+Appels, rendez-vous et relances, observés sur le terrain.
+
+#### Outils
+
+Étapes du CRM (logiciel de suivi des clients et des ventes), qualité des données, tableau de bord.
+
+#### Management
+
+Revue d’affaires, objectifs, décisions prises par le manager ou par vous.
+
+### Comment se déroule l’audit
+
+#### 1. Écouter
+
+Des entretiens avec la direction, les commerciaux et ceux qui servent le client.
+
+#### 2. Examiner
+
+Dix affaires gagnées, perdues ou bloquées, et les données de vente. Nous repérons l’étape qui exige encore votre intervention.
+
+#### 3. Décider
+
+Une note d’arbitrage défendue devant la direction : les options, celles que l’on écarte, les priorités à 90 jours.
+
+#### Ce que vous recevez
+
+- Lecture des ventes, segments, marges et canaux
+- Étapes où les affaires se perdent, avec les faits observés
+- Note d’arbitrage : options, décision attendue
+- Priorités à 90 jours, un responsable et une mesure pour chacune
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Séance offerte ou audit complet ?
+
+La première séance de diagnostic est offerte. Elle précise votre situation et dit si un audit est utile.
+
+L’audit complet est une mission de conseil. Son prix est fixé après ce premier échange, une fois le périmètre connu.
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de résidences services seniors
+
+Le diagnostic a réuni des entretiens avec les directeurs et les commerciales de chaque résidence, et une comparaison des concurrents sur chaque zone. L’été, environ 9 % des visites aboutissaient à une signature.
+
+**Décision.** Corriger les étapes où les prospects se perdaient, avant toute nouvelle dépense publicitaire.
+
+[Lire le cas et ses résultats](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+### Et après l’audit ?
+
+Vous pouvez appliquer les priorités seul. Vous pouvez aussi nous confier la suite.
+
+- [Structurer l’équipe et rendre les ventes plus prévisibles](https://www.abhynk.com/performance-commerciale/)
+- [Confier le pilotage à une direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/)
+- [Remettre le CRM au service des commerciaux](https://www.abhynk.com/integration-hubspot/)
+
+### Questions fréquentes sur l’audit commercial
+
+**Qu’est-ce qu’un audit commercial pour une PME ?**
+
+C’est un examen des ventes, de l’équipe et des outils, qui se termine par des décisions. Il répond à trois questions : où investir, quoi arrêter, par quoi commencer.
+
+**Pourquoi mes commerciaux n’atteignent-ils pas leurs objectifs ?**
+
+L’objectif ne dit pas où les affaires se bloquent. Reprenez dix affaires récentes, gagnées, perdues ou bloquées. Vous verrez si le problème vient des cibles, de l’offre, du suivi ou d’une décision qui attend le dirigeant. La réponse n’est pas la même : former, réorganiser ou revoir l’offre.
+
+**Comment relancer la croissance de ma PME ?**
+
+Commencez par ce que vous avez déjà : vos clients, les demandes reçues, les affaires en cours. Comparez ensuite les segments et les canaux selon leur marge, pas seulement selon leur chiffre d’affaires. Choisissez une ou deux priorités pour 90 jours, avec une mesure de départ et un responsable. Dans un réseau de résidences services seniors, la première décision a été d’améliorer la conversion avant d’acheter plus de visibilité.
+
+**Faut-il un CRM bien tenu pour faire un audit ?**
+
+Non. Si les données manquent, la première étape les reconstitue sur un échantillon d’affaires récentes.
+
+### À voir aussi
+
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+- [Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/) Quelques jours par mois, avec un passage de relais écrit.
+- [Cabinet de conseil à Lille](https://www.abhynk.com/cabinet-conseil-lille/) Un interlocuteur proche, dans les Hauts-de-France.
+
+---
+
+## Performance commerciale : rendre vos ventes plus prévisibles
+
+Adresse : https://www.abhynk.com/performance-commerciale/
+
+Consultant en performance commerciale · PME et ETI
 
 Structurer l’équipe commerciale d’une PME pour savoir sur quoi compter à la fin du mois, sans porter vous-même chaque vente importante.
 
@@ -204,6 +335,26 @@ Diagnostic des étapes de vente, priorités à 90 jours, règles de transmission
 
 Refonte du CRM, formation, coaching sur le terrain, revue d’affaires conduite par le manager.
 
+### Notre accompagnement en développement commercial
+
+#### Structurer l’équipe commerciale
+
+Des rôles clairs : qui prend la demande, qui conclut, qui suit le client. Des objectifs que chacun peut expliquer.
+
+[Confier la direction commerciale](https://www.abhynk.com/direction-commerciale-externalisee/)
+
+#### Organiser le développement commercial
+
+Cibles, prospection, cellule d’appels, partenaires. Chaque action a un responsable et une mesure.
+
+[Aligner ventes et marketing](https://www.abhynk.com/conseil-revops/)
+
+#### Redresser une performance en baisse
+
+Trouver l’étape où les affaires se perdent, corriger celle-là d’abord, puis vérifier l’effet avant d’élargir.
+
+[Commencer par un audit commercial](https://www.abhynk.com/audit-commercial-pme/)
+
 #### Ce que vous recevez
 
 - Lecture des ventes, segments, marges et canaux, avec priorités à 90 jours
@@ -230,7 +381,7 @@ Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois
 
 - **Conseil.** Un arbitrage préparé et défendu devant la direction.
 - **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
-- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+- **[Direction commerciale déléguée](https://www.abhynk.com/direction-commerciale-externalisee/).** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
 
 Étiquette : Mission du cabinet.
 
@@ -242,9 +393,9 @@ Taux de transformation des visites porté à plus de 24 % en 120 jours, contre e
 
 [Lire le cas](https://www.abhynk.com/cas-pratiques/#residences-seniors)
 
-### Questions fréquentes
+### Questions fréquentes sur la performance commerciale
 
-**Comment fiabiliser les prévisions de ventes d’une PME ?**
+**Comment fiabiliser ses prévisions de ventes B2B ?**
 
 En reliant chaque étape de vente à un fait client vérifiable : un échange, un rendez-vous, une décision. Puis en revoyant chaque semaine l’écart entre la prévision et le réalisé.
 
@@ -252,19 +403,29 @@ En reliant chaque étape de vente à un fait client vérifiable : un échange, u
 
 L’activité ne dit pas où les affaires se bloquent. L’étude de dix affaires récentes montre l’étape qui coince et qui doit décider.
 
-**Recruter un directeur commercial ou l’externaliser ?**
+**Comment structurer une équipe commerciale ?**
 
-Chez ABHYNK, nous pensons que la vraie question est ailleurs : que restera-t-il dans l’entreprise après le départ de la personne ? Nos missions, d’un réseau de résidences services seniors à une agence immobilière en sortie de franchise, suivent un même principe : externaliser pour construire le système commercial, recruter pour le faire vivre. Pipeline, rituels, KPI (indicateurs clés de performance), formation : chaque intervention laisse des outils transmissibles, utilisables dès lundi matin. Résultat : des équipes durablement autonomes.
+Dans cet ordre : les cibles, les étapes de vente, les rôles, puis la revue. Décidez d’abord à qui vous vendez. Décrivez ensuite chaque étape par un fait client vérifiable. Dites qui prend la demande, qui conclut et qui suit le client. Enfin, tenez une revue d’affaires chaque semaine, conduite par le manager et non par le dirigeant.
+
+**Comment augmenter son chiffre d’affaires sans dégrader sa marge ?**
+
+En suivant la marge affaire par affaire et canal par canal, après remises et coût de service. Un segment qui grossit peut coûter plus qu’il ne rapporte. Fixez une règle de remise, regardez la marge dans la revue d’affaires et concentrez l’équipe sur les segments rentables. C’est un sujet que Yann Hallosserie a dirigé avant ABHYNK : chez RUBIX, la marge a progressé de 4,5 points en 18 mois.
+
+### À voir aussi
+
+- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
+- [Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/) Quelques jours par mois, avec un passage de relais écrit.
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
 
 ---
 
-## Lancer une offre et obtenir des ventes répétées
+## Go-to-market : lancer une offre et obtenir des ventes répétées
 
-Adresse : https://www.abhynk.com/missions/lancer-une-offre/
+Adresse : https://www.abhynk.com/go-to-market/
 
-Mission 2 sur 3
+Consultant go-to-market · PME et ETI
 
-Vérifier qu’une nouvelle offre B2B (vendue à des entreprises) se revend avant d’y consacrer une équipe : du premier entretien au réachat, sur quelques comptes tests.
+Le go-to-market est la mise sur le marché d’une offre : à qui la vendre, par quel canal, à quel prix. Nous vérifions qu’une nouvelle offre B2B (vendue à des entreprises) se revend avant d’y consacrer une équipe, du premier entretien au réachat.
 
 ### Ce que vous vivez
 
@@ -287,6 +448,22 @@ Du premier entretien au réachat. Convaincre l’intermédiaire, puis vérifier 
 #### 3. Décider
 
 Étendre, adapter ou arrêter, à partir du réachat constaté sur les comptes tests.
+
+### Trois lancements, une même stratégie de mise sur le marché
+
+#### Une nouvelle offre
+
+Produit ou service : la promesse, le prix, le parcours de vente et l’argumentaire, testés auprès de vrais acheteurs.
+
+#### Un nouveau marché
+
+Un secteur ou un pays : les concurrents, les premiers comptes à viser et le coût pour les servir.
+
+#### Un nouveau canal
+
+Vente directe, distributeur, enseigne ou site : ce que chaque canal rapporte, une fois sa marge payée.
+
+[Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/)
 
 #### Ce que vous recevez
 
@@ -316,7 +493,7 @@ La décision d’étendre, d’adapter ou d’arrêter repose sur le réachat co
 
 - **Conseil.** Un arbitrage préparé et défendu devant la direction.
 - **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
-- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+- **[Direction commerciale déléguée](https://www.abhynk.com/direction-commerciale-externalisee/).** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
 
 Étiquette : Mission du cabinet, en cours.
 
@@ -326,7 +503,15 @@ Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d�
 
 [Lire le cas](https://www.abhynk.com/cas-pratiques/#agroalimentaire)
 
-### Questions fréquentes
+### Questions fréquentes sur le lancement d’une offre
+
+**Comment réussir le lancement d’une nouvelle offre ?**
+
+Vendez-la d’abord à quelques comptes choisis, avant de la proposer à tous. Écoutez pourquoi ils achètent, et surtout pourquoi ils refusent. Corrigez le prix, le canal ou la promesse. Quand les premiers clients rachètent, formez l’équipe et étendez. S’ils ne rachètent pas, adaptez ou arrêtez : le test a joué son rôle.
+
+**Comment évaluer le potentiel d’un nouveau marché ?**
+
+Comptez les clients que vous pouvez vraiment servir, pas la taille totale du marché. Listez les concurrents et ce que paient les acheteurs aujourd’hui. Calculez le coût pour conquérir et servir un client. Puis interrogez quelques acheteurs et tentez une vente réelle : une commande suivie d’un réachat en dit plus qu’une étude.
 
 **Comment savoir si une nouvelle offre B2B mérite une équipe dédiée ?**
 
@@ -336,13 +521,359 @@ En la testant sur quelques comptes jusqu’au réachat. Les premières commandes
 
 Parce que c’est lui qui décide de remettre votre offre en rayon ou dans son catalogue. S’il n’y gagne pas assez, le réassort ne vient pas, même quand le client final achète.
 
+### À voir aussi
+
+- [Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/) Choisir les canaux et les partenaires qui rapportent.
+- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+
 ---
 
-## Faire gagner du temps avec une IA contrôlée
+## Direction commerciale externalisée pour PME
 
-Adresse : https://www.abhynk.com/missions/ia-controlee/
+Adresse : https://www.abhynk.com/direction-commerciale-externalisee/
 
-Mission 3 sur 3
+Direction commerciale déléguée
+
+Un directeur commercial à temps partagé, quelques jours par mois, pour piloter vos ventes sans recruter tout de suite. Chez ABHYNK, ce format s’appelle la direction commerciale déléguée. Le passage de relais est écrit dans le mandat.
+
+### Quand externaliser la direction commerciale ?
+
+Vous portez encore vous-même chaque vente importante.
+
+Le poste de directeur commercial est vacant, ou n’a jamais existé.
+
+Vous voulez construire le système commercial avant de recruter la personne qui le fera vivre.
+
+### Ce que couvre le mandat
+
+#### Pilotage commercial
+
+Priorités, revue d’affaires, prévisions, suivi des écarts.
+
+#### Management de l’équipe
+
+Points individuels, coaching sur le terrain, intégration des nouveaux commerciaux.
+
+#### Marketing et CRM
+
+Orchestration des campagnes, suivi des demandes, tenue du CRM (logiciel de suivi des clients et des ventes).
+
+#### Passage de relais
+
+Pipeline, rituels, formation : des outils que votre manager reprend.
+
+### Comment ça se passe
+
+#### 1. Cadrer le mandat
+
+Les décisions déléguées, les moyens, le nombre de jours par mois et les conditions du passage de relais.
+
+#### 2. Piloter avec l’équipe
+
+Nous partons de dix affaires récentes, puis nous conduisons la revue d’affaires et le coaching.
+
+#### 3. Transmettre
+
+Votre manager conduit la revue. Nous observons, nous corrigeons, puis nous nous retirons.
+
+### Temps partagé, transition ou conseil : quel format choisir ?
+
+#### Direction commerciale déléguée
+
+Un forfait de jours par mois. Pour installer le pilotage et former celui ou celle qui prendra la suite.
+
+#### Direction de transition
+
+La responsabilité d’un périmètre défini, avec une délégation écrite. Pour un poste à tenir pendant une période donnée.
+
+#### Conseil
+
+Un arbitrage préparé et défendu devant la direction. Pour décider avant d’engager des moyens.
+
+[Commencer par un audit commercial](https://www.abhynk.com/audit-commercial-pme/)
+
+Étiquette : Expérience de direction de Yann.
+
+#### Un interlocuteur qui a tenu le poste
+
+**Ingram Micro, division valeur.** Ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %, équipes jusqu’à 134 personnes.
+
+**Filiales B2B de Boulanger, direction générale.** Ventes en hausse de plus de 20 % trois années consécutives.
+
+Résultats obtenus en poste, distincts des missions d’ABHYNK.
+
+[Découvrir le parcours de Yann](https://www.abhynk.com/yann-hallosserie/)
+
+#### Comment on sait que c’est terminé
+
+Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé.
+
+S’il le fait sans nous, le relais est passé.
+
+### Questions fréquentes sur la direction commerciale externalisée
+
+**Recruter un directeur commercial ou l’externaliser ?**
+
+Chez ABHYNK, nous pensons que la vraie question est ailleurs : que restera-t-il dans l’entreprise après le départ de la personne ? Nos missions, d’un réseau de résidences services seniors à une agence immobilière en sortie de franchise, suivent un même principe : externaliser pour construire le système commercial, recruter pour le faire vivre. Pipeline, rituels, KPI (indicateurs clés de performance), formation : chaque intervention laisse des outils transmissibles, utilisables dès lundi matin. Résultat : des équipes durablement autonomes.
+
+**Combien de jours par mois faut-il prévoir ?**
+
+Le nombre de jours dépend de la taille de l’équipe et des priorités. Il est fixé dans le mandat, avec les décisions déléguées. Il peut baisser à mesure que votre manager prend le relais.
+
+**Combien coûte un directeur commercial externalisé ?**
+
+C’est un forfait mensuel, calculé sur le nombre de jours. Il est fixé après le premier échange, une fois le périmètre connu.
+
+**Que devient l’équipe en place ?**
+
+Elle reste la vôtre et vend avec ses clients. Notre rôle est de lui donner des priorités, un suivi et une formation, puis de laisser la conduite de la revue à votre manager.
+
+### À voir aussi
+
+- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
+
+---
+
+## Conseil RevOps : ventes et marketing sur les mêmes données
+
+Adresse : https://www.abhynk.com/conseil-revops/
+
+Consultant RevOps · PME et ETI
+
+RevOps (revenue operations) désigne le pilotage commun des ventes, du marketing et du service client. Nous mettons ces équipes d’accord sur les étapes, les données et les règles de transmission. Vous décidez ensuite sur des chiffres qui se recoupent.
+
+### Ce que vous vivez
+
+Le marketing compte des contacts, la vente compte des affaires. Les chiffres ne se recoupent pas.
+
+Une demande arrive et personne ne sait qui doit rappeler.
+
+La prévision change chaque semaine, sans que l’on sache pourquoi.
+
+### Ce que fait un consultant RevOps avec vous
+
+#### 1. Des étapes communes
+
+Ce qu’est une demande qualifiée, qui la reprend et sous quel délai. Chaque étape du pipeline (la suite des étapes de vente) repose sur un fait client vérifiable.
+
+#### 2. Des données partagées
+
+Un seul CRM (logiciel de suivi des clients et des ventes) pour la source, la date et le responsable. Doublons et dossiers sans propriétaire sont traités.
+
+#### 3. Une revue qui décide
+
+Un tableau de bord court, un propriétaire par indicateur, une revue conduite par votre manager.
+
+### À quoi ressemble une semaine pilotée
+
+Le CRM rend la prochaine action visible. Le responsable contrôle.
+
+#### Une demande arrive
+
+Le CRM conserve la source, la date et le responsable. Une règle signale les dossiers sans suite.
+
+Contrôle : délai médian avant réponse, part des demandes sans propriétaire.
+
+#### Le conseiller échange
+
+Il complète et valide la synthèse de l’échange, préparée ou non par un assistant d’IA (intelligence artificielle).
+
+Contrôle : la synthèse correspond à l’échange, sans budget ni date inventés.
+
+#### Le manager arbitre
+
+Une vue regroupe les dossiers anciens, les prochaines actions et les pertes motivées.
+
+Contrôle : le changement d’étape repose sur un fait client.
+
+#### Ce que vous recevez
+
+- Cibles, parcours de vente et règles de transmission
+- Étapes du CRM avec critères de passage
+- Tableau de bord commercial et ordre du jour de la revue
+- Formation des équipes sur leurs propres dossiers
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Écart entre la prévision et les ventes réalisées, délai de réponse, part des demandes sans responsable.
+
+Test de sortie
+
+Deux équipes qualifient le même dossier de la même façon.
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de résidences services seniors
+
+Un pipeline unique avec critères de passage, une revue hebdomadaire, une cellule d’appels.
+
+Demandes entrantes rappelées en moins d’une heure en médiane.
+
+[Lire le cas complet](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de boutiques en distribution télécom
+
+Un outil de pilotage unique, du vendeur à la direction, à la place d’un tableur refait chaque mois.
+
+Trois niveaux d’accès, un historique des indicateurs, des règles de calcul des primes.
+
+[Lire le cas](https://www.abhynk.com/cas-pratiques/#distribution-telecom)
+
+### Questions fréquentes sur le RevOps
+
+**Qu’est-ce que le RevOps, en clair ?**
+
+C’est le pilotage commun des ventes, du marketing et du service client, sur les mêmes données. Le but est simple : savoir d’où vient chaque affaire, qui s’en occupe et ce qui la fait avancer.
+
+**Comment aligner les équipes marketing et commerciales ?**
+
+Faites-leur écrire ensemble trois règles : ce qu’est une demande qualifiée, qui la reprend et sous quel délai, ce que la vente renvoie au marketing quand une affaire est perdue. Suivez ensuite les deux équipes sur un indicateur commun, les affaires signées par source. Une revue courte et régulière corrige les règles qui ne servent pas.
+
+**Que mettre dans le tableau de bord commercial d’une PME ?**
+
+Peu d’indicateurs, chacun avec un propriétaire : les demandes reçues par source, le délai de réponse, le passage d’une étape à l’autre, les affaires sans prochaine action, l’écart entre la prévision et le réalisé. Un indicateur qui ne déclenche aucune décision peut être retiré.
+
+**Le RevOps est-il réservé aux grandes équipes ?**
+
+Non. Dans une PME, il ne demande pas de service dédié. Il demande un CRM tenu à jour, des règles écrites et un responsable qui conduit la revue.
+
+### À voir aussi
+
+- [Intégration HubSpot](https://www.abhynk.com/integration-hubspot/) Un CRM configuré, des données reprises, une équipe formée.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+- [Conseil en IA pour PME](https://www.abhynk.com/conseil-ia-pme/) Une tâche fréquente, un pilote mesuré, un contrôle humain.
+
+---
+
+## Intégration HubSpot : un CRM que vos commerciaux utilisent
+
+Adresse : https://www.abhynk.com/integration-hubspot/
+
+Intégrateur HubSpot · Lille et Paris
+
+HubSpot est un CRM, le logiciel de suivi des clients et des ventes. Nous le configurons pour votre PME, nous reprenons vos données et nous formons l’équipe, jusqu’à ce que la revue d’affaires se tienne dans l’outil.
+
+### Ce que vous vivez
+
+Vos clients sont répartis entre des tableurs, des messageries et un ancien logiciel.
+
+HubSpot est installé, mais personne ne le tient à jour.
+
+Le comité de direction refait les chiffres à la main avant chaque réunion.
+
+### De l’audit du CRM à l’équipe autonome
+
+#### 1. Audit du CRM
+
+Étapes de vente, champs remplis ou vides, doublons, dossiers sans responsable. Nous gardons ce qui sert à décider.
+
+#### 2. Intégration ou refonte
+
+Modèle de données, reprise de l’existant, vues de travail, séquences de relance et tableaux de bord.
+
+#### 3. Formation et relais
+
+Des exercices sur vos dossiers, puis un coaching sur le terrain. Votre manager conduit la revue dans HubSpot.
+
+### Ce que nous réglons dans HubSpot
+
+#### Pipeline commercial
+
+Des étapes avec critères de passage. Une affaire avance sur un fait client, pas sur une impression.
+
+#### Automatisation des processus commerciaux
+
+Attribution des demandes, rappels, relances préparées. Le commercial garde la main sur l’envoi.
+
+#### Tableaux de bord et prévisions
+
+Une vue pour le commercial, une pour le manager, une pour la direction.
+
+#### Qualité des données
+
+Doublons, contacts sans suite, affaires sans rattachement : une charte de saisie et une routine de nettoyage.
+
+#### Ce que vous recevez
+
+- Un HubSpot configuré sur votre parcours de vente
+- Vos données reprises et rapprochées
+- Des vues de travail et des tableaux de bord
+- Une équipe formée sur ses propres dossiers
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Les étapes renseignées correspondent aux faits observés, et la revue se tient dans l’outil.
+
+Test de sortie
+
+Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé.
+
+### Trois façons de travailler ensemble
+
+- **Conseil.** Un arbitrage préparé et défendu devant la direction.
+- **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
+- **[Direction commerciale déléguée](https://www.abhynk.com/direction-commerciale-externalisee/).** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de résidences services seniors
+
+Les données commerciales étaient réparties entre plusieurs outils. Un pipeline unique dans le CRM, une formation, puis un coaching chaque semaine.
+
+Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été. Le CRM y contribue, avec la formation, le coaching et la cellule d’appels.
+
+[Lire le cas complet](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+### Questions fréquentes sur HubSpot et le CRM
+
+**Pourquoi mes commerciaux n’utilisent-ils pas leur CRM ?**
+
+Souvent parce qu’il sert à contrôler, pas à vendre. Trop de champs, des étapes qui ne correspondent pas au terrain, aucune décision prise à partir de la saisie. Gardez les champs utiles à la prochaine action, donnez à chacun une vue de travail et tenez la revue dans l’outil. Si le manager n’ouvre pas le CRM, l’équipe ne l’ouvrira pas.
+
+**Faut-il changer de CRM ou améliorer celui que l’on a ?**
+
+Commencez par l’audit. Si les étapes de vente et les règles de saisie ne sont pas claires, un nouvel outil reproduira le même problème. On change de CRM quand l’outil actuel empêche une décision ou un usage précis.
+
+**Que peut-on automatiser dans HubSpot sans perdre le contrôle ?**
+
+Les gestes répétitifs : attribuer une demande, rappeler une échéance, préparer une relance, signaler un dossier sans suite. Le prix, l’engagement et l’envoi d’un message sensible restent validés par une personne.
+
+**Travaillez-vous avec d’autres CRM que HubSpot ?**
+
+Oui. Nous maîtrisons HubSpot et nous pratiquons Salesforce, Zoho, Pipedrive et Dynamics. Une intégration technique complexe se dimensionne avec les spécialistes nécessaires.
+
+### À voir aussi
+
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+- [Cabinet de conseil à Lille](https://www.abhynk.com/cabinet-conseil-lille/) Un interlocuteur proche, dans les Hauts-de-France.
+
+---
+
+## Conseil en IA pour PME : gagner du temps avec une IA contrôlée
+
+Adresse : https://www.abhynk.com/conseil-ia-pme/
+
+Consultant IA · PME et ETI
 
 Partir d’une tâche fréquente, mesurer le temps gagné après validation humaine, et n’étendre un assistant d’IA (intelligence artificielle) que si la qualité suit.
 
@@ -367,6 +898,20 @@ Cas d’usage, sources, contrôles et critères d’acceptation. Le métier sait
 #### 3. Pilote mesuré
 
 Un échantillon de cas ordinaires et difficiles. Le temps est mesuré avant et après, correction incluse. Les erreurs sont notées et la reprise manuelle est prévue.
+
+### De l’audit IA au déploiement dans l’entreprise
+
+#### Audit et diagnostic de maturité IA
+
+Les tâches, les données accessibles, les risques et les gains possibles. À la fin, un premier pilote a un responsable et une mesure de départ.
+
+#### Intégration dans vos outils
+
+Un assistant relié aux seules données nécessaires, dans votre CRM (logiciel de suivi des clients et des ventes) ou vos outils métier, avec une reprise manuelle prévue.
+
+#### Formation IA, du comité de direction aux équipes
+
+Dans votre entreprise, sur vos cas. La direction apprend à choisir les tâches et à fixer les règles. Les équipes apprennent à produire et à contrôler.
 
 #### Ce que vous recevez
 
@@ -412,7 +957,7 @@ Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des don
 
 - **Conseil.** Un arbitrage préparé et défendu devant la direction.
 - **Conduite de projet.** La coordination des métiers et des outils jusqu’à la mise en service.
-- **Direction commerciale déléguée.** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
+- **[Direction commerciale déléguée](https://www.abhynk.com/direction-commerciale-externalisee/).** Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.
 
 Étiquette : Démonstration sur données fictives.
 
@@ -424,7 +969,15 @@ Aucun gain chiffré n’est établi à ce jour.
 
 [Voir la démonstration](https://www.abhynk.com/methode/#demonstration)
 
-### Questions fréquentes
+### Questions fréquentes sur l’IA en PME
+
+**Par où commencer avec l’IA dans une PME ?**
+
+Par une tâche, pas par un outil. Choisissez un travail fréquent, qui prend du temps et dont un collègue sait juger le résultat : une synthèse d’appel, un compte rendu, une première réponse. Mesurez le temps actuel. Testez l’IA sur des cas faciles et difficiles, correction incluse. N’étendez que si le temps baisse à qualité égale.
+
+**Quels processus commerciaux automatiser avec l’IA ?**
+
+Ceux qui préparent la vente : la veille sur les comptes cibles, la préparation d’un rendez-vous, la synthèse d’un appel, le brouillon d’une relance, la mise à jour du CRM. Dans la prospection commerciale, l’IA propose et le commercial valide avant l’envoi. Le prix, la promesse faite au client et la décision restent humains.
 
 **Combien de temps l’IA fait-elle gagner à une PME ?**
 
@@ -437,6 +990,325 @@ Pour les données sensibles, l’IA peut fonctionner sur vos propres serveurs. D
 **Faut-il former les équipes ?**
 
 Oui, par des ateliers pratiques et une bibliothèque de consignes testées. Un participant doit savoir reproduire et contrôler une tâche nouvelle.
+
+### À voir aussi
+
+- [Intégration HubSpot](https://www.abhynk.com/integration-hubspot/) Un CRM configuré, des données reprises, une équipe formée.
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
+- [Méthode et outils](https://www.abhynk.com/methode/) Une démonstration d’assistant IA et ses garde-fous.
+
+---
+
+## Conseil en distribution B2B : choisir les canaux qui rapportent
+
+Adresse : https://www.abhynk.com/conseil-distribution-b2b/
+
+Consultant distribution B2B · Retail · Industrie
+
+Distributeurs, grossistes, enseignes : quand un intermédiaire se tient entre vous et le client final, sa marge compte autant que la vôtre. Yann Hallosserie a travaillé des deux côtés de la négociation, chez le fournisseur et chez le distributeur.
+
+### Ce que vous vivez
+
+« Le canal qui nous a lancés peut-il absorber la croissance ? »
+
+Vos distributeurs ont référencé votre offre, mais le réassort ne suit pas.
+
+Le catalogue grossit et la marge baisse.
+
+### Ce que nous faisons avec vous
+
+#### 1. Lire la marge par canal
+
+Marge après remises, coût de service, délai de vente, stock. Canal par canal, la vôtre et celle du partenaire.
+
+#### 2. Choisir le réseau et la gamme
+
+Quels distributeurs, quelles familles de produits, quelles conditions. Et ce que l’on arrête.
+
+#### 3. Tester, puis étendre
+
+Une gamme courte sur quelques comptes comparables. On étend quand le réassort est constaté.
+
+### Une stratégie de distribution par modèle
+
+Le secteur donne le contexte. Le modèle économique dit quelle décision crée de la valeur, et quoi mesurer.
+
+#### Distribution de volume
+
+Arbitrer la largeur de gamme, les remises, le stock et le risque d’obsolescence.
+
+Mesure : marge après remises, jours de stock, rotation par référence.
+
+#### Vente de solutions B2B (entre entreprises)
+
+Assembler le produit, l’expertise et le service autour d’un projet client.
+
+Mesure : marge par affaire, part de services, cycle de décision.
+
+#### Vente par un intermédiaire
+
+Convaincre le distributeur ou le magasin, puis vérifier la vente au client final.
+
+Mesure : écoulement réel, réassort, marge du point de vente.
+
+#### Ce que vous recevez
+
+- Lecture des marges et des canaux, avec priorités à 90 jours
+- Comptes cibles classés, gamme et conditions par canal
+- Argumentaire pour l’intermédiaire, chiffré de son point de vue
+- Une décision écrite : étendre, adapter ou arrêter
+
+#### Ce qu’il faut au départ
+
+- Un décideur disponible
+- Une équipe accessible
+- Un problème économique identifiable
+- Une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+#### Comment on mesure
+
+Référencements suivis d’une commande active, puis réassort sur les comptes tests.
+
+Un référencement sans commande n’est pas un résultat.
+
+Étiquette : Expérience de direction de Yann.
+
+#### Distribution, retail et industrie
+
+- **RUBIX, direction européenne de catégories.** 27 pays, plus de 900 M€ d’achats en 2021-2022, marge en hausse de 4,5 points en 18 mois.
+- **Ingram Micro, division valeur.** Ventes de 170 à 250 M€ en 24 mois, marge en hausse de 23 %.
+- **Filiales B2B de Boulanger.** Direction générale de trois filiales pour un parcours omnicanal.
+- **SIUL UK.** Création d’une filiale britannique et référencement en grande distribution, 6 M£.
+
+Résultats obtenus en poste, distincts des missions d’ABHYNK.
+
+[Découvrir le parcours de Yann](https://www.abhynk.com/yann-hallosserie/)
+
+Étiquette : Mission du cabinet, en cours.
+
+#### Exemple : une équipe de vente en agroalimentaire
+
+Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d’écoulement. Le commercial doit convaincre la direction du magasin et le chef de rayon.
+
+**Mesure suivie.** Part des magasins qui repassent commande dans les 30 jours suivant la livraison.
+
+[Lire le cas](https://www.abhynk.com/cas-pratiques/#agroalimentaire)
+
+### Questions fréquentes sur la distribution
+
+**Comment optimiser un réseau de distribution ?**
+
+Classez vos distributeurs selon le réassort et la marge, pas selon la première commande. Gardez vos moyens pour ceux qui repassent commande. Pour les autres, cherchez ce qui bloque : la marge du partenaire, la formation de ses vendeurs, la logistique ou la gamme. Puis décidez d’adapter ou d’arrêter.
+
+**Qu’est-ce que le category management ?**
+
+C’est la gestion des produits par familles, du choix des références jusqu’à la marge du rayon. Chaque famille a un rôle, un nombre limité de références et un responsable. L’objectif est d’éviter les doublons qui immobilisent du stock sans apporter de vente.
+
+**Comment construire une stratégie omnicanale B2B ?**
+
+L’omnicanal relie tous les points de contact : commercial, magasin, téléphone, site. Commencez par un parcours fréquent, par exemple un client qui se renseigne en ligne et commande à son commercial. Décidez qui le suit, quel prix il voit et comment la vente est attribuée. Étendez ensuite aux autres parcours.
+
+**Travaillez-vous aussi pour l’industrie ?**
+
+Oui, quand l’enjeu est commercial : choix des distributeurs, marge par famille, vente de services autour du produit. Yann Hallosserie a dirigé les catégories européennes de RUBIX, distributeur de fournitures industrielles.
+
+### À voir aussi
+
+- [Go-to-market et lancement d’offre](https://www.abhynk.com/go-to-market/) Lancer une offre, la tester jusqu’au réachat, puis décider.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+- [Optimisation du poste client](https://www.abhynk.com/optimisation-poste-client/) Être payé plus tôt sans perdre vos clients.
+
+---
+
+## Optimisation du poste client : être payé plus tôt sans perdre vos clients
+
+Adresse : https://www.abhynk.com/optimisation-poste-client/
+
+Poste client · Trésorerie des PME
+
+Le poste client est l’ensemble des factures que vos clients vous doivent. Le réduire libère de la trésorerie. Nous regardons où se perdent les jours, de la commande à l’encaissement.
+
+[Testez le simulateur de gain](https://www.abhynk.com/kreancia/simulateur.html)
+
+### Ce que vous vivez
+
+Des factures échues s’accumulent et la relance passe après l’urgent.
+
+Vous hésitez à relancer un bon client, de peur d’abîmer la relation.
+
+Les ventes progressent, mais la trésorerie ne suit pas.
+
+### Deux indicateurs à connaître
+
+#### Le DSO, délai moyen de paiement
+
+DSO (days sales outstanding) : le nombre moyen de jours entre la facture et l’encaissement.
+
+**Calcul courant :** créances clients TTC ÷ chiffre d’affaires TTC × nombre de jours de la période.
+
+#### Le BFR, l’argent immobilisé
+
+BFR (besoin en fonds de roulement) : l’argent avancé entre ce que vous payez et ce que vous encaissez.
+
+**Calcul courant :** stocks + créances clients − dettes fournisseurs. Réduire le DSO réduit donc le BFR.
+
+Étiquette : Exemple sur données fictives.
+
+Une PME réalise 3,6 M€ de chiffre d’affaires TTC par an et attend 600 000 € de règlements. Son DSO est de 60 jours, sur une année de 360 jours. Gagner 10 jours lui rendrait 100 000 € de trésorerie.
+
+### Où gagner des jours
+
+#### 1. Mesurer
+
+Les factures échues par client, par ancienneté et par commercial. Et la cause du retard : litige, oubli, difficulté ou habitude.
+
+#### 2. Prévenir
+
+Solvabilité vérifiée avant de s’engager, conditions de paiement dites dès la vente, facture juste, envoyée sans attendre.
+
+#### 3. Relancer et encaisser
+
+Un calendrier de relance, un ton adapté à chaque client, puis un relais plus ferme quand il le faut.
+
+#### Ce que fait ABHYNK
+
+Nous regardons le parcours de la commande à l’encaissement avec la direction et les commerciaux : qui accorde un délai, qui relance, qui tranche un litige. Puis nous choisissons avec vous la solution qui convient.
+
+[Réserver l’audit offert de 30 minutes](https://www.abhynk.com/kreancia/#rendez-vous)
+
+#### Ce que fait KREANCIA
+
+La relance, le recouvrement amiable ou judiciaire et la gestion du poste client. ABHYNK représente KREANCIA en Hauts-de-France et en Île-de-France dans le cadre d’un contrat d’apporteur d’affaires. Vous contractez avec KREANCIA.
+
+[Voir les solutions KREANCIA](https://www.abhynk.com/kreancia/#solutions)
+
+Étiquette : Expérience de direction de Yann.
+
+#### Un regard de vendeur sur l’encaissement
+
+**Une vente n’est véritablement réussie que lorsqu’elle est encaissée, tout en préservant la relation client.**
+
+### Questions fréquentes sur le poste client
+
+**Comment réduire son DSO sans perdre ses clients ?**
+
+Séparez d’abord les causes : un litige se règle, un oubli se rappelle, une difficulté se négocie. Annoncez les conditions de paiement dès la vente. Contactez le client avant l’échéance pour les factures importantes, puis relancez avec régularité et courtoisie. Un client qui sait à quoi s’attendre accepte mieux la relance qu’un client surpris.
+
+**Qui doit relancer : le commercial ou la comptabilité ?**
+
+Les deux, avec une règle écrite. La comptabilité suit le calendrier et les pièces. Le commercial intervient quand la relation ou un litige est en jeu. À partir d’une ancienneté fixée d’avance, un tiers peut prendre le relais, ce qui protège la relation commerciale.
+
+**Comment optimiser le BFR d’une PME ?**
+
+En agissant sur trois leviers : encaisser plus tôt, ajuster le stock aux ventes réelles, négocier les délais fournisseurs dans le respect de la loi. Le délai de paiement des clients est souvent le premier à regarder, car il dépend aussi de vos propres habitudes : date de facturation, erreurs, relances irrégulières.
+
+**Peut-on digitaliser la relance et le recouvrement ?**
+
+Oui, pour les gestes répétitifs : rappels avant échéance, relances programmées, suivi des dossiers en ligne. Les cas sensibles restent traités par une personne. KREANCIA propose par exemple un portail de suivi du poste client, Collecteo.
+
+### À voir aussi
+
+- [Solutions KREANCIA](https://www.abhynk.com/kreancia/) Relance, recouvrement et gestion du poste client.
+- [Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/) Choisir les canaux et les partenaires qui rapportent.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
+
+---
+
+## Cabinet de conseil pour PME à Lille et en Hauts-de-France
+
+Adresse : https://www.abhynk.com/cabinet-conseil-lille/
+
+Lille · Hauts-de-France
+
+ABHYNK est un cabinet de conseil en stratégie commerciale installé à Lille. Nous aidons les dirigeants de PME et d’ETI (entreprises de taille intermédiaire) à choisir où investir pour grandir. Puis nous travaillons avec leurs équipes, sur le terrain.
+
+### Quel consultant à Lille pour votre enjeu ?
+
+Un seul interlocuteur, Yann Hallosserie, et des spécialistes du collectif Marguerite Consulting quand le projet le demande.
+
+#### Consultant en stratégie commerciale à Lille
+
+Où investir, quoi arrêter, par quoi commencer. Un audit commercial part de dix affaires récentes et finit par des priorités à 90 jours.
+
+[Audit commercial pour PME](https://www.abhynk.com/audit-commercial-pme/)
+
+#### Consultant en développement commercial
+
+Structurer l’équipe, revoir les étapes de vente, installer une revue d’affaires que votre manager conduit.
+
+[Performance commerciale](https://www.abhynk.com/performance-commerciale/)
+
+#### Directeur commercial externalisé
+
+Quelques jours par mois dans l’entreprise, avec un passage de relais écrit dans le mandat.
+
+[Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/)
+
+#### Intégrateur HubSpot à Lille
+
+Un CRM (logiciel de suivi des clients et des ventes) configuré sur votre parcours de vente, et une équipe formée sur ses dossiers.
+
+[Intégration HubSpot](https://www.abhynk.com/integration-hubspot/)
+
+#### Consultant RevOps à Lille
+
+RevOps : le pilotage commun des ventes, du marketing et du service client, sur les mêmes données.
+
+[Conseil RevOps](https://www.abhynk.com/conseil-revops/)
+
+#### Consultant IA à Lille
+
+Une tâche fréquente, un pilote mesuré, un responsable qui valide chaque résultat de l’IA (intelligence artificielle).
+
+[Conseil en IA pour PME](https://www.abhynk.com/conseil-ia-pme/)
+
+### Ce que change un cabinet proche de vous
+
+#### Le terrain d’abord
+
+Écouter les appels, accompagner les visites, participer à la revue d’affaires. Une transformation commerciale se voit dans l’équipe, pas dans un rapport.
+
+#### Un interlocuteur unique
+
+La personne qui défend l’arbitrage devant la direction est celle qui travaille ensuite avec vos commerciaux.
+
+#### Un ancrage régional
+
+ABHYNK représente KREANCIA, spécialiste du poste client, en Hauts-de-France et en Île-de-France. Yann Hallosserie a travaillé au cabinet du maire de Lille.
+
+#### Informations pratiques
+
+**Siège :** 14 rue Desmazières, 59800 Lille
+
+**Téléphone :** 06 08 23 94 74
+
+**Zone d’intervention :** Lille et sa métropole, Hauts-de-France, Paris et Île-de-France. Déplacements en France et dans l’Union européenne.
+
+[Choisir un créneau avec Yann](https://www.abhynk.com/contact/#rendez-vous)
+
+Étiquette : Mission du cabinet.
+
+#### Exemple : un réseau de résidences services seniors
+
+Diagnostic, pipeline unique dans le CRM, formation, coaching chaque semaine sur le terrain, cellule d’appels.
+
+Taux de transformation des visites porté à plus de 24 % en 120 jours, contre environ 9 % l’été.
+
+[Lire le cas complet](https://www.abhynk.com/cas-pratiques/#residences-seniors)
+
+### Questions fréquentes
+
+**Intervenez-vous en dehors de la métropole lilloise ?**
+
+Oui. Nous travaillons dans les Hauts-de-France, à Paris et en Île-de-France, et nous nous déplaçons en France et dans l’Union européenne selon la mission.
+
+**Comment demander un audit commercial dans les Hauts-de-France ?**
+
+Décrivez votre situation en quelques lignes ou appelez Yann Hallosserie. La première séance de diagnostic est offerte. Elle dit si un audit est utile, et sur quel périmètre.
+
+**À quelles entreprises s’adresse le cabinet ?**
+
+D’abord aux PME qui vendent à d’autres entreprises et dont le dirigeant reste indispensable à chaque vente importante. Aussi aux directions d’ETI qui ont le même problème à plus grande échelle.
 
 ---
 
@@ -477,6 +1349,8 @@ Chaque cas suit le même fil : la situation de départ, la décision, le travail
 - Fédérer et actionner un réseau de partenaires sur le projet du bien vieillir.
 - Ancrer au cœur du métier les gestes de reporting.
 
+[Notre conseil en performance commerciale](https://www.abhynk.com/performance-commerciale/)
+
 Étiquette : Mission du cabinet. Thème : Outils de pilotage.
 
 ### Un réseau de boutiques en distribution télécom
@@ -489,6 +1363,8 @@ Chaque cas suit le même fil : la situation de départ, la décision, le travail
 
 **Résultat.** Un management conforté, avec une transparence totale et immédiate sur la performance des équipes.
 
+[Notre conseil RevOps et pilotage](https://www.abhynk.com/conseil-revops/)
+
 Étiquette : Mission du cabinet, en cours. Thème : Lancer une offre.
 
 ### Une équipe de vente en agroalimentaire
@@ -500,6 +1376,8 @@ Chaque cas suit le même fil : la situation de départ, la décision, le travail
 **Mesure suivie.** Part des magasins qui repassent commande dans les 30 jours suivant la livraison.
 
 **Résultat.** Confidentiel.
+
+[Notre conseil go-to-market](https://www.abhynk.com/go-to-market/)
 
 Étiquette : Démonstration sur données fictives. Thème : IA contrôlée.
 
@@ -607,6 +1485,8 @@ Charte d’usage de l’IA, fiche de registre RGPD, accord de traitement des don
 
 **Outils.** HubSpot maîtrisé. Pratique de Salesforce, Zoho, Pipedrive, Dynamics, Power BI, Make, n8n et Zapier. RevOps (revenue operations) : la vente, le marketing et le service travaillent sur les mêmes données.
 
+En savoir plus : [intégration HubSpot](https://www.abhynk.com/integration-hubspot/), [conseil RevOps](https://www.abhynk.com/conseil-revops/), [conseil en IA pour PME](https://www.abhynk.com/conseil-ia-pme/).
+
 ### Le test de sortie
 
 Votre responsable ouvre sa vue, repère les demandes bloquées, en choisit trois, attribue une action et vérifie la semaine suivante ce qui a changé. Il sait expliquer pourquoi un dossier reste ouvert ou se ferme.
@@ -684,7 +1564,9 @@ Des consultants indépendants, chacun à la tête de sa propre structure. Yann y
 
 **Direction de transition.** La responsabilité d’un périmètre défini, avec une délégation écrite.
 
-Dans les trois cas, le mandat précise les décisions déléguées, les moyens et les conditions du passage de relais.
+[Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/) : quelques jours par mois, pour une PME.
+
+Dans tous les cas, le mandat précise les décisions déléguées, les moyens et les conditions du passage de relais.
 
 ### Les autres membres du collectif
 
@@ -761,7 +1643,7 @@ Partenariat · Hauts-de-France et Île-de-France
 
 Encaisser vos factures échues tout en préservant la relation commerciale.
 
-KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit que vous accordez à vos clients, de la facture à l’encaissement. Elle accompagne les entreprises, de la TPE (très petite entreprise) à l’ETI (entreprise de taille intermédiaire), dans la sécurisation de leur poste client : l’ensemble des factures que vos clients vous doivent.
+KREANCIA est un prestataire de services en crédit management, c’est-à-dire la gestion du crédit que vous accordez à vos clients, de la facture à l’encaissement. Elle accompagne les entreprises, de la TPE (très petite entreprise) à l’ETI (entreprise de taille intermédiaire), dans la sécurisation de leur poste client : l’ensemble des factures que vos clients vous doivent. Pour comprendre les délais et les leviers, lisez notre page sur l’[optimisation du poste client](https://www.abhynk.com/optimisation-poste-client/).
 
 ### Les situations que KREANCIA prend en charge
 
@@ -863,6 +1745,8 @@ Votre responsable ouvre sa vue, repère les affaires bloquées, en choisit trois
 ### Les limites
 
 Dix affaires ne font pas une statistique. Elles montrent où regarder, pas ce que donnera le trimestre. Si les données manquent, la première étape les reconstitue sur un échantillon.
+
+Cet exercice est le point de départ de notre [audit commercial pour PME](https://www.abhynk.com/audit-commercial-pme/).
 
 Vous voulez faire l’exercice sur vos dix dernières affaires ?
 
