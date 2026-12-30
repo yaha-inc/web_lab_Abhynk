@@ -12,8 +12,32 @@ SITE = "https://www.abhynk.com"
 REPO = pathlib.Path(__file__).resolve().parents[2]
 FRAG = pathlib.Path(__file__).parent / "pages"
 
+# Pages d'expertise : adresse -> (libellé des liens, phrase courte des liens « À voir aussi »).
+# Une page = une requête principale (voir README.md, « Référencement »).
+EXPERTISES = {
+    "/audit-commercial-pme/": ("Audit commercial PME", "Dix affaires étudiées, des priorités à 90 jours."),
+    "/performance-commerciale/": ("Performance commerciale", "Structurer l’équipe et rendre les ventes plus prévisibles."),
+    "/go-to-market/": ("Go-to-market et lancement d’offre", "Lancer une offre, la tester jusqu’au réachat, puis décider."),
+    "/direction-commerciale-externalisee/": ("Direction commerciale externalisée", "Quelques jours par mois, avec un passage de relais écrit."),
+    "/conseil-revops/": ("Conseil RevOps", "Ventes et marketing sur les mêmes données."),
+    "/integration-hubspot/": ("Intégration HubSpot", "Un CRM configuré, des données reprises, une équipe formée."),
+    "/conseil-ia-pme/": ("Conseil en IA pour PME", "Une tâche fréquente, un pilote mesuré, un contrôle humain."),
+    "/conseil-distribution-b2b/": ("Conseil en distribution B2B", "Choisir les canaux et les partenaires qui rapportent."),
+    "/optimisation-poste-client/": ("Optimisation du poste client", "Être payé plus tôt sans perdre vos clients."),
+    "/cabinet-conseil-lille/": ("Cabinet de conseil à Lille", "Un interlocuteur proche, dans les Hauts-de-France."),
+}
+# Autres pages citées dans « À voir aussi ».
+AUTRES = {
+    "/methode/": ("Méthode et outils", "Une démonstration d’assistant IA et ses garde-fous."),
+    "/kreancia/": ("Solutions KREANCIA", "Relance, recouvrement et gestion du poste client."),
+}
+MENU_MISSIONS = [
+    ("Stratégie et ventes", ["/audit-commercial-pme/", "/performance-commerciale/", "/go-to-market/", "/direction-commerciale-externalisee/"]),
+    ("CRM et IA", ["/conseil-revops/", "/integration-hubspot/", "/conseil-ia-pme/"]),
+    ("Marchés et trésorerie", ["/conseil-distribution-b2b/", "/optimisation-poste-client/", "/cabinet-conseil-lille/"]),
+]
+
 NAV = [
-    ("/missions/ventes-previsibles/", "Missions", "missions"),
     ("/cas-pratiques/", "Cas pratiques", "cas"),
     ("/methode/", "Méthode et outils", "methode"),
     ("/yann-hallosserie/", "Le réseau", "yann"),
@@ -29,19 +53,44 @@ ORG = {
     "logo": SITE + "/assets/img/logo-abhynk.png",
     "image": SITE + "/assets/img/og-abhynk.png",
     "slogan": "Where Excellence Meets Change",
-    "description": "Conseil en stratégie commerciale pour les dirigeants de PME et d’ETI, de la décision jusqu’au travail des équipes, avec le CRM et l’IA sous contrôle humain.",
+    "description": "Conseil en stratégie et performance commerciale pour les dirigeants de PME et d’ETI, de la décision jusqu’au travail des équipes, avec le CRM et l’IA sous contrôle humain.",
     "telephone": "+33608239474",
     "address": {"@type": "PostalAddress", "streetAddress": "14 rue Desmazières", "postalCode": "59800",
-                "addressLocality": "Lille", "addressCountry": "FR"},
-    "areaServed": ["Lille", "Paris", "France"],
+                "addressLocality": "Lille", "addressRegion": "Hauts-de-France", "addressCountry": "FR"},
+    "areaServed": ["Lille", "Hauts-de-France", "Paris", "Île-de-France", "France"],
+    "knowsAbout": ["Stratégie commerciale", "Performance commerciale", "Go-to-market", "RevOps", "CRM HubSpot",
+                   "Intelligence artificielle appliquée aux PME", "Direction commerciale externalisée",
+                   "Distribution B2B", "Poste client"],
     "founder": {"@type": "Person", "@id": SITE + "/yann-hallosserie/#yann", "name": "Yann Hallosserie"},
 }
 
 def jsonld(data):
     return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=1) + "\n</script>\n"
 
-def entete(courant):
-    lignes = []
+def menu_missions(courant, chemin):
+    """Sous-menu « Missions » : les pages d'expertise, rangées en trois groupes."""
+    groupes = []
+    for titre, adresses in MENU_MISSIONS:
+        liens = []
+        for a in adresses:
+            cur = ' aria-current="page"' if a == chemin else ""
+            liens.append(f'              <li><a href="{a}"{cur}>{EXPERTISES[a][0]}</a></li>')
+        groupes.append(f"""          <div class="sous-menu__groupe">
+            <p>{titre}</p>
+            <ul>
+{chr(10).join(liens)}
+            </ul>
+          </div>""")
+    actif = " nav-missions--active" if courant == "missions" else ""
+    return f"""        <li class="nav-missions{actif}">
+          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
+          <div id="sous-menu-missions" class="sous-menu">
+{chr(10).join(groupes)}
+          </div>
+        </li>"""
+
+def entete(courant, chemin=None):
+    lignes = [menu_missions(courant, chemin)]
     for href, libelle, cle in NAV:
         cur = ' aria-current="page"' if cle == courant else ""
         lignes.append(f'        <li><a href="{href}"{cur}>{libelle}</a></li>')
@@ -62,7 +111,10 @@ def entete(courant):
 </header>
 """
 
-def pied(courant):
+def pied(courant, chemin=None):
+    expertises = "\n".join(
+        f'        <li><a href="{a}"' + (' aria-current="page"' if a == chemin else "") + f'>{libelle}</a></li>'
+        for a, (libelle, _) in EXPERTISES.items())
     def lien(href, libelle, cle):
         cur = ' aria-current="page"' if cle == courant else ""
         return f'        <li><a href="{href}"{cur}>{libelle}</a></li>'
@@ -83,6 +135,12 @@ def pied(courant):
         <p>Yann Hallosserie est aussi cofondateur de Marguerite Consulting, collectif de consultants en IT, retail et tech.</p>
       </div>
     </div>
+    <nav class="pied__expertises" aria-label="Expertises">
+      <p>Expertises</p>
+      <ul>
+{expertises}
+      </ul>
+    </nav>
     <nav aria-label="Liens utiles">
       <ul>
 {liens}
@@ -127,6 +185,15 @@ def version(fichier):
     """Empreinte courte du fichier, ajoutée à son adresse pour que les navigateurs prennent la nouvelle version."""
     return hashlib.sha256((REPO / fichier).read_bytes()).hexdigest()[:8]
 
+def insecables(corps):
+    """Espaces insécables avant : ; ? ! » % € et après « : la ponctuation ne passe plus seule à la ligne."""
+    morceaux = re.split(r"(<[^>]+>)", corps)
+    for i in range(0, len(morceaux), 2):
+        t = re.sub(r" (?=[:;?!»%€])", "\u00a0", morceaux[i])
+        t = re.sub(r"« ", "«\u00a0", t)
+        morceaux[i] = re.sub(r"(?<=\d) (?=(?:\d{3}\b|M€|M£|jours\b))", "\u00a0", t)
+    return "".join(morceaux)
+
 def page(chemin, sortie, titre, description, nav, corps, donnees=None, robots=None, og_type="website"):
     assert len(titre) <= 65, (titre, len(titre))
     assert len(description) <= 160, (chemin, len(description))
@@ -163,12 +230,12 @@ def page(chemin, sortie, titre, description, nav, corps, donnees=None, robots=No
 <script src="/assets/js/site.js?v={version('assets/js/site.js')}" defer></script>
 {ld}</head>
 <body>
-{entete(nav)}
+{entete(nav, chemin)}
 <main id="contenu">
-{corps.strip()}
+{insecables(corps.strip())}
 </main>
 
-{pied(nav)}</body>
+{pied(nav, chemin)}</body>
 </html>
 """
     cible = REPO / sortie
@@ -183,8 +250,25 @@ def illustration(m):
     svg = (ILLUS / (m.group(1) + ".svg")).read_text(encoding="utf-8").strip()
     return f'<figure class="hero__illustration">{svg}</figure>'
 
+def fil(m):
+    """Remplace {{FIL:libellé}} par le fil d'Ariane de la page."""
+    return ('<div class="conteneur fil">\n  <nav class="fil-ariane" aria-label="Fil d’Ariane">\n    <ol>\n'
+            f'      <li><a href="/">Accueil</a></li>\n      <li aria-current="page">{m.group(1)}</li>\n'
+            '    </ol>\n  </nav>\n</div>')
+
+def voisines(m):
+    """Remplace {{VOISINES:/a/,/b/}} par les liens vers les pages voisines."""
+    cartes = []
+    for a in m.group(1).split(","):
+        libelle, phrase = {**EXPERTISES, **AUTRES}[a]
+        cartes.append(f'      <li><a href="{a}">{libelle}</a> <span>{phrase}</span></li>')
+    return ('<section class="section section--serree">\n  <div class="conteneur">\n    <h2>À voir aussi</h2>\n'
+            '    <ul class="expertises">\n' + "\n".join(cartes) + "\n    </ul>\n  </div>\n</section>")
+
 def frag(nom):
     texte = (FRAG / nom).read_text(encoding="utf-8")
+    texte = re.sub(r"\{\{FIL:([^}]+)\}\}", fil, texte)
+    texte = re.sub(r"\{\{VOISINES:([^}]+)\}\}", voisines, texte)
     return re.sub(r"\{\{ILLUSTRATION:([a-z0-9-]+)\}\}", illustration, texte)
 
 if __name__ == "__main__":

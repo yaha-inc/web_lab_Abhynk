@@ -7,11 +7,22 @@ ErrorDocument 404 /404.html
 RedirectMatch 404 ^/(outils(/|$)|README\.md$)
 
 # Anciennes adresses du site vers les nouvelles (redirections permanentes)
-Redirect 301 /services.html /missions/ventes-previsibles/
+# V2.5 (décembre 2026) : une page par requête principale.
+RedirectMatch 301 ^/missions/ventes-previsibles/?(index\.html)?$ /performance-commerciale/
+RedirectMatch 301 ^/missions/lancer-une-offre/?(index\.html)?$ /go-to-market/
+RedirectMatch 301 ^/missions/ia-controlee/?(index\.html)?$ /conseil-ia-pme/
+RedirectMatch 301 ^/missions/?$ /performance-commerciale/
+# Ancien site HubSpot : adresses encore connues de Google, et anciens liens d'agenda.
+RedirectMatch 301 ^/fr(/.*)?$ /
+RedirectMatch 301 ^/blog/author/yann-hallosserie/?$ /yann-hallosserie/
+RedirectMatch 301 ^/blog(/.*)?$ /actualites/
+RedirectMatch 302 ^/meetings/yhallosserie/kreancia-par-abhynkl/?$ https://meetings-eu1.hubspot.com/yhallosserie/kreancia-par-abhynkl
+RedirectMatch 302 ^/meetings/yhallosserie(/.*)?$ https://meetings-eu1.hubspot.com/yhallosserie
+# Tout premier gabarit
+Redirect 301 /services.html /performance-commerciale/
 Redirect 301 /about.html /yann-hallosserie/
 Redirect 301 /contact.html /contact/
 Redirect 301 "/Mon site vitrine.html" /
-RedirectMatch 301 ^/missions/?$ /missions/ventes-previsibles/
 
 # Forcer HTTPS et l'adresse avec www : à activer une fois le certificat SSL en place sur OVH.
 # <IfModule mod_rewrite.c>

@@ -1,6 +1,6 @@
 # Site abhynk.com
 
-Version 2.4 du 20 décembre 2026.
+Version 2.5 du 30 décembre 2026 (référencement : une page par requête principale).
 
 Site statique d’ABHYNK, pensé pour un hébergement mutualisé OVH (Apache). Pas de serveur applicatif :
 les demandes de contact partent directement vers un formulaire HubSpot, et la mesure d’audience
@@ -11,9 +11,16 @@ les demandes de contact partent directement vers un formulaire HubSpot, et la me
 | Adresse | Fichier source du texte |
 | --- | --- |
 | `/` | `outils/generateur/pages/accueil.html` |
-| `/missions/ventes-previsibles/` | `outils/generateur/pages/mission-ventes.html` |
-| `/missions/lancer-une-offre/` | `outils/generateur/pages/mission-offre.html` |
-| `/missions/ia-controlee/` | `outils/generateur/pages/mission-ia.html` |
+| `/audit-commercial-pme/` | `outils/generateur/pages/expertise-audit.html` |
+| `/performance-commerciale/` | `outils/generateur/pages/expertise-performance.html` (avant la V2.5 : `/missions/ventes-previsibles/`) |
+| `/go-to-market/` | `outils/generateur/pages/expertise-go-to-market.html` (avant : `/missions/lancer-une-offre/`) |
+| `/direction-commerciale-externalisee/` | `outils/generateur/pages/expertise-direction.html` |
+| `/conseil-revops/` | `outils/generateur/pages/expertise-revops.html` |
+| `/integration-hubspot/` | `outils/generateur/pages/expertise-hubspot.html` |
+| `/conseil-ia-pme/` | `outils/generateur/pages/expertise-ia.html` (avant : `/missions/ia-controlee/`) |
+| `/conseil-distribution-b2b/` | `outils/generateur/pages/expertise-distribution.html` |
+| `/optimisation-poste-client/` | `outils/generateur/pages/expertise-poste-client.html` |
+| `/cabinet-conseil-lille/` | `outils/generateur/pages/cabinet-lille.html` |
 | `/cas-pratiques/` | `outils/generateur/pages/cas.html` |
 | `/methode/` | `outils/generateur/pages/methode.html` |
 | `/yann-hallosserie/` | `outils/generateur/pages/yann.html` |
@@ -24,6 +31,30 @@ les demandes de contact partent directement vers un formulaire HubSpot, et la me
 | `/actualites/dix-affaires-recentes/` | `outils/generateur/pages/article.html` |
 | `/confidentialite/` | `outils/generateur/pages/confidentialite.html` |
 | `/404.html` | `outils/generateur/pages/404.html` |
+
+## Référencement
+
+Une page vise une requête principale. Ne pas donner la même requête à deux pages : elles se feraient concurrence dans Google.
+
+| Page | Requête principale | Requêtes secondaires |
+| --- | --- | --- |
+| `/` | conseil en stratégie et performance commerciale | cabinet de conseil en stratégie commerciale |
+| `/audit-commercial-pme/` | audit commercial PME | diagnostic commercial PME, audit force de vente |
+| `/performance-commerciale/` | consultant performance commerciale | structurer une équipe commerciale, accompagnement développement commercial |
+| `/go-to-market/` | consultant go-to-market | lancement d’offre, mise sur le marché, nouveau marché |
+| `/direction-commerciale-externalisee/` | direction commerciale externalisée | directeur commercial à temps partagé |
+| `/conseil-revops/` | consultant RevOps | alignement marketing et ventes, tableau de bord commercial |
+| `/integration-hubspot/` | intégrateur HubSpot (Lille) | audit CRM, automatisation des processus commerciaux |
+| `/conseil-ia-pme/` | consultant IA PME | audit IA, formation IA, prospection et IA |
+| `/conseil-distribution-b2b/` | consultant distribution B2B | category management, omnicanal B2B, retail |
+| `/optimisation-poste-client/` | optimisation du poste client | réduire le DSO, optimiser le BFR |
+| `/cabinet-conseil-lille/` | cabinet conseil PME Lille | consultant IA, RevOps, stratégie commerciale à Lille |
+
+- Une seule page locale : des pages presque identiques par ville peuvent être traitées par Google comme des pages satellites.
+- Les volumes de recherche ne sont pas mesurés (unités API Semrush insuffisantes en décembre 2026).
+- Douze questions de dirigeants ont leur réponse dans ces pages ; la page Actualités les réunit. Un lien `…/#identifiant` ouvre la bonne réponse.
+- Menu « Missions », pied de page et liens « À voir aussi » (`{{VOISINES:…}}`) : listes en tête de `outils/generateur/build.py`.
+- Adresse changée ou page retirée : ajouter une redirection permanente dans `.htaccess`.
 
 ## Modifier une page
 

@@ -1,19 +1,19 @@
 # ABHYNK
 
-> ABHYNK est un cabinet de conseil en stratégie commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
+> ABHYNK est un cabinet de conseil en stratégie et performance commerciale pour les dirigeants de PME (petites et moyennes entreprises) et d’ETI (entreprises de taille intermédiaire), basé à Lille et à Paris. Fondé et présidé par Yann Hallosserie, il travaille du comité de direction jusqu’au terrain, avec le CRM (logiciel de suivi des clients et des ventes) et l’IA (intelligence artificielle) sous contrôle humain. Signature : « Where Excellence Meets Change ».
 
-Accroche du site : « Votre stratégie commerciale doit se voir dans le travail de vos équipes. »
+Accroche du site : « Accélérez votre croissance. Structurez vos ventes. Faites de l’IA un levier de performance. » Principe de travail : la stratégie commerciale doit se voir dans le travail des équipes.
 
 Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Le cabinet conjugue vision stratégique, engagement opérationnel, intelligence artificielle et RevOps (pilotage commun des ventes, du marketing et du service client) pour accélérer la performance et rendre les équipes autonomes.
 
-Site en français. Fichier mis à jour le 20 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
+Site en français. Fichier mis à jour le 30 décembre 2026. Texte intégral des pages : https://www.abhynk.com/llms-full.txt
 
 ### L’essentiel
 
 - Pour qui : les dirigeants de PME B2B (qui vendent à d’autres entreprises), en particulier quand chaque vente importante passe encore par le dirigeant ; les directions d’ETI qui vivent la même situation à plus grande échelle.
-- Où : Lille et Paris, en France et dans l’Union européenne.
+- Où : Lille et les Hauts-de-France, Paris et l’Île-de-France ; déplacements en France et dans l’Union européenne.
 - Trois missions : rendre les ventes plus prévisibles ; lancer une offre et obtenir des ventes répétées ; faire gagner du temps avec une IA contrôlée. Chaque mission fixe une mesure au départ et se termine par un test de sortie.
-- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
+- Trois façons de travailler ensemble : conseil (un arbitrage préparé et défendu devant la direction) ; conduite de projet (la coordination des métiers et des outils jusqu’à la mise en service) ; direction commerciale déléguée, c’est-à-dire externalisée, à temps partagé (un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat).
 - Ce qu’il faut au départ : un décideur disponible, une équipe accessible, un problème économique identifiable, une mesure de départ. Si les données manquent, la première étape les reconstitue sur un échantillon.
 - Premier contact : une première séance de diagnostic, offerte.
 - Prix : il dépend de la charge estimée (jours de conseil, forfait mensuel ou formation). Il est fixé après le premier échange, une fois le périmètre connu.
@@ -72,9 +72,19 @@ Président fondateur d’ABHYNK. Une carrière de dirigeant en direction génér
 
 Trois situations de dirigeant, chacune avec sa mission et sa mesure.
 
-- [Rendre les ventes plus prévisibles](https://www.abhynk.com/missions/ventes-previsibles/): structurer l’équipe commerciale d’une PME. On part de dix affaires récentes (gagnées, perdues ou bloquées), puis on revoit avec l’équipe les étapes de vente, le CRM et la revue d’affaires. Mesure : écart entre la prévision et les ventes réalisées.
-- [Lancer une offre et obtenir des ventes répétées](https://www.abhynk.com/missions/lancer-une-offre/): comparer les canaux, le coût de service et la marge du partenaire, tester sur quelques comptes jusqu’au réachat, puis décider d’étendre, d’adapter ou d’arrêter. Mesure : réachat sur les comptes tests.
-- [Faire gagner du temps avec une IA contrôlée](https://www.abhynk.com/missions/ia-controlee/): partir d’une tâche fréquente, un atelier, puis un pilote avec des critères d’acceptation ; un responsable valide chaque résultat. Mesure : minutes gagnées après validation et part des corrections importantes.
+- [Performance commerciale](https://www.abhynk.com/performance-commerciale/): rendre les ventes plus prévisibles et structurer l’équipe commerciale d’une PME. On part de dix affaires récentes (gagnées, perdues ou bloquées), puis on revoit avec l’équipe les étapes de vente, le CRM et la revue d’affaires. Mesure : écart entre la prévision et les ventes réalisées.
+- [Go-to-market et lancement d’offre](https://www.abhynk.com/go-to-market/): comparer les canaux, le coût de service et la marge du partenaire, tester sur quelques comptes jusqu’au réachat, puis décider d’étendre, d’adapter ou d’arrêter. Mesure : réachat sur les comptes tests.
+- [Conseil en IA pour PME](https://www.abhynk.com/conseil-ia-pme/): partir d’une tâche fréquente, un atelier, puis un pilote avec des critères d’acceptation ; un responsable valide chaque résultat. Mesure : minutes gagnées après validation et part des corrections importantes.
+
+## Autres expertises
+
+- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/): entretiens, dix affaires étudiées, données de vente ; une note d’arbitrage et des priorités à 90 jours. La première séance de diagnostic est offerte, l’audit complet est une mission de conseil.
+- [Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/): un directeur commercial à temps partagé, quelques jours par mois, avec un passage de relais écrit dans le mandat. Nom de l’offre : direction commerciale déléguée.
+- [Conseil RevOps](https://www.abhynk.com/conseil-revops/): étapes communes, données partagées et tableau de bord entre ventes, marketing et service client.
+- [Intégration HubSpot](https://www.abhynk.com/integration-hubspot/): audit du CRM, configuration, reprise des données, automatisations et formation.
+- [Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/): marge par canal, réseau de distributeurs, gamme, omnicanal ; test sur quelques comptes avant d’étendre.
+- [Optimisation du poste client](https://www.abhynk.com/optimisation-poste-client/): comprendre et réduire le délai de paiement (DSO) et le besoin en fonds de roulement (BFR), avec les solutions de KREANCIA.
+- [Cabinet de conseil à Lille](https://www.abhynk.com/cabinet-conseil-lille/): ce que fait ABHYNK pour les PME et les ETI de Lille et des Hauts-de-France, adresse et zone d’intervention.
 
 ## Preuves, méthode et réseau
 
@@ -93,7 +103,7 @@ KREANCIA est un prestataire de services en crédit management, c’est-à-dire l
 
 ## Articles
 
-- [Actualités](https://www.abhynk.com/actualites/): articles courts tirés du terrain sur la stratégie commerciale des PME, le CRM et l’IA, et nouvelles du cabinet.
+- [Actualités](https://www.abhynk.com/actualites/): articles courts tirés du terrain sur la stratégie commerciale des PME, le CRM et l’IA, et nouvelles du cabinet. La page réunit aussi douze questions de dirigeants, avec un lien vers chaque réponse.
 - [Pourquoi partir de dix affaires récentes pour comprendre vos ventes](https://www.abhynk.com/actualites/dix-affaires-recentes/): la méthode, ce qu’on en tire et ses limites, par Yann Hallosserie.
 
 ## Contact

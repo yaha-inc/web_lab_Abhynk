@@ -2,9 +2,9 @@
 import re, datetime
 
 ONGLETS_MISSIONS = [
-    ("/missions/ventes-previsibles/", "Ventes plus prévisibles"),
-    ("/missions/lancer-une-offre/", "Lancer une offre"),
-    ("/missions/ia-controlee/", "IA contrôlée"),
+    ("/performance-commerciale/", "Ventes plus prévisibles"),
+    ("/go-to-market/", "Lancer une offre"),
+    ("/conseil-ia-pme/", "IA contrôlée"),
 ]
 
 def onglets(courant):
@@ -30,7 +30,7 @@ FORMATS = """<div>
       <ul class="liste" style="margin-top: 16px;">
         <li><strong>Conseil.</strong> <span class="texte-doux">Un arbitrage préparé et défendu devant la direction.</span></li>
         <li><strong>Conduite de projet.</strong> <span class="texte-doux">La coordination des métiers et des outils jusqu’à la mise en service.</span></li>
-        <li><strong>Direction commerciale déléguée.</strong> <span class="texte-doux">Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.</span></li>
+        <li><strong><a href="/direction-commerciale-externalisee/">Direction commerciale déléguée</a>.</strong> <span class="texte-doux">Un forfait de jours par mois : pilotage commercial, marketing et CRM, avec un passage de relais écrit dans le mandat.</span></li>
       </ul>
     </div>"""
 
@@ -55,6 +55,11 @@ def service_ld(chemin, nom, description):
     return {"@type": "Service", "@id": SITE + chemin + "#service", "name": nom, "description": description,
             "provider": {"@id": SITE + "/#abhynk"}, "areaServed": "FR", "url": SITE + chemin}
 
+def fil_ld(chemin, libelle):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": SITE + "/"},
+        {"@type": "ListItem", "position": 2, "name": libelle, "item": SITE + chemin}]}
+
 YANN = {
     "@type": "Person",
     "@id": SITE + "/yann-hallosserie/#yann",
@@ -73,33 +78,67 @@ pages = []
 
 # Accueil
 pages.append(page("/", "index.html",
-    "Conseil en stratégie commerciale pour PME et ETI | ABHYNK",
-    "Aux côtés des dirigeants de PME et d’ETI, ABHYNK transforme les opportunités de croissance en activités rentables et durables. Lille et Paris.",
+    "Conseil en stratégie et performance commerciale PME | ABHYNK",
+    "Cabinet de conseil en stratégie et performance commerciale pour PME et ETI, à Lille et Paris. De la décision au terrain, avec le CRM et l’IA sous contrôle.",
     "accueil", frag("accueil.html") + appel(), donnees=[ORG, {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "ABHYNK", "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#abhynk"}}]))
 
-# Missions
-MISSIONS = [
-    ("mission-ventes.html", "/missions/ventes-previsibles/", "missions/ventes-previsibles/index.html",
-     "Structurer l’équipe commerciale d’une PME | ABHYNK",
-     "Des ventes plus prévisibles : dix affaires étudiées, étapes de vente et CRM revus avec l’équipe, revue d’affaires conduite par votre manager.",
-     "Rendre les ventes plus prévisibles", "ventes"),
-    ("mission-offre.html", "/missions/lancer-une-offre/", "missions/lancer-une-offre/index.html",
-     "Lancer une offre B2B et obtenir des réachats | ABHYNK",
-     "Lancer une offre B2B : canaux comparés, coût de service, marge du partenaire, test sur quelques comptes jusqu’au réachat. Puis étendre ou arrêter.",
-     "Lancer une offre et obtenir des ventes répétées", "offre"),
-    ("mission-ia.html", "/missions/ia-controlee/", "missions/ia-controlee/index.html",
-     "IA pour les PME : du temps gagné, sous contrôle | ABHYNK",
-     "IA pour les PME : une tâche fréquente, un pilote avec critères d’acceptation, un responsable qui valide chaque résultat. Le gain se mesure, correction incluse.",
-     "Faire gagner du temps avec une IA contrôlée", "ia"),
+# Pages d'expertise : une requête principale par page (voir README.md, « Référencement »).
+# (fichier, adresse, titre Google, description Google, nom du service, enjeu présélectionné dans le formulaire)
+PAGES_EXPERTISE = [
+    ("expertise-audit.html", "/audit-commercial-pme/",
+     "Audit commercial PME : où vos ventes se bloquent | ABHYNK",
+     "Audit commercial pour PME et ETI : dix affaires étudiées, force de vente et CRM examinés, priorités à 90 jours. Première séance de diagnostic offerte.",
+     "Audit commercial PME", "ventes"),
+    ("expertise-performance.html", "/performance-commerciale/",
+     "Consultant performance commerciale pour PME et ETI | ABHYNK",
+     "Structurer l’équipe commerciale d’une PME et rendre les ventes plus prévisibles : dix affaires étudiées, étapes de vente, CRM et revue d’affaires.",
+     "Conseil en performance commerciale", "ventes"),
+    ("expertise-go-to-market.html", "/go-to-market/",
+     "Consultant go-to-market : lancer une offre B2B | ABHYNK",
+     "Stratégie go-to-market B2B : canaux comparés, coût de service, marge du partenaire, test sur quelques comptes jusqu’au réachat. Puis étendre ou arrêter.",
+     "Conseil go-to-market et lancement d’offre", "offre"),
+    ("expertise-direction.html", "/direction-commerciale-externalisee/",
+     "Direction commerciale externalisée pour PME | ABHYNK",
+     "Un directeur commercial à temps partagé, quelques jours par mois : pilotage des ventes, coaching de l’équipe, CRM et passage de relais écrit. Lille et Paris.",
+     "Direction commerciale externalisée", "ventes"),
+    ("expertise-revops.html", "/conseil-revops/",
+     "Consultant RevOps pour PME : ventes et marketing | ABHYNK",
+     "Conseil RevOps pour PME et ETI : étapes de vente communes, données partagées, prévisions fiables et tableau de bord commercial. Lille et Paris.",
+     "Conseil RevOps", "ventes"),
+    ("expertise-hubspot.html", "/integration-hubspot/",
+     "Intégrateur HubSpot à Lille pour PME et ETI | ABHYNK",
+     "Audit CRM, intégration HubSpot, reprise des données, automatisations et formation : un CRM que vos commerciaux utilisent. Lille, Hauts-de-France, Paris.",
+     "Intégration HubSpot", "ventes"),
+    ("expertise-ia.html", "/conseil-ia-pme/",
+     "Consultant IA pour PME : un gain de temps mesuré | ABHYNK",
+     "Conseil en IA pour PME : audit des tâches, pilote mesuré, intégration aux outils et formation. Un responsable valide chaque résultat. Lille et Paris.",
+     "Conseil en IA pour PME", "ia"),
+    ("expertise-distribution.html", "/conseil-distribution-b2b/",
+     "Consultant distribution B2B et stratégie retail | ABHYNK",
+     "Conseil en stratégie de distribution B2B : marge par canal, réseau de distributeurs, gamme, omnicanal. Tester sur quelques comptes, puis étendre.",
+     "Conseil en distribution B2B", "offre"),
+    ("expertise-poste-client.html", "/optimisation-poste-client/",
+     "Optimisation du poste client : réduire votre DSO | ABHYNK",
+     "Réduire les délais de paiement et le BFR de votre PME sans perdre vos clients : mesurer, prévenir, relancer. Audit du poste client offert, 30 minutes.",
+     "Optimisation du poste client", "kreancia"),
+    ("cabinet-lille.html", "/cabinet-conseil-lille/",
+     "Cabinet de conseil pour PME à Lille | ABHYNK",
+     "Cabinet de conseil pour PME et ETI à Lille et dans les Hauts-de-France : stratégie commerciale, audit, HubSpot, RevOps et IA, sur le terrain.",
+     None, None),
 ]
-for nom, chemin, sortie, titre, desc, nom_service, enjeu in MISSIONS:
+AVEC_ONGLETS = {a for a, _ in ONGLETS_MISSIONS}
+for nom, chemin, titre, desc, service, enjeu in PAGES_EXPERTISE:
     corps = mission(nom, chemin)
-    donnees = [service_ld(chemin, nom_service, desc)]
+    # Sur la page de Lille, la fiche complète du cabinet (adresse, téléphone, zone) remplace la fiche de service.
+    donnees = [service_ld(chemin, service, desc)] if service else [ORG]
+    if chemin not in AVEC_ONGLETS:
+        donnees.append(fil_ld(chemin, EXPERTISES[chemin][0]))
     faq = faq_ld(corps, chemin)
     if faq:
         donnees.append(faq)
-    pages.append(page(chemin, sortie, titre, desc, "missions",
-        corps + appel(href=f"/contact/?enjeu={enjeu}"), donnees=donnees))
+    lien = f"/contact/?enjeu={enjeu}" if enjeu else "/contact/"
+    pages.append(page(chemin, chemin.strip("/") + "/index.html", titre, desc, "missions",
+        corps + appel(href=lien), donnees=donnees))
 
 pages.append(page("/cas-pratiques/", "cas-pratiques/index.html",
     "Cas pratiques de transformation commerciale | ABHYNK",
@@ -107,7 +146,7 @@ pages.append(page("/cas-pratiques/", "cas-pratiques/index.html",
     "cas", frag("cas.html") + appel()))
 
 pages.append(page("/methode/", "methode/index.html",
-    "Consultant HubSpot et RevOps pour PME | ABHYNK",
+    "Méthode de conseil commercial, CRM et IA contrôlée | ABHYNK",
     "Du comité de direction au terrain, sur cinq niveaux. Le CRM HubSpot et l’IA au travail, sous contrôle humain, avec un test de sortie pour chaque mission.",
     "methode", frag("methode.html") + appel()))
 
@@ -117,7 +156,7 @@ pages.append(page("/yann-hallosserie/", "yann-hallosserie/index.html",
     "yann", frag("yann.html") + appel(), donnees=[YANN], og_type="profile"))
 
 pages.append(page("/contact/", "contact/index.html",
-    "Audit commercial PME : parlons de votre enjeu | ABHYNK",
+    "Contact : parlons de votre enjeu commercial | ABHYNK",
     "Décrivez votre enjeu commercial en quelques lignes (ventes, nouvelle offre ou IA) pour accéder à une première séance de diagnostic, offerte.",
     "contact", frag("contact.html")))
 
