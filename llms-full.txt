@@ -291,6 +291,10 @@ L’objectif ne dit pas où les affaires se bloquent. Reprenez dix affaires réc
 
 Commencez par ce que vous avez déjà : vos clients, les demandes reçues, les affaires en cours. Comparez ensuite les segments et les canaux selon leur marge, pas seulement selon leur chiffre d’affaires. Choisissez une ou deux priorités pour 90 jours, avec une mesure de départ et un responsable. Dans un réseau de résidences services seniors, la première décision a été d’améliorer la conversion avant d’acheter plus de visibilité.
 
+**Comment augmenter son chiffre d’affaires sans dégrader sa marge ?**
+
+En suivant la marge affaire par affaire et canal par canal, après remises et coût de service. Un segment qui grossit peut coûter plus qu’il ne rapporte. Fixez une règle de remise, regardez la marge dans la revue d’affaires et concentrez l’équipe sur les segments rentables. C’est un sujet que Yann Hallosserie a dirigé avant ABHYNK : chez RUBIX, la marge a progressé de 4,5 points en 18 mois.
+
 **Faut-il un CRM bien tenu pour faire un audit ?**
 
 Non. Si les données manquent, la première étape les reconstitue sur un échantillon d’affaires récentes.
@@ -303,11 +307,11 @@ Non. Si les données manquent, la première étape les reconstitue sur un échan
 
 ---
 
-## Performance commerciale : rendre vos ventes plus prévisibles
+## Rendre les ventes plus prévisibles
 
 Adresse : https://www.abhynk.com/performance-commerciale/
 
-Consultant en performance commerciale · PME et ETI
+Mission 1 sur 3
 
 Structurer l’équipe commerciale d’une PME pour savoir sur quoi compter à la fin du mois, sans porter vous-même chaque vente importante.
 
@@ -334,26 +338,6 @@ Diagnostic des étapes de vente, priorités à 90 jours, règles de transmission
 #### 3. Installer et transmettre
 
 Refonte du CRM, formation, coaching sur le terrain, revue d’affaires conduite par le manager.
-
-### Notre accompagnement en développement commercial
-
-#### Structurer l’équipe commerciale
-
-Des rôles clairs : qui prend la demande, qui conclut, qui suit le client. Des objectifs que chacun peut expliquer.
-
-[Confier la direction commerciale](https://www.abhynk.com/direction-commerciale-externalisee/)
-
-#### Organiser le développement commercial
-
-Cibles, prospection, cellule d’appels, partenaires. Chaque action a un responsable et une mesure.
-
-[Aligner ventes et marketing](https://www.abhynk.com/conseil-revops/)
-
-#### Redresser une performance en baisse
-
-Trouver l’étape où les affaires se perdent, corriger celle-là d’abord, puis vérifier l’effet avant d’élargir.
-
-[Commencer par un audit commercial](https://www.abhynk.com/audit-commercial-pme/)
 
 #### Ce que vous recevez
 
@@ -393,9 +377,9 @@ Taux de transformation des visites porté à plus de 24 % en 120 jours, contre e
 
 [Lire le cas](https://www.abhynk.com/cas-pratiques/#residences-seniors)
 
-### Questions fréquentes sur la performance commerciale
+### Questions fréquentes
 
-**Comment fiabiliser ses prévisions de ventes B2B ?**
+**Comment fiabiliser les prévisions de ventes d’une PME ?**
 
 En reliant chaque étape de vente à un fait client vérifiable : un échange, un rendez-vous, une décision. Puis en revoyant chaque semaine l’écart entre la prévision et le réalisé.
 
@@ -403,29 +387,19 @@ En reliant chaque étape de vente à un fait client vérifiable : un échange, u
 
 L’activité ne dit pas où les affaires se bloquent. L’étude de dix affaires récentes montre l’étape qui coince et qui doit décider.
 
-**Comment structurer une équipe commerciale ?**
+**Recruter un directeur commercial ou l’externaliser ?**
 
-Dans cet ordre : les cibles, les étapes de vente, les rôles, puis la revue. Décidez d’abord à qui vous vendez. Décrivez ensuite chaque étape par un fait client vérifiable. Dites qui prend la demande, qui conclut et qui suit le client. Enfin, tenez une revue d’affaires chaque semaine, conduite par le manager et non par le dirigeant.
-
-**Comment augmenter son chiffre d’affaires sans dégrader sa marge ?**
-
-En suivant la marge affaire par affaire et canal par canal, après remises et coût de service. Un segment qui grossit peut coûter plus qu’il ne rapporte. Fixez une règle de remise, regardez la marge dans la revue d’affaires et concentrez l’équipe sur les segments rentables. C’est un sujet que Yann Hallosserie a dirigé avant ABHYNK : chez RUBIX, la marge a progressé de 4,5 points en 18 mois.
-
-### À voir aussi
-
-- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
-- [Direction commerciale externalisée](https://www.abhynk.com/direction-commerciale-externalisee/) Quelques jours par mois, avec un passage de relais écrit.
-- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
+Chez ABHYNK, nous pensons que la vraie question est ailleurs : que restera-t-il dans l’entreprise après le départ de la personne ? Nos missions, d’un réseau de résidences services seniors à une agence immobilière en sortie de franchise, suivent un même principe : externaliser pour construire le système commercial, recruter pour le faire vivre. Pipeline, rituels, KPI (indicateurs clés de performance), formation : chaque intervention laisse des outils transmissibles, utilisables dès lundi matin. Résultat : des équipes durablement autonomes.
 
 ---
 
-## Go-to-market : lancer une offre et obtenir des ventes répétées
+## Lancer une offre et obtenir des ventes répétées
 
 Adresse : https://www.abhynk.com/go-to-market/
 
-Consultant go-to-market · PME et ETI
+Mission 2 sur 3
 
-Le go-to-market est la mise sur le marché d’une offre : à qui la vendre, par quel canal, à quel prix. Nous vérifions qu’une nouvelle offre B2B (vendue à des entreprises) se revend avant d’y consacrer une équipe, du premier entretien au réachat.
+Vérifier qu’une nouvelle offre B2B (vendue à des entreprises) se revend avant d’y consacrer une équipe : du premier entretien au réachat, sur quelques comptes tests.
 
 ### Ce que vous vivez
 
@@ -448,22 +422,6 @@ Du premier entretien au réachat. Convaincre l’intermédiaire, puis vérifier 
 #### 3. Décider
 
 Étendre, adapter ou arrêter, à partir du réachat constaté sur les comptes tests.
-
-### Trois lancements, une même stratégie de mise sur le marché
-
-#### Une nouvelle offre
-
-Produit ou service : la promesse, le prix, le parcours de vente et l’argumentaire, testés auprès de vrais acheteurs.
-
-#### Un nouveau marché
-
-Un secteur ou un pays : les concurrents, les premiers comptes à viser et le coût pour les servir.
-
-#### Un nouveau canal
-
-Vente directe, distributeur, enseigne ou site : ce que chaque canal rapporte, une fois sa marge payée.
-
-[Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/)
 
 #### Ce que vous recevez
 
@@ -503,15 +461,7 @@ Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d�
 
 [Lire le cas](https://www.abhynk.com/cas-pratiques/#agroalimentaire)
 
-### Questions fréquentes sur le lancement d’une offre
-
-**Comment réussir le lancement d’une nouvelle offre ?**
-
-Vendez-la d’abord à quelques comptes choisis, avant de la proposer à tous. Écoutez pourquoi ils achètent, et surtout pourquoi ils refusent. Corrigez le prix, le canal ou la promesse. Quand les premiers clients rachètent, formez l’équipe et étendez. S’ils ne rachètent pas, adaptez ou arrêtez : le test a joué son rôle.
-
-**Comment évaluer le potentiel d’un nouveau marché ?**
-
-Comptez les clients que vous pouvez vraiment servir, pas la taille totale du marché. Listez les concurrents et ce que paient les acheteurs aujourd’hui. Calculez le coût pour conquérir et servir un client. Puis interrogez quelques acheteurs et tentez une vente réelle : une commande suivie d’un réachat en dit plus qu’une étude.
+### Questions fréquentes
 
 **Comment savoir si une nouvelle offre B2B mérite une équipe dédiée ?**
 
@@ -520,12 +470,6 @@ En la testant sur quelques comptes jusqu’au réachat. Les premières commandes
 **Pourquoi regarder la marge du distributeur ou du magasin ?**
 
 Parce que c’est lui qui décide de remettre votre offre en rayon ou dans son catalogue. S’il n’y gagne pas assez, le réassort ne vient pas, même quand le client final achète.
-
-### À voir aussi
-
-- [Conseil en distribution B2B](https://www.abhynk.com/conseil-distribution-b2b/) Choisir les canaux et les partenaires qui rapportent.
-- [Audit commercial PME](https://www.abhynk.com/audit-commercial-pme/) Dix affaires étudiées, des priorités à 90 jours.
-- [Performance commerciale](https://www.abhynk.com/performance-commerciale/) Structurer l’équipe et rendre les ventes plus prévisibles.
 
 ---
 
@@ -616,6 +560,10 @@ S’il le fait sans nous, le relais est passé.
 **Recruter un directeur commercial ou l’externaliser ?**
 
 Chez ABHYNK, nous pensons que la vraie question est ailleurs : que restera-t-il dans l’entreprise après le départ de la personne ? Nos missions, d’un réseau de résidences services seniors à une agence immobilière en sortie de franchise, suivent un même principe : externaliser pour construire le système commercial, recruter pour le faire vivre. Pipeline, rituels, KPI (indicateurs clés de performance), formation : chaque intervention laisse des outils transmissibles, utilisables dès lundi matin. Résultat : des équipes durablement autonomes.
+
+**Comment structurer une équipe commerciale ?**
+
+Dans cet ordre : les cibles, les étapes de vente, les rôles, puis la revue. Décidez d’abord à qui vous vendez. Décrivez ensuite chaque étape par un fait client vérifiable. Dites qui prend la demande, qui conclut et qui suit le client. Enfin, tenez une revue d’affaires chaque semaine, conduite par le manager et non par le dirigeant.
 
 **Combien de jours par mois faut-il prévoir ?**
 
@@ -745,6 +693,10 @@ Faites-leur écrire ensemble trois règles : ce qu’est une demande qualifiée,
 
 Peu d’indicateurs, chacun avec un propriétaire : les demandes reçues par source, le délai de réponse, le passage d’une étape à l’autre, les affaires sans prochaine action, l’écart entre la prévision et le réalisé. Un indicateur qui ne déclenche aucune décision peut être retiré.
 
+**Quels processus commerciaux automatiser avec l’IA ?**
+
+Ceux qui préparent la vente : la veille sur les comptes cibles, la préparation d’un rendez-vous, la synthèse d’un appel, le brouillon d’une relance, la mise à jour du CRM. Dans la prospection commerciale, l’IA propose et le commercial valide avant l’envoi. Le prix, la promesse faite au client et la décision restent humains.
+
 **Le RevOps est-il réservé aux grandes équipes ?**
 
 Non. Dans une PME, il ne demande pas de service dédié. Il demande un CRM tenu à jour, des règles écrites et un responsable qui conduit la revue.
@@ -869,11 +821,11 @@ Oui. Nous maîtrisons HubSpot et nous pratiquons Salesforce, Zoho, Pipedrive et 
 
 ---
 
-## Conseil en IA pour PME : gagner du temps avec une IA contrôlée
+## Faire gagner du temps avec une IA contrôlée
 
 Adresse : https://www.abhynk.com/conseil-ia-pme/
 
-Consultant IA · PME et ETI
+Mission 3 sur 3
 
 Partir d’une tâche fréquente, mesurer le temps gagné après validation humaine, et n’étendre un assistant d’IA (intelligence artificielle) que si la qualité suit.
 
@@ -898,20 +850,6 @@ Cas d’usage, sources, contrôles et critères d’acceptation. Le métier sait
 #### 3. Pilote mesuré
 
 Un échantillon de cas ordinaires et difficiles. Le temps est mesuré avant et après, correction incluse. Les erreurs sont notées et la reprise manuelle est prévue.
-
-### De l’audit IA au déploiement dans l’entreprise
-
-#### Audit et diagnostic de maturité IA
-
-Les tâches, les données accessibles, les risques et les gains possibles. À la fin, un premier pilote a un responsable et une mesure de départ.
-
-#### Intégration dans vos outils
-
-Un assistant relié aux seules données nécessaires, dans votre CRM (logiciel de suivi des clients et des ventes) ou vos outils métier, avec une reprise manuelle prévue.
-
-#### Formation IA, du comité de direction aux équipes
-
-Dans votre entreprise, sur vos cas. La direction apprend à choisir les tâches et à fixer les règles. Les équipes apprennent à produire et à contrôler.
 
 #### Ce que vous recevez
 
@@ -969,15 +907,7 @@ Aucun gain chiffré n’est établi à ce jour.
 
 [Voir la démonstration](https://www.abhynk.com/methode/#demonstration)
 
-### Questions fréquentes sur l’IA en PME
-
-**Par où commencer avec l’IA dans une PME ?**
-
-Par une tâche, pas par un outil. Choisissez un travail fréquent, qui prend du temps et dont un collègue sait juger le résultat : une synthèse d’appel, un compte rendu, une première réponse. Mesurez le temps actuel. Testez l’IA sur des cas faciles et difficiles, correction incluse. N’étendez que si le temps baisse à qualité égale.
-
-**Quels processus commerciaux automatiser avec l’IA ?**
-
-Ceux qui préparent la vente : la veille sur les comptes cibles, la préparation d’un rendez-vous, la synthèse d’un appel, le brouillon d’une relance, la mise à jour du CRM. Dans la prospection commerciale, l’IA propose et le commercial valide avant l’envoi. Le prix, la promesse faite au client et la décision restent humains.
+### Questions fréquentes
 
 **Combien de temps l’IA fait-elle gagner à une PME ?**
 
@@ -990,12 +920,6 @@ Pour les données sensibles, l’IA peut fonctionner sur vos propres serveurs. D
 **Faut-il former les équipes ?**
 
 Oui, par des ateliers pratiques et une bibliothèque de consignes testées. Un participant doit savoir reproduire et contrôler une tâche nouvelle.
-
-### À voir aussi
-
-- [Intégration HubSpot](https://www.abhynk.com/integration-hubspot/) Un CRM configuré, des données reprises, une équipe formée.
-- [Conseil RevOps](https://www.abhynk.com/conseil-revops/) Ventes et marketing sur les mêmes données.
-- [Méthode et outils](https://www.abhynk.com/methode/) Une démonstration d’assistant IA et ses garde-fous.
 
 ---
 
@@ -1099,6 +1023,10 @@ Une nouvelle offre où le magasin s’engage sur un volume et porte le risque d�
 **Comment optimiser un réseau de distribution ?**
 
 Classez vos distributeurs selon le réassort et la marge, pas selon la première commande. Gardez vos moyens pour ceux qui repassent commande. Pour les autres, cherchez ce qui bloque : la marge du partenaire, la formation de ses vendeurs, la logistique ou la gamme. Puis décidez d’adapter ou d’arrêter.
+
+**Comment évaluer le potentiel d’un nouveau marché ?**
+
+Comptez les clients que vous pouvez vraiment servir, pas la taille totale du marché. Listez les concurrents et ce que paient les acheteurs aujourd’hui. Calculez le coût pour conquérir et servir un client. Puis interrogez quelques acheteurs et tentez une vente réelle : une commande suivie d’un réachat en dit plus qu’une étude.
 
 **Qu’est-ce que le category management ?**
 

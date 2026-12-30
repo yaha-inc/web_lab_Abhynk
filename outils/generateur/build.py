@@ -31,13 +31,8 @@ AUTRES = {
     "/methode/": ("Méthode et outils", "Une démonstration d’assistant IA et ses garde-fous."),
     "/kreancia/": ("Solutions KREANCIA", "Relance, recouvrement et gestion du poste client."),
 }
-MENU_MISSIONS = [
-    ("Stratégie et ventes", ["/audit-commercial-pme/", "/performance-commerciale/", "/go-to-market/", "/direction-commerciale-externalisee/"]),
-    ("CRM et IA", ["/conseil-revops/", "/integration-hubspot/", "/conseil-ia-pme/"]),
-    ("Marchés et trésorerie", ["/conseil-distribution-b2b/", "/optimisation-poste-client/", "/cabinet-conseil-lille/"]),
-]
-
 NAV = [
+    ("/performance-commerciale/", "Missions", "missions"),
     ("/cas-pratiques/", "Cas pratiques", "cas"),
     ("/methode/", "Méthode et outils", "methode"),
     ("/yann-hallosserie/", "Le réseau", "yann"),
@@ -67,30 +62,8 @@ ORG = {
 def jsonld(data):
     return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=1) + "\n</script>\n"
 
-def menu_missions(courant, chemin):
-    """Sous-menu « Missions » : les pages d'expertise, rangées en trois groupes."""
-    groupes = []
-    for titre, adresses in MENU_MISSIONS:
-        liens = []
-        for a in adresses:
-            cur = ' aria-current="page"' if a == chemin else ""
-            liens.append(f'              <li><a href="{a}"{cur}>{EXPERTISES[a][0]}</a></li>')
-        groupes.append(f"""          <div class="sous-menu__groupe">
-            <p>{titre}</p>
-            <ul>
-{chr(10).join(liens)}
-            </ul>
-          </div>""")
-    actif = " nav-missions--active" if courant == "missions" else ""
-    return f"""        <li class="nav-missions{actif}">
-          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
-          <div id="sous-menu-missions" class="sous-menu">
-{chr(10).join(groupes)}
-          </div>
-        </li>"""
-
-def entete(courant, chemin=None):
-    lignes = [menu_missions(courant, chemin)]
+def entete(courant):
+    lignes = []
     for href, libelle, cle in NAV:
         cur = ' aria-current="page"' if cle == courant else ""
         lignes.append(f'        <li><a href="{href}"{cur}>{libelle}</a></li>')
@@ -230,7 +203,7 @@ def page(chemin, sortie, titre, description, nav, corps, donnees=None, robots=No
 <script src="/assets/js/site.js?v={version('assets/js/site.js')}" defer></script>
 {ld}</head>
 <body>
-{entete(nav, chemin)}
+{entete(nav)}
 <main id="contenu">
 {insecables(corps.strip())}
 </main>

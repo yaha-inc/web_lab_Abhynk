@@ -1,6 +1,6 @@
 /*
   Comportements du site ABHYNK :
-  1. menu sur mobile, sous-menu « Missions », ouverture des questions fréquentes ;
+  1. menu sur mobile, ouverture des questions fréquentes ;
   2. bandeau de consentement, puis chargement de HubSpot et de Google Analytics
      seulement après l'accord du visiteur ;
   3. envoi des formulaires vers HubSpot (API publique de soumission de formulaires) ;
@@ -24,28 +24,6 @@
       var ouvert = boutonMenu.getAttribute("aria-expanded") === "true";
       boutonMenu.setAttribute("aria-expanded", String(!ouvert));
       nav.setAttribute("data-ouvert", String(!ouvert));
-    });
-  }
-
-  /* Sous-menu « Missions » : clic pour ouvrir ou fermer, Échap ou clic ailleurs pour fermer */
-  var boutonMissions = doc.querySelector(".nav-missions__bouton");
-  if (boutonMissions) {
-    var blocMissions = boutonMissions.parentNode;
-    var ouvrirMissions = function (ouvert) { boutonMissions.setAttribute("aria-expanded", String(ouvert)); };
-    boutonMissions.addEventListener("click", function () {
-      ouvrirMissions(boutonMissions.getAttribute("aria-expanded") !== "true");
-    });
-    doc.addEventListener("click", function (evenement) {
-      if (!blocMissions.contains(evenement.target)) { ouvrirMissions(false); }
-    });
-    blocMissions.addEventListener("focusout", function (evenement) {
-      if (evenement.relatedTarget && !blocMissions.contains(evenement.relatedTarget)) { ouvrirMissions(false); }
-    });
-    doc.addEventListener("keydown", function (evenement) {
-      if (evenement.key === "Escape" && boutonMissions.getAttribute("aria-expanded") === "true") {
-        ouvrirMissions(false);
-        boutonMissions.focus();
-      }
     });
   }
 

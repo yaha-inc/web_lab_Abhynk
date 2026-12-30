@@ -107,26 +107,6 @@ p + p { margin-top: 0.75rem; }
 .nav-principale a:hover { color: var(--orange-fonce); }
 .nav-principale a[aria-current="page"] { color: var(--orange-fonce); text-decoration: underline; text-underline-offset: 6px; }
 .nav-principale .bouton { padding: 10px 18px; }
-
-/* Sous-menu « Missions » : ouvert au clic (site.js) ; sans JavaScript, au survol ou au clavier */
-.nav-missions__bouton {
-  font: inherit; color: var(--encre); background: none; border: 0; padding: 10px 0; cursor: pointer;
-  display: inline-flex; align-items: center; gap: 6px;
-}
-.nav-missions__bouton::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
-.nav-missions__bouton[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
-.nav-missions__bouton:hover, .nav-missions--active .nav-missions__bouton { color: var(--orange-fonce); }
-.sous-menu {
-  display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: #FFFFFF;
-  border-top: 1px solid var(--bordure); box-shadow: 0 14px 28px rgba(31, 45, 51, 0.14);
-  padding: 24px max(32px, calc((100% - var(--largeur)) / 2 + 32px)) 28px; gap: 24px 48px;
-}
-.nav-missions__bouton[aria-expanded="true"] + .sous-menu { display: flex; }
-html:not(.js) .nav-missions:hover .sous-menu, html:not(.js) .nav-missions:focus-within .sous-menu { display: flex; }
-.sous-menu__groupe { flex: 1 1 0; min-width: 0; }
-.sous-menu__groupe > p { font-family: var(--titre); font-weight: 600; font-size: 1rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--texte-doux); }
-.nav-principale .sous-menu ul { flex-direction: column; align-items: stretch; gap: 0; margin-top: 6px; font-size: 1.0625rem; }
-.nav-principale .sous-menu a { display: block; padding: 7px 0; }
 .nav-principale .bouton--principal { color: #FFFFFF; }
 .nav-principale .bouton:hover { color: #FFFFFF; }
 .nav-principale .bouton[aria-current="page"] { background: var(--encre); color: #FFFFFF; text-decoration: none; }
@@ -153,12 +133,6 @@ html:not(.js) .nav-missions:hover .sous-menu, html:not(.js) .nav-missions:focus-
   .nav-principale li { border-top: 1px solid var(--bordure); }
   .nav-principale a { display: block; padding: 12px 0; }
   .nav-principale .bouton { margin-top: 12px; text-align: center; }
-  .nav-missions__bouton { width: 100%; justify-content: space-between; padding: 12px 4px 12px 0; }
-  .sous-menu { position: static; box-shadow: none; border-top: 0; padding: 0 0 12px 16px; flex-direction: column; gap: 12px; }
-  html:not(.js) .sous-menu { display: flex; }
-  .nav-principale .sous-menu ul { padding: 0; margin-top: 2px; }
-  .nav-principale .sous-menu li { border-top: 0; }
-  .nav-principale .sous-menu a { padding: 9px 0; }
 }
 
 /* Boutons */
