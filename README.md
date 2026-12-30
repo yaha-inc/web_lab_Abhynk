@@ -1,6 +1,6 @@
 # Site abhynk.com
 
-Version 2.6 du 30 décembre 2026 (référencement : une page par requête principale ; pages Missions reprises de la V2.4).
+Version 2.5 du 30 décembre 2026 (référencement : une page par requête principale).
 
 Site statique d’ABHYNK, pensé pour un hébergement mutualisé OVH (Apache). Pas de serveur applicatif :
 les demandes de contact partent directement vers un formulaire HubSpot, et la mesure d’audience
@@ -53,8 +53,7 @@ Une page vise une requête principale. Ne pas donner la même requête à deux p
 - Une seule page locale : des pages presque identiques par ville peuvent être traitées par Google comme des pages satellites.
 - Les volumes de recherche ne sont pas mesurés (unités API Semrush insuffisantes en décembre 2026).
 - Douze questions de dirigeants ont leur réponse dans ces pages ; la page Actualités les réunit. Un lien `…/#identifiant` ouvre la bonne réponse.
-- Pages Missions (V2.6, demande de Yann) : `/performance-commerciale/`, `/go-to-market/` et `/conseil-ia-pme/` affichent les titres et les textes de la V2.4, avec leurs trois onglets. Seuls l’adresse, le titre et la description pour Google visent la requête principale.
-- « Missions » dans le menu mène à `/performance-commerciale/`. Les autres expertises sont liées depuis l’accueil, le pied de page et les liens « À voir aussi » (`{{VOISINES:…}}`), dont les listes sont en tête de `outils/generateur/build.py`.
+- Menu « Missions », pied de page et liens « À voir aussi » (`{{VOISINES:…}}`) : listes en tête de `outils/generateur/build.py`.
 - Adresse changée ou page retirée : ajouter une redirection permanente dans `.htaccess`.
 
 ## Modifier une page

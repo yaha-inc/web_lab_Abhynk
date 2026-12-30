@@ -44,9 +44,6 @@ def faq_ld(fragment, chemin):
     for q, r in re.findall(r"<summary>(.*?)</summary>\s*<p>(.*?)</p>", fragment, flags=re.S):
         if "[À COMPLÉTER" in r or "[À VALIDER" in r:
             continue
-        # Question présente sur deux pages : déclarée seulement sur celle de la direction commerciale externalisée.
-        if q.startswith("Recruter un directeur commercial") and chemin != "/direction-commerciale-externalisee/":
-            continue
         texte = re.sub(r"<[^>]+>", "", r).strip()
         questions.append({"@type": "Question", "name": q.strip(),
                           "acceptedAnswer": {"@type": "Answer", "text": texte}})

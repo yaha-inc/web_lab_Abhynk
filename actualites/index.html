@@ -21,9 +21,9 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=d7e90954">
+<link rel="stylesheet" href="/assets/css/style.css?v=8419b66f">
 <script src="/assets/js/config.js?v=4b2141a6" defer></script>
-<script src="/assets/js/site.js?v=4fadad51" defer></script>
+<script src="/assets/js/site.js?v=b8b35c47" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -51,7 +51,36 @@
     <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">Menu</button>
     <nav id="nav-principale" class="nav-principale" aria-label="Navigation principale">
       <ul>
-        <li><a href="/performance-commerciale/">Missions</a></li>
+        <li class="nav-missions">
+          <button type="button" class="nav-missions__bouton" aria-expanded="false" aria-controls="sous-menu-missions">Missions</button>
+          <div id="sous-menu-missions" class="sous-menu">
+          <div class="sous-menu__groupe">
+            <p>Stratégie et ventes</p>
+            <ul>
+              <li><a href="/audit-commercial-pme/">Audit commercial PME</a></li>
+              <li><a href="/performance-commerciale/">Performance commerciale</a></li>
+              <li><a href="/go-to-market/">Go-to-market et lancement d’offre</a></li>
+              <li><a href="/direction-commerciale-externalisee/">Direction commerciale externalisée</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>CRM et IA</p>
+            <ul>
+              <li><a href="/conseil-revops/">Conseil RevOps</a></li>
+              <li><a href="/integration-hubspot/">Intégration HubSpot</a></li>
+              <li><a href="/conseil-ia-pme/">Conseil en IA pour PME</a></li>
+            </ul>
+          </div>
+          <div class="sous-menu__groupe">
+            <p>Marchés et trésorerie</p>
+            <ul>
+              <li><a href="/conseil-distribution-b2b/">Conseil en distribution B2B</a></li>
+              <li><a href="/optimisation-poste-client/">Optimisation du poste client</a></li>
+              <li><a href="/cabinet-conseil-lille/">Cabinet de conseil à Lille</a></li>
+            </ul>
+          </div>
+          </div>
+        </li>
         <li><a href="/cas-pratiques/">Cas pratiques</a></li>
         <li><a href="/methode/">Méthode et outils</a></li>
         <li><a href="/yann-hallosserie/">Le réseau</a></li>
@@ -150,15 +179,15 @@
     <p class="section__intro">Une réponse courte à chacune, dans la page qui traite le sujet.</p>
     <ul class="questions">
       <li><a href="/audit-commercial-pme/#relancer-la-croissance">Comment relancer la croissance de ma PME ?</a></li>
-      <li><a href="/audit-commercial-pme/#croissance-et-marge">Comment augmenter son chiffre d’affaires sans dégrader sa marge ?</a></li>
-      <li><a href="/direction-commerciale-externalisee/#structurer-equipe-commerciale">Comment structurer une équipe commerciale ?</a></li>
+      <li><a href="/performance-commerciale/#croissance-et-marge">Comment augmenter son chiffre d’affaires sans dégrader sa marge ?</a></li>
+      <li><a href="/performance-commerciale/#structurer-equipe-commerciale">Comment structurer une équipe commerciale ?</a></li>
       <li><a href="/audit-commercial-pme/#objectifs-non-atteints">Pourquoi mes commerciaux n’atteignent-ils pas leurs objectifs ?</a></li>
       <li><a href="/performance-commerciale/#fiabiliser-previsions">Comment fiabiliser ses prévisions de ventes B2B ?</a></li>
-      <li><a href="/go-to-market/#etapes">Comment réussir le lancement d’une nouvelle offre ?</a></li>
-      <li><a href="/conseil-distribution-b2b/#potentiel-nouveau-marche">Comment évaluer le potentiel d’un nouveau marché ?</a></li>
+      <li><a href="/go-to-market/#reussir-un-lancement">Comment réussir le lancement d’une nouvelle offre ?</a></li>
+      <li><a href="/go-to-market/#potentiel-nouveau-marche">Comment évaluer le potentiel d’un nouveau marché ?</a></li>
       <li><a href="/integration-hubspot/#commerciaux-et-crm">Pourquoi mes commerciaux n’utilisent-ils pas leur CRM ?</a></li>
-      <li><a href="/conseil-ia-pme/#etapes">Par où commencer avec l’IA dans une PME ?</a></li>
-      <li><a href="/conseil-revops/#processus-commerciaux-ia">Quels processus commerciaux automatiser avec l’IA ?</a></li>
+      <li><a href="/conseil-ia-pme/#par-ou-commencer-ia">Par où commencer avec l’IA dans une PME ?</a></li>
+      <li><a href="/conseil-ia-pme/#processus-commerciaux-ia">Quels processus commerciaux automatiser avec l’IA ?</a></li>
       <li><a href="/conseil-revops/#aligner-marketing-et-ventes">Comment aligner les équipes marketing et commerciales ?</a></li>
       <li><a href="/optimisation-poste-client/#reduire-son-dso">Comment réduire son DSO (délai moyen de paiement) sans perdre ses clients ?</a></li>
     </ul>
